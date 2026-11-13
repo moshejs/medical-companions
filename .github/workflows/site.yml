@@ -26,6 +26,10 @@ concurrency:
 
 env:
   VERCEL_PREVIEW_HOST: medical-companions-git-preview-pr-{n}-quentin-code.vercel.app
+  # Google AdSense (tools/ads.py): the display ad unit id, a repository variable
+  # (Settings > Secrets and variables > Actions > Variables). Unset, the site carries no
+  # ad slot and never loads the AdSense script; the verification tag and ads.txt are on anyway.
+  NEXT_PUBLIC_ADSENSE_SLOT: ${{ vars.NEXT_PUBLIC_ADSENSE_SLOT }}
 
 jobs:
   build:
@@ -53,7 +57,9 @@ jobs:
         run: python3 tools/build_site.py
 
       - name: Check
-        run: python3 tools/check_site.py
+        run: |
+          python3 tools/test_ads.py
+          python3 tools/check_site.py
 
       - name: Smoke tests
         run: |
