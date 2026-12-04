@@ -1917,6 +1917,16 @@
   "validated": "Europe PMC"
  },
  {
+  "key": "Handel2021",
+  "text": "Händel MN, Rohde JF, Rimestad ML, Bandak E, Birkefoss K, Tendal B, et al. Efficacy and Safety of Polyunsaturated Fatty Acids Supplementation in the Treatment of Attention Deficit Hyperactivity Disorder (ADHD) in Children and Adolescents: A Systematic Review and Meta-Analysis of Clinical Trials. Nutrients. 2021;13(4):1226. PMID 33917727; PMCID PMC8068201; doi:10.3390/nu13041226.",
+  "link": "https://doi.org/10.3390/nu13041226",
+  "areas": [
+   "F"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Hannestad2010",
   "text": "Hannestad J, Gallezot JD, Planeta-Wilson B, Lin SF, Williams WA, van Dyck CH, et al. Clinically relevant doses of methylphenidate significantly occupy norepinephrine transporters in humans in vivo. Biol Psychiatry. 2010;68(9):854-60. PMID 20691429; PMCID PMC3742016; doi:10.1016/j.biopsych.2010.06.017.",
   "link": "https://doi.org/10.1016/j.biopsych.2010.06.017",
@@ -3454,6 +3464,16 @@
   "link": "https://doi.org/10.1038/s41467-024-50247-7",
   "areas": [
    "B"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Oliva2021",
+  "text": "Oliva F, Malandrone F, di Girolamo G, Mirabella S, Colombi N, Carletto S, et al. The efficacy of mindfulness-based interventions in attention-deficit/hyperactivity disorder beyond core symptoms: A systematic review, meta-analysis, and meta-regression. J Affect Disord. 2021;292:475-486. PMID 34146899; doi:10.1016/j.jad.2021.05.068.",
+  "link": "https://doi.org/10.1016/j.jad.2021.05.068",
+  "areas": [
+   "F"
   ],
   "unverified": false,
   "validated": "PubMed"
