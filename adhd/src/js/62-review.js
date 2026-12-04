@@ -449,7 +449,7 @@ const GL_T=[
  ["Noradrenaline transporter (NET)",`The noradrenaline reuptake protein; target of atomoxetine and viloxazine and also blocked by methylphenidate (ED50 0.14 mg/kg) [[Hannestad2010,FDA-Strattera]].`,"nonstim"],
  ["Nucleus accumbens",`The ventral striatum, the hub of the reward pathway; DAT and D2/D3 lower in untreated adults with ADHD [[Volkow2009]].`,"dopamine"],
  ["Obstructive sleep apnoea",`Blocked breathing in sleep; more common in children with ADHD and a look-alike to check for [[Cortese2009Sleep,Marcus2013CHAT]].`,"differential"],
- ["Omega-3 fatty acids",`Supplements with a small effect in children, larger with higher EPA doses and modest compared with medication [[Bloch2011]].`,"therapy"],
+ ["Omega-3 fatty acids",`Supplements with a small effect in children in an early meta-analysis, larger with higher EPA doses and modest compared with medication [[Bloch2011]]; a larger 2021 meta-analysis saw no benefit, and the 2026 consensus update says supplements should not be promoted as evidence-based treatments [[Handel2021,Faraone2026]].`,"therapy"],
  ["Organisational skills training (OST)",`Teaching children to manage materials, assignments and time [[Abikoff2013]].`,"parenting"],
  ["OROS",`The osmotic-release system in Concerta, swallowed whole [[FDA-Concerta]].`,"release"],
  ["Overdiagnosis",`Diagnosing a condition where it brings more harm than benefit; evidence suggests extra cases tend toward milder symptoms [[Kazda2021]].`,"outcomes"],
