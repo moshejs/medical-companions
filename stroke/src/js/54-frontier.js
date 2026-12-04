@@ -36,7 +36,7 @@ const FX_ROUTES=[
   {n:'OCEANIC-AF',y:2025,l:'large',r:'bad',e:'est',x:'14,810 people with AF, asundexian 50 mg vs apixaban, stopped early. Stroke or systemic embolism 1.3% vs 0.4% (HR 3.79, 95% CI 2.46-5.83). Major bleeding 0.2% vs 0.7% (HR 0.32, 95% CI 0.18-0.55) [[Piccini2025]].'},
   {n:'AZALEA-TIMI 71',y:2025,l:'large',r:'mix',e:'est',x:'Established for bleeding only. 1287 people with AF, abelacimab vs rivaroxaban. Bleeding 3.2 and 2.6 vs 8.4 events per 100 person-years. Stroke efficacy is not reported as a result in the abstract [[Ruff2025]].'},
   {n:'OCEANIC-STROKE',y:2026,l:'large',r:'fav',e:'est',x:'A single positive phase 3 trial. 12,327 people after non-cardioembolic stroke or high-risk TIA, asundexian 50 mg vs placebo. Ischaemic stroke 6.2% vs 8.4% (cause-specific HR 0.74, 95% CI 0.65-0.84). Major bleeding 1.9% vs 1.7% (HR 1.10, 95% CI 0.85-1.44) [[Sharma2026]].'},
-  {n:'LIBREXIA-STROKE',y:2026.79,l:'wait',r:'none',e:'hyp',x:'Milvexian vs placebo after stroke or high-risk TIA. Active, not recruiting, 12,523 enrolled, primary completion listed 2026-10-15, no results posted [[NCT05702034]].'},
+  {n:'LIBREXIA-STROKE',y:2026.79,l:'wait',r:'none',e:'hyp',x:'Milvexian vs placebo after stroke or high-risk TIA. Completed, 12,523 enrolled, primary completion listed 2026-10-21, no results posted [[NCT05702034]].'},
   {n:'LIBREXIA-AF',y:2026.93,l:'wait',r:'none',e:'hyp',x:'Milvexian vs apixaban. Active, not recruiting, 20,284 enrolled (the design paper planned 15,500), primary completion listed 2026-12-08, no results posted [[NCT05757869,Jain2024]].'},
   {n:'LILAC-TIMI 76',y:2027.99,l:'wait',r:'none',e:'hyp',x:'Abelacimab vs placebo in AF unsuitable for oral anticoagulation. Recruiting, 2500 estimated, primary completion listed 2027-12-30 [[NCT05712200]].'},
   {n:'LILAC (Novartis)',y:2030.99,l:'wait',r:'none',e:'hyp',x:'A second record under the same name. Not yet recruiting, completion listed 2030-12-30 [[NCT07739888]].'}]},
@@ -51,7 +51,7 @@ const FX_ROUTES=[
   s:'Lower Lp(a) a lot, and ask whether cardiovascular events, including stroke, fall too.',
   c:[
   {n:'ALPACA',y:2025,l:'small',r:'mix',e:'early',x:'Lepodisiran 400 mg lowered Lp(a) by 93.9 percentage points over days 60-180 in 320 people. A biomarker result, not an outcome result [[Nissen2025]].'},
-  {n:'Lp(a)HORIZON topline',y:2026.54,l:'large',r:'neu',e:'early',x:'Second-hand: a 2026 review reports September 2026 topline results with lower Lp(a) but no reduction in the primary composite. Full data are awaited, and the registry lists the trial as completed with no results posted. No numbers are available [[Cho2025,Sabouret2026,NCT04023552]].'},
+  {n:'Lp(a)HORIZON',y:2026.85,l:'large',r:'neu',e:'early',x:'Pelacarsen vs placebo in 8,322 people with cardiovascular disease and high Lp(a). Lp(a) at 12 months was 64.4 vs 233.4 nmol/L, but the primary composite (cardiovascular death, non-fatal MI, non-fatal stroke or urgent coronary revascularisation) over a median 4.7 years was 12.3% vs 12.1% (HR 1.02, 95% CI 0.90-1.15). A September 2026 topline came before the paper; the registry lists the trial as completed with no results posted [[Cho2026HORIZON,Cho2025,Sabouret2026,NCT04023552]].'},
   {n:'OCEAN(a)-Outcomes',y:2028.25,l:'wait',r:'none',e:'hyp',x:'Olpasiran, 7297 people, primary completion 2028-03-31. No result [[NCT05581303]].'},
   {n:'ACCLAIM-Lp(a)',y:2029.2,l:'wait',r:'none',e:'hyp',x:'Lepodisiran, 17,300 people, primary completion 2029-03. No result [[NCT06292013]].'}]},
  {id:'glp',st:'prev',sh:'GLP-1 drugs',t:'GLP-1 receptor agonists',
@@ -263,11 +263,11 @@ const FXC_STEPS=[
   hook:'Asundexian failed against apixaban in AF but reduced ischaemic stroke against placebo after non-cardioembolic stroke: mechanism of stroke and comparator matter [[Piccini2025,Sharma2026]].',
   tag:'TRIAL DATA',tc:'est',w:['Same drug and dose, two populations, two comparators. Do not compare across panels.'],n:['Same drug, two populations, two comparators.','Do not compare across panels.']},
  {from:.88,at:.95,k:'Registry · no results',t:'What has not reported',
-  txt:'<span class="ev hyp">Hypothesis</span> until they report. LIBREXIA-STROKE and LIBREXIA-AF are active, not recruiting, with no results posted [[NCT05702034,NCT05757869]]. LILAC-TIMI 76 is recruiting [[NCT05712200]], and a second record under the same name is not yet recruiting [[NCT07739888]]. The US FDA approved asundexian on 9 November 2026, with antiplatelet therapy, after a recent mild-to-moderate non-cardioembolic ischaemic stroke or high-risk TIA, and not for AF [[FDA-Sunharbo2026]]. Guideline status of factor XI drugs was not established when this research was done.',
+  txt:'<span class="ev hyp">Hypothesis</span> until they report. LIBREXIA-STROKE is listed as completed and LIBREXIA-AF as active, not recruiting; neither has results posted [[NCT05702034,NCT05757869]]. LILAC-TIMI 76 is recruiting [[NCT05712200]], and a second record under the same name is not yet recruiting [[NCT07739888]]. The US FDA approved asundexian on 9 November 2026, with antiplatelet therapy, after a recent mild-to-moderate non-cardioembolic ischaemic stroke or high-risk TIA, and not for AF [[FDA-Sunharbo2026]]. Guideline status of factor XI drugs was not established when this research was done.',
   tag:'REGISTRY',tc:'hyp',w:['Registry entries only. No result is implied.'],n:['Registry entries only. No result is implied.']}
 ];
 const FXC_REG=[
- {n:'LIBREXIA-STROKE',q:'Milvexian vs placebo after stroke or TIA',s:'Active, not recruiting · no results posted · listed 2026-10-15'},
+ {n:'LIBREXIA-STROKE',q:'Milvexian vs placebo after stroke or TIA',s:'Completed · no results posted · listed 2026-10-21'},
  {n:'LIBREXIA-AF',q:'Milvexian vs apixaban in AF',s:'Active, not recruiting · no results posted · listed 2026-12-08'},
  {n:'LILAC-TIMI 76',q:'Abelacimab vs placebo in AF',s:'Recruiting · no results · listed 2027-12-30'},
  {n:'LILAC-TIMI 76 (second record)',q:'Abelacimab, Novartis',s:'Not yet recruiting · no results · listed 2030-12-30'}];

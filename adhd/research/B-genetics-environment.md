@@ -51,7 +51,7 @@ Shared keys checked and cited: Faraone2019 (PMID 29892054), Faraone2021 (3354973
 - ADHD GWAS results correlate strongly with GWAS of ADHD symptom scores in the general population (rg 0.970 with the EAGLE/QIMR symptom meta-analysis). This supports the view that diagnosed ADHD is the extreme end of a continuous, heritable trait. (Established) [[Demontis2019,Faraone2019]]
 - Demontis 2023: 38,691 people with ADHD and 186,843 controls gave 27 genome-wide-significant loci and 76 candidate risk genes. These genes are enriched for expression in early brain development and point to several neuronal subtypes, including midbrain dopaminergic neurons. [[Demontis2023]]
 - From the two largest GWAS, common variants explain 14–22% of the variation in liability. About 7,300 common variants account for 90% of the SNP heritability, so ADHD is highly polygenic. [[Demontis2026,Demontis2023]]
-- An estimated 84–98% of ADHD-influencing variants are shared with other psychiatric disorders (bivariate Gaussian mixture modelling). [[Demontis2023]]
+- Between 84% and 98% of the variants that influence ADHD are estimated to be shared with other psychiatric disorders (bivariate Gaussian mixture modelling). [[Demontis2023]]
 - Common-variant ADHD risk is associated with weaker complex cognition, including verbal reasoning and several executive functions such as attention. [[Demontis2023]]
 - In exome data from 17,896 people, rare protein-truncating variants were more common in ADHD in a set of genes that also carry likely causal common variants. This implicates SORCS3 through both common and rare variants. [[Demontis2023]]
 
@@ -59,7 +59,7 @@ Shared keys checked and cited: Faraone2019 (PMID 29892054), Faraone2021 (3354973
 - In iPSYCH, the ADHD polygenic risk score explained at most 5.5% of variance on average (Nagelkerke R²). Cases scored higher than controls (OR 1.56 per SD, 95% CI 1.53–1.60), and odds of ADHD rose with each PRS decile. [[Demontis2019,Faraone2019]]
 - A meta-analysis of 12 PGS effect sizes (N=40,088) found a pooled correlation with ADHD of r=0.201 (random effects; 95% CI 0.144–0.288) and r=0.190 (fixed effects; 95% CI 0.180–0.199). That is 3.6–4.0% of the variance in ADHD. [[Li2021PGS]]
 - ADHD PGS also predict ADHD symptoms in the general population. People with high ADHD polygenic risk are more likely to have been diagnosed with ADHD, anxiety or depression. [[Faraone2021]]
-- Known genetic risks are individually small or rare and raise risk for many conditions, so they "cannot be used for prediction, genetic testing or diagnostic purposes" beyond what a family history already tells you. (Established) [[Thapar2013]]
+- Known genetic risks are individually small or rare and raise risk for many conditions, so they cannot predict ADHD or serve as a genetic or diagnostic test beyond what a family history already tells you. (Established) [[Thapar2013]]
 - The consensus statement says genetic and brain findings help explain causes but are "not useful for diagnosing the disorder". [[Faraone2021]]
 
 ### genes · Rare variants: CNVs, protein-truncating and de novo variants
@@ -175,7 +175,7 @@ Shared keys checked and cited: Faraone2019 (PMID 29892054), Faraone2021 (3354973
 - Norwegian MoBa (>100,000 children): maternal smoking in pregnancy was no more strongly associated with ADHD than paternal smoking, the grandmother's smoking when pregnant with the mother, or maternal smoking in an earlier pregnancy. Siblings discordant for exposure did not differ in ADHD symptoms. [[Gustavson2017Smoking]]
 - ALSPAC (8,324 children): ADHD symptoms were associated with both maternal (β 0.25, 95% CI 0.18–0.32) and paternal (β 0.21, 95% CI 0.15–0.27) smoking in pregnancy. This pattern points to genetic or household confounding rather than an intrauterine effect. [[Langley2012]]
 - In an IVF design where the mother carrying the baby may be genetically unrelated to it, prenatal smoking lowered birth weight whether or not mother and child were related. It was linked to antisocial behaviour only when they were related. The outcome here was antisocial behaviour, not ADHD. [[Rice2009]]
-- Danish authors' conclusion: stopping smoking in pregnancy is still recommended for its other harms, "but we have no reason to believe that this would reduce the risk of ADHD in the offspring". [[Obel2016]]
+- Danish authors' conclusion: stopping smoking in pregnancy is still recommended for its other harms, but they saw no reason to expect it to lower the child's risk of ADHD. [[Obel2016]]
 
 ### risk · Prenatal alcohol
 - Meta-analysis of low-to-moderate prenatal alcohol (10 studies reviewed, 6 pooled) found no increase in offspring ADHD symptoms:
@@ -189,8 +189,8 @@ Shared keys checked and cited: Faraone2019 (PMID 29892054), Faraone2021 (3354973
   - crude 10-year ADHD risk was 2.46% unexposed and 2.87% exposed
   - without sibling control, HR 1.07 (95% CI 1.05–1.10), risk difference 0.21% [[Ahlqvist2024]]
 - In that cohort's matched full-sibling analysis, the ADHD HR was 0.98 (95% CI 0.94–1.02), with no dose-response. The authors conclude the population-level association was probably familial confounding. [[Ahlqvist2024]]
-- Hong Kong (708,020 mother–child pairs, about 43.3% exposed): in the sibling-matched ADHD cohort (97,285 children), the adjusted HR was 1.01 (95% CI 0.93–1.08). [[Luo2026JAMAIM]]
-- Use before pregnancy, which cannot affect the fetus, served as a negative control and was itself associated with ADHD (HR 1.24, 95% CI 1.20–1.28). The positive signals in conventional analyses are therefore likely residual familial confounding. [[Luo2026JAMAIM]]
+- Hong Kong (708,020 mother–child pairs, about 43.3% exposed): in the sibling-matched ADHD cohort (97,285 children), the adjusted HR was 1.01 (95% CI 0.93–1.09; corrected 2026-11-23). [[Luo2026JAMAIM]]
+- Use before pregnancy, which cannot affect the fetus, served as a negative control and was itself associated with ADHD (HR 1.26, 95% CI 1.22–1.30; corrected 2026-11-23 from 1.24, 1.20–1.28). The positive signals in conventional analyses are therefore likely residual familial confounding. [[Luo2026JAMAIM]]
 - Norwegian MoBa sibling study (26,613 children, 12,902 families): exposure for 29 days or more gave aHR 2.02 (95% CI 1.17–3.25). Between families the aHR was 2.77 (1.48–5.05); within families it was 1.06 (0.51–2.05), consistent with family confounding. [[Gustavson2021APAP]]
 - Earlier pooled observational data rated the association "convincing" (RR 1.25, 95% CI 1.17–1.34). That class rests on association strength, not on a causal design. [[Kim2020LancetPsych]]
 - A 2021 consensus statement backed by 91 scientists called for precaution. Its advice: avoid acetaminophen in pregnancy unless medically indicated, consult a clinician before long-term use, and use the lowest effective dose for the shortest time. [[Bauer2021]]
@@ -357,7 +357,7 @@ Shared keys checked and cited: Faraone2019 (PMID 29892054), Faraone2021 (3354973
 - acetaminophen_HR_by_design | population model (Sweden) | 1.07 | HR | [[Ahlqvist2024]]
 - acetaminophen_HR_by_design | sibling control (Sweden) | 0.98 | HR | [[Ahlqvist2024]]
 - acetaminophen_HR_by_design | sibling-matched (Hong Kong) | 1.01 | HR | [[Luo2026JAMAIM]]
-- acetaminophen_HR_by_design | pre-pregnancy negative control (Hong Kong) | 1.24 | HR | [[Luo2026JAMAIM]]
+- acetaminophen_HR_by_design | pre-pregnancy negative control (Hong Kong) | 1.26 | HR | [[Luo2026JAMAIM]]
 - acetaminophen_10y_risk | unexposed | 2.46 | % | [[Ahlqvist2024]]
 - acetaminophen_10y_risk | exposed | 2.87 | % | [[Ahlqvist2024]]
 - maternal_obesity_HR_by_design | population | 1.64 | HR | [[Chen2014IJE]]
@@ -438,7 +438,7 @@ Shared keys checked and cited: Faraone2019 (PMID 29892054), Faraone2021 (3354973
 - [SanMartinPorter2019] San Martin Porter M, Maravilla JC, Betts KS, Alati R. Low-moderate prenatal alcohol exposure and offspring attention-deficit hyperactivity disorder (ADHD): systematic review and meta-analysis. Arch Gynecol Obstet. 2019;300(2):269-277. PMID 31161393; doi:10.1007/s00404-019-05204-x. (validated: PubMed)
 - [Weyrauch2017] Weyrauch D, Schwartz M, Hart B, Klug MG, Burd L. Comorbid Mental Disorders in Fetal Alcohol Spectrum Disorders: A Systematic Review. J Dev Behav Pediatr. 2017;38(4):283-291. PMID 28460370; doi:10.1097/dbp.0000000000000440. (validated: PubMed)
 - [Ahlqvist2024] Ahlqvist VH, Sjöqvist H, Dalman C, Karlsson H, Stephansson O, Johansson S, et al. Acetaminophen Use During Pregnancy and Children's Risk of Autism, ADHD, and Intellectual Disability. JAMA. 2024;331(14):1205-1214. PMID 38592388; PMCID PMC11004836; doi:10.1001/jama.2024.3172. (validated: PubMed)
-- [Luo2026JAMAIM] Luo S, Gong Q, Ai Y, Zhang J, Chan L, Wong WCW, et al. Prenatal Acetaminophen (Paracetamol) Use and the Risk of Autism and/or Attention-Deficit/Hyperactivity Disorder Among Sibling-Matched Cohorts. JAMA Intern Med. 2026;186(9):1102-1111. PMID 42371637; doi:10.1001/jamainternmed.2026.2215. (validated: PubMed)
+- [Luo2026JAMAIM] Luo S, Gong Q, Ai Y, Zhang J, Chan L, Wong WCW, et al. Prenatal Acetaminophen (Paracetamol) Use and the Risk of Autism and/or Attention-Deficit/Hyperactivity Disorder Among Sibling-Matched Cohorts. JAMA Intern Med. 2026;186(9):1102-1111. PMID 42371637; doi:10.1001/jamainternmed.2026.2215. An erratum was published online on 2026-11-23 (JAMA Intern Med, e266013): coding errors; figures here follow the corrected abstract. (validated: PubMed)
 - [Gustavson2021APAP] Gustavson K, Ystrom E, Ask H, Ask Torvik F, Hornig M, Susser E, et al. Acetaminophen use during pregnancy and offspring attention deficit hyperactivity disorder - a longitudinal sibling control study. JCPP Adv. 2021;1(2):e12020. PMID 37431475; PMCID PMC10242945; doi:10.1002/jcv2.12020. (validated: PubMed)
 - [Prada2025] Prada D, Ritz B, Bauer AZ, Baccarelli AA. Evaluation of the evidence on acetaminophen use and neurodevelopmental disorders using the Navigation Guide methodology. Environ Health. 2025;24(1):56. PMID 40804730; PMCID PMC12351903; doi:10.1186/s12940-025-01208-0. (validated: PubMed)
 - [Bauer2021] Bauer AZ, Swan SH, Kriebel D, Liew Z, Taylor HS, Bornehag CG, et al. Paracetamol use during pregnancy - a call for precautionary action. Nat Rev Endocrinol. 2021;17(12):757-766. PMID 34556849; PMCID PMC8580820; doi:10.1038/s41574-021-00553-7. (validated: PubMed)
