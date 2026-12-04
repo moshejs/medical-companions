@@ -5277,6 +5277,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Weiss2026SSCchildren",
+  "text": "Weiss SL, Peters MJ, Oczkowski SJW, Belley-Cote E, Buysse C, Choong KLM, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. 2026;27(4):379-434. PMID 41869844; doi:10.1097/PCC.0000000000003927. Abstract read on PubMed; recommendation wording read from the author accepted manuscript (University of Liverpool repository) and the SCCM guideline page, not from the journal's version of record; co-published as Intensive Care Med. 2026;52(5):937-983, PMID 41870559, doi:10.1007/s00134-026-08360-2.",
+  "link": "https://doi.org/10.1097/pcc.0000000000003927",
+  "areas": [
+   "D"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Whitehouse2023STRESSL",
   "text": "Whitehouse T, Hossain A, Perkins GD, Gordon AC, Bion J, Young D, et al. Landiolol and Organ Failure in Patients With Septic Shock: The STRESS-L Randomized Clinical Trial. JAMA. 2023;330(17):1641-1652. PMID 37877587; PMCID PMC10600724; doi:10.1001/jama.2023.20134.",
   "link": "https://doi.org/10.1001/jama.2023.20134",

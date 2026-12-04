@@ -2769,6 +2769,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Jover2026",
+  "text": "Jover R, Bretthauer M, Cubiella J, Barry SJE, Macios A, Barnett L, et al.; EPoS Study Group. Colonoscopy Intervals and Colorectal Cancer Incidence after Adenoma Removal. N Engl J Med. 2026;395(11):1051-1061. PMID 42748427; doi:10.1056/NEJMoa2603816.",
+  "link": "https://doi.org/10.1056/nejmoa2603816",
+  "areas": [
+   "D"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Juul2014",
   "text": "Juul T, Ahlberg M, Biondo S, Emmertsen KJ, Espin E, Jimenez LM, et al. International validation of the low anterior resection syndrome score. Ann Surg. 2014;259(4):728-34. PMID 23598379; doi:10.1097/SLA.0b013e31828fac0b.",
   "link": "https://doi.org/10.1097/sla.0b013e31828fac0b",
