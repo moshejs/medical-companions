@@ -135,18 +135,28 @@ def companion(slug):
     return next((c for c in CFG["companions"] if c["slug"] == slug), {})
 
 
-def linked_from(slug, code):
-    """What other companions add to SLUG's footer sentence in language CODE (%LINKED_FROM% in
-    90-foot.html): for each companion whose "footer_links" names SLUG with a clause in CODE,
-    ', and the <a>Name</a>, clause'. A companion links itself from the others this way, from
-    its own folder, instead of editing their footers."""
+FOOT_SENTENCE = re.compile(r'(<p>[^<]*<a href="%SITE%/">[^<]*</a>.*?)(\.</p>)')
+
+
+def linked_from(foot, slug, code):
+    """FOOT (a 90-foot.html) with what other companions add to SLUG's footer in language CODE:
+    for each companion whose "footer_links" names SLUG with a clause in CODE,
+    ', and the <a>Name</a>, clause', placed before the full stop of the footer's "Part of
+    Medical Companions…" sentence (the first paragraph that links the hub), or at
+    %LINKED_FROM% if the footer has one. A companion links itself from the others this way,
+    from its own folder, instead of editing their footers (which would also change their
+    "last updated" dates). None if there are clauses and no place for them."""
     out = []
     for c in CFG["companions"]:
         clause = (c.get("footer_links") or {}).get(slug, {}).get(code)
         if clause and c["slug"] != slug:
             name = c["name"].get(code, c["name"]["en"])
             out.append(f', and the <a href="%SITE%/{c["slug"]}/">{name}</a>, {clause}')
-    return "".join(out)
+    add = "".join(out)
+    if "%LINKED_FROM%" in foot: return foot.replace("%LINKED_FROM%", add)
+    if not add: return foot
+    if not FOOT_SENTENCE.search(foot): return None
+    return FOOT_SENTENCE.sub(lambda m: m.group(1) + add + m.group(2), foot, count=1)
 
 def reviewer(comp, code):
     """The named reviewer of COMP in CODE, or None."""

@@ -175,7 +175,8 @@ shell = read(SRC / "10-shell.html")
 if "<!--LANGS-->" not in shell: sys.exit("10-shell.html has no <!--LANGS--> marker for the language switcher")
 parts = [head, shell.replace("<!--LANGS-->", SWITCH)]
 parts += [read(p) for p in section_files]
-foot = read(SRC / "90-foot.html").replace("%LINKED_FROM%", i18n.linked_from(COMP.name, LANG))
+foot = i18n.linked_from(read(SRC / "90-foot.html"), COMP.name, LANG)
+if foot is None: sys.exit(f"{COMP.name}: another companion's footer_links names this one, but 90-foot.html has no sentence linking the hub and no %LINKED_FROM%")
 REVIEWER = i18n.reviewer(comp, LANG)
 if REVIEWER:
     e = lambda s: H.escape(s, quote=False)

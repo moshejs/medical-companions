@@ -123,12 +123,10 @@ def hub_parts(hub):
         hub = hub.replace(k, v)
     return hub
 
-# a footer clause for a companion that does not exist, or whose footer has no place for it, would be lost
+# a footer clause for a companion that does not exist would be lost (tools/build.py checks the footer has a place for it)
 for c in CFG["companions"]:
     for target in c.get("footer_links") or {}:
-        foot = ROOT / target / "src" / "90-foot.html"
-        if not foot.exists() or "%LINKED_FROM%" not in foot.read_text(encoding="utf-8"):
-            sys.exit(f"{c['slug']}/companion.json links from {target}'s footer, but {target}/src/90-foot.html has no %LINKED_FROM%")
+        if not i18n.companion(target): sys.exit(f"{c['slug']}/companion.json footer_links names {target}, which is not a companion")
 
 hub = hub_parts((ROOT / "hub" / "index.html").read_text(encoding="utf-8")).replace("%SITE%", SITE)
 hub = re.sub(r"%CITED:([a-z0-9-]+)%", lambda m: str(cited[m.group(1)]), hub)
