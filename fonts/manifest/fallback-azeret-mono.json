@@ -1,0 +1,14 @@
+{
+ "family": "Azeret Mono",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "108.32%",
+  "ascent": "86.51%",
+  "descent": "21.23%",
+  "gap": "0.00%"
+ }
+}

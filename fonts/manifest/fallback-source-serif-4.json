@@ -1,0 +1,14 @@
+{
+ "family": "Source Serif 4",
+ "fallback": {
+  "local": [
+   "Times New Roman",
+   "Liberation Serif",
+   "Tinos"
+  ],
+  "size": "111.91%",
+  "ascent": "92.57%",
+  "descent": "29.93%",
+  "gap": "0.00%"
+ }
+}

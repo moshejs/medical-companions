@@ -1,0 +1,14 @@
+{
+ "family": "Atkinson Hyperlegible",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "99.78%",
+  "ascent": "95.21%",
+  "descent": "29.06%",
+  "gap": "0.00%"
+ }
+}

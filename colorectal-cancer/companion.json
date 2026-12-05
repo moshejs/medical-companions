@@ -1,0 +1,25 @@
+{
+  "order": 8,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "Colorectal Cancer Companion",
+    "he": "מלווה סרטן המעי הגס"
+  },
+  "published": "2026-10-25",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "crc",
+    "condition": "Colorectal cancer",
+    "light": "--crc:#8a2a56; --crc-soft:#f6dfe9; --mucosa:#f6c2ca; --polyp:#f0a640;",
+    "dark": "--crc:#f08cba; --crc-soft:#4a1f33; --mucosa:#f6c2ca; --polyp:#f0a640;"
+  }
+}

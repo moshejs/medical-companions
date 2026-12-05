@@ -1,0 +1,14 @@
+{
+ "family": "Ubuntu Mono",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "83.32%",
+  "ascent": "99.62%",
+  "descent": "20.40%",
+  "gap": "0.00%"
+ }
+}
