@@ -1,0 +1,5 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q Lack of evidence for increased mast cell activation syndrome
+Q based on a dyadic framework that integrates a stable clinica
+Q has reached a majority view regarding three distinct positio
+P src/sections/42-meds.html 1

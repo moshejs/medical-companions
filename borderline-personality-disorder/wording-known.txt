@@ -1,0 +1,7 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q It sounds like you\'ve had hard experiences here before. I\'
+Q I\'m glad our talks help. The whole team works from one plan
+Q Thank you for telling me. Let\'s look at your safety plan to
+Q You seem quiet. Was it a hard day, or is it something betwee
+Q That sounds unbearable right now. I'm here, and I want to he
+Q I want to hear this. I can't talk while we're shouting, so I
