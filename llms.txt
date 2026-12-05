@@ -32,3 +32,4 @@
 - [Stroke Companion](https://www.medcompanions.org/stroke/): sources at https://www.medcompanions.org/stroke/sources/
 - [GBS Companion](https://www.medcompanions.org/guillain-barre-syndrome/): sources at https://www.medcompanions.org/guillain-barre-syndrome/sources/
 - [Obesity Companion](https://www.medcompanions.org/obesity/): sources at https://www.medcompanions.org/obesity/sources/
+- [COPD Companion](https://www.medcompanions.org/copd/): sources at https://www.medcompanions.org/copd/sources/
