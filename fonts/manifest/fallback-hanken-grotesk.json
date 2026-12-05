@@ -1,0 +1,14 @@
+{
+ "family": "Hanken Grotesk",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "101.70%",
+  "ascent": "98.32%",
+  "descent": "29.79%",
+  "gap": "0.00%"
+ }
+}

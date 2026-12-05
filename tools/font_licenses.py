@@ -57,10 +57,39 @@ def key(family):
     return re.sub(r"[^a-z0-9]", "", family.lower())
 
 
+def read_manifest(fonts_dir=FONTS):
+    """{"queries": {query: faces}, "fallbacks": {family: fallback}} from fonts/manifest/: one
+    file per Google Fonts query (q-<hash of the query>.json) and one per family's fallback
+    (fallback-<family>.json). One file each, so two branches that add fonts never edit the
+    same file, and two that add the same query write the same file."""
+    m = {"queries": {}, "fallbacks": {}}
+    d = fonts_dir / "manifest"
+    for f in sorted(d.glob("q-*.json")):
+        e = json.loads(f.read_text(encoding="utf-8")); m["queries"][e["query"]] = e["faces"]
+    for f in sorted(d.glob("fallback-*.json")):
+        e = json.loads(f.read_text(encoding="utf-8")); m["fallbacks"][e["family"]] = e["fallback"]
+    return m
+
+
+def write_manifest(m, fonts_dir=FONTS):
+    """Write M to fonts/manifest/ (see read_manifest): only files that change, and no file
+    for a query M no longer has. Fallbacks are kept: another query may bring the family back."""
+    import hashlib
+    d = fonts_dir / "manifest"; d.mkdir(parents=True, exist_ok=True)
+    want = {f"q-{hashlib.sha256(q.encode()).hexdigest()[:12]}.json": {"query": q, "faces": faces} for q, faces in m["queries"].items()}
+    want.update({f"fallback-{slug(fam)}.json": {"family": fam, "fallback": fb} for fam, fb in m["fallbacks"].items()})
+    for name, e in want.items():
+        text = json.dumps(e, indent=1, ensure_ascii=False) + "\n"
+        if not (d / name).exists() or (d / name).read_text(encoding="utf-8") != text:
+            (d / name).write_text(text, encoding="utf-8")
+    for f in d.glob("q-*.json"):
+        if f.name not in want: f.unlink()
+
+
 def present(fonts_dir=FONTS):
-    """{family: [woff2 file, ...]} for every font file in fonts/, from fonts.json. A file
-    fonts.json does not name is reported under the family None."""
-    m = json.loads((fonts_dir / "fonts.json").read_text(encoding="utf-8"))
+    """{family: [woff2 file, ...]} for every font file in fonts/, from fonts/manifest/. A file
+    the manifest does not name is reported under the family None."""
+    m = read_manifest(fonts_dir)
     owner = {}
     for faces in m["queries"].values():
         for f in faces:
@@ -193,7 +222,7 @@ def check(fonts_dir=FONTS):
     problems = []
     fams = present(fonts_dir)
     for f in fams.pop(None, []):
-        problems.append(f"fonts/{f} is not in fonts/fonts.json, so its family and licence are unknown")
+        problems.append(f"fonts/{f} is not in fonts/manifest/, so its family and licence are unknown")
     if not fams: return problems
     if not index_path.exists():
         return problems + ["fonts/licenses/index.json is missing: run python3 tools/font_licenses.py"]

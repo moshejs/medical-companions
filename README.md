@@ -2,31 +2,7 @@
 
 Animated, cited study and patient-education guides, one disease each, on one site.
 
-| Companion | Path | Languages |
-|---|---|---|
-| [Alzheimer's Companion](alzheimers/README.md) | `/alzheimers/` | English, Hebrew (`/alzheimers/he/`) |
-| [FMF Companion](fmf/README.md) (Familial Mediterranean Fever) | `/fmf/` | English, Hebrew (`/fmf/he/`) |
-| [Myasthenia Gravis Companion](myasthenia-gravis/README.md) | `/myasthenia-gravis/` | English |
-| [Gout Companion](gout/README.md) | `/gout/` | English |
-| [ALS Companion](als/README.md) (amyotrophic lateral sclerosis) | `/als/` | English |
-| [Parkinson's Companion](parkinsons-disease/README.md) | `/parkinsons-disease/` | English |
-| [MS Companion](multiple-sclerosis/README.md) (multiple sclerosis) | `/multiple-sclerosis/` | English |
-| [Colorectal Cancer Companion](colorectal-cancer/README.md) (bowel cancer) | `/colorectal-cancer/` | English |
-| [EDS Companion](ehlers-danlos-syndromes/README.md) (Ehlers-Danlos syndromes) | `/ehlers-danlos-syndromes/` | English |
-| [TB Companion](tuberculosis/README.md) (tuberculosis) | `/tuberculosis/` | English |
-| [BPD Companion](borderline-personality-disorder/README.md) (borderline personality disorder) | `/borderline-personality-disorder/` | English |
-| [ADHD Companion](adhd/README.md) (attention deficit hyperactivity disorder) | `/adhd/` | English |
-| [Autism Companion](autism/README.md) (autism spectrum disorder) | `/autism/` | English |
-| [Bipolar Companion](bipolar-disorder/README.md) (bipolar disorder and lithium therapy) | `/bipolar-disorder/` | English |
-| [AUD Companion](alcohol-use-disorder/README.md) (alcohol use disorder and alcohol withdrawal) | `/alcohol-use-disorder/` | English |
-| [Heart Attack Companion](myocardial-infarction/README.md) (myocardial infarction, acute coronary syndromes and recovery) | `/myocardial-infarction/` | English |
-| [Cirrhosis Companion](cirrhosis/README.md) (cirrhosis of the liver and its complications) | `/cirrhosis/` | English |
-| [Sepsis Companion](sepsis-and-shock/README.md) (sepsis, septic shock and the other types of shock) | `/sepsis-and-shock/` | English |
-| [CF Companion](cystic-fibrosis/README.md) (cystic fibrosis and CFTR modulators) | `/cystic-fibrosis/` | English |
-| [Stroke Companion](stroke/README.md) (ischaemic and haemorrhagic stroke, from recognition to recovery) | `/stroke/` | English |
-| [GBS Companion](guillain-barre-syndrome/README.md) (Guillain-Barré syndrome, from the immune attack on nerves to recovery) | `/guillain-barre-syndrome/` | English |
-| [Obesity Companion](obesity/README.md) (obesity, from appetite biology to GLP-1 medicines and metabolic surgery) | `/obesity/` | English |
-| [COPD Companion](copd/README.md) (chronic obstructive pulmonary disease, emphysema and inhaled treatment) | `/copd/` | English |
+Each companion is a folder at the root, served at `/<folder>/`: its `README.md` says what it covers, and its `companion.json` gives its name, languages and reviewers. The hub lists them all; `ls */companion.json` does the same here. (This file has no table of companions on purpose: a list every new companion edits is a merge conflict between any two of them.)
 
 The hub at `/` links to each one and carries the shared method and disclaimer. Every companion links back to it, and its structured data names the site (`isPartOf`).
 
@@ -35,8 +11,13 @@ The hub at `/` links to each one and carries the shared method and disclaimer. E
 ## Layout
 
 ```
-site.json            the site address, the languages table, and the companions (names, languages, reviewers, old addresses)
-hub/index.html       the hub page source (hub/share-card.html renders its share image, hub/404.html the not-found page)
+site.json            the site address, the editor and publisher, and the languages table
+<companion>/companion.json   the companion's entry: name, languages, reviewers, date published, old address, its hub
+                     colours, shelf and condition ("hub"), and clauses it adds to other companions' footers
+                     ("footer_links"). tools/i18n.py reads every one; nothing central lists the companions
+<companion>/hub-card.html    its card on the hub, placed by hub/index.html's %CARDS:<shelf>%
+<companion>/wording-known.txt   what tools/check_wording.py already knows about in it (see Adding a companion)
+hub/index.html       the hub page source, without the per-companion parts (hub/share-card.html renders its share image, hub/404.html the not-found page)
 hub/<name>.html      the bodies of the site's own pages, about/, privacy/ and most-read/, wrapped by hub/_page-head.html
 hub/most-read.json   the English Wikipedia articles /most-read/ ranks; tools/most_read.py fetches their views and
                      writes hub/most-read.html and hub/most-read.data.json (rerun it to update the page)
@@ -47,7 +28,8 @@ tools/core/          the script runtime every companion shares (helpers, routing
 <companion>/research/   the research passes (<LETTER>-<area>.md) that sources.json is compiled from
 <companion>/index.html, <companion>/<module>/index.html, <companion>/app.js   built pages and their shared script
                      (<companion>/<lang>/… for a translation; committed, so the repo is the site)
-index.html, 404.html, share-card.png, sitemap.xml, robots.txt   built from hub/ and site.json
+index.html, 404.html, share-card.png, sitemap.xml, robots.txt   built from hub/, site.json and the companions' entries
+fonts/manifest/      what tools/fonts.py fetched: one file per Google Fonts query and per family's fallback
 ```
 
 Each companion keeps its own look (palette, fonts, icon), since that is content, and its research areas as data in `src/sources.config.json`. Everything that turns parts into a page, or research passes into `sources.json`, is shared.
@@ -111,8 +93,13 @@ What the build takes care of, so a change doesn't undo it:
 
 1. Put its parts in `<slug>/src/`, using `%SITE%/<slug>/` for its own address in the metadata. Its script is only its config and content: `js/01-config.js` (a `PREFIX` no other companion uses, `MODS`, `GROUPS`), `js/02-draw.js` if it has a drawing kit, and one `js/*.js` per module; the runtime comes from `tools/core/` (see [The script](#the-script)).
    Put its research passes in `<slug>/research/` (format: any companion's `research/RESEARCH-FORMAT.md`), write `<slug>/src/sources.config.json` with just its `areas` (copy one from another companion), and run `python3 tools/compile_sources.py <slug>` to make `src/sources.json`.
-2. Add it to `site.json` and give it a card in `hub/index.html` (`%CITED:<slug>%` fills in its cited-source count).
-3. Link the others from its footer, run `tools/build_site.py`, then `tools/smoke.py <slug>/index.html all`.
+2. Write `<slug>/companion.json` (copy another companion's and leave out `order`: a new companion sorts after the numbered ones by its `published` date) and `<slug>/hub-card.html`, its card on the hub (`%CITED:<slug>%` fills in its cited-source count). In `hub` give the card's shelf, a class no other companion uses, the condition's name, and its `light` and `dark` colour variables.
+3. Link the others from its footer. To be linked from another companion's footer, do not edit that footer: add `"footer_links": {"<their slug>": {"en": "on …"}}` to your own `companion.json` and the build adds ", and the <a>Your Companion</a>, on …" to the sentence of their footer that links the hub (their files, and so their "last updated" dates, stay as they are).
+4. Run `tools/build_site.py`, `tools/check_wording.py <slug>`, then `tools/smoke.py <slug>/index.html all`.
+
+Everything a new companion adds is inside its own folder (plus font files under `fonts/`, one manifest file per query), so two companions in review at once do not conflict with each other or with a research update.
+
+**Wording check.** `tools/check_wording.py` runs first in CI and fails on a new quotation of 12 or more words or a new "quoted as published": guidelines, labels and questionnaires are restated in the guide's own words with the citation kept. `<slug>/wording-known.txt` holds what was already there when the check was added (some of it backlog to restate, some the guide's own dialogue in quotation marks); the list may only shrink (`--update` after restating a passage). It cannot see an unquoted copied sentence.
 
 ## Translations
 
@@ -135,11 +122,11 @@ Any other page is still built, so it can be read and reviewed at its address, bu
 
 **Adding a language to a companion**
 
-1. Add the language to the table in `site.json` if it is not there, then to the companion's `langs`, with an empty reviewer.
+1. Add the language to the table in `site.json` if it is not there, then to `langs` in the companion's `companion.json`, with an empty reviewer.
 2. Translate `tools/i18n/<lang>.json` (if no companion has the language yet), then `<companion>/src/<lang>/meta.html`, `strings.json`, `pages.json`, `10-shell.html`, `90-foot.html`, and the sections and `js/` files (`js/01-config.js` holds the module and group names; the shared runtime in `tools/core/` needs no translation). A file that is missing falls back to English.
 3. Run `python3 tools/check_lang.py <companion> <lang>`. It compares each translated part with its English part: the code and element structure must match exactly, and so must the citations and the numbers, so a translation cannot drop a citation or change a dose. It checks the strings files the same way, and lists text that still looks like English.
 4. Run `tools/build_site.py`, then `tools/smoke.py <companion>/<lang>/index.html all`. Until step 5 every page in the language is `noindex`.
-5. When the language's named medical reviewer has signed off, fill in `reviewers.<lang>` in `site.json` and rebuild. The finished pages join the sitemap and the `hreflang` sets.
+5. When the language's named medical reviewer has signed off, fill in `reviewers.<lang>` in the companion's `companion.json` and rebuild. The finished pages join the sitemap and the `hreflang` sets.
 
 ## Hosting
 
@@ -156,7 +143,7 @@ Vercel's production branch is `site`. `vercel.json`'s `ignoreCommand` skips any 
 
 ### Old addresses
 
-`tools/build_site.py` writes `redirects/<old repository>/` (not committed). `old` in a companion's site.json entry is optional: a companion that never had another address has none, and gets no redirects. Copying a folder's contents over the old repository's site sends visitors, including any `#module` link, and search engines to the new address. GitHub Pages cannot send a real 301, so each page uses a canonical link and an immediate meta refresh, which Google treats as a permanent move.
+`tools/build_site.py` writes `redirects/<old repository>/` (not committed). `old` in a companion's `companion.json` is optional: a companion that never had another address has none, and gets no redirects. Copying a folder's contents over the old repository's site sends visitors, including any `#module` link, and search engines to the new address. GitHub Pages cannot send a real 301, so each page uses a canonical link and an immediate meta refresh, which Google treats as a permanent move.
 
 ## Licence
 

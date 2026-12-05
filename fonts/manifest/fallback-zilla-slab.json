@@ -1,0 +1,14 @@
+{
+ "family": "Zilla Slab",
+ "fallback": {
+  "local": [
+   "Times New Roman",
+   "Liberation Serif",
+   "Tinos"
+  ],
+  "size": "109.47%",
+  "ascent": "86.23%",
+  "descent": "23.39%",
+  "gap": "0.00%"
+ }
+}

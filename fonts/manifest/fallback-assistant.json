@@ -1,0 +1,14 @@
+{
+ "family": "Assistant",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "90.23%",
+  "ascent": "113.16%",
+  "descent": "31.81%",
+  "gap": "0.00%"
+ }
+}
