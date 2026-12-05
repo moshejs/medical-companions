@@ -34,7 +34,7 @@ the first sentences of its lede that fit in 160 characters.
 A translated page is indexed only when it is complete and reviewed. Complete: none of its
 parts falls back to English (shell, footer, js/01-config.js, its section, its module script,
 meta.html) and no UI string it uses does. Reviewed: the companion names a reviewer for the
-language in site.json (or lists the language in "indexed_without_review"). Any other page
+language in its companion.json (or lists the language in "indexed_without_review"). Any other page
 is marked noindex and left out of the hreflang pairs, so unfinished or unreviewed
 translations are never indexed. The hreflang links (every language whose page for this
 module may be indexed, plus x-default for English) replace <!--HREFLANG--> in 00-head.html.
@@ -69,10 +69,10 @@ The build fails on an unknown key, and warns about sources never cited.
 %SITE% anywhere in the page becomes the site address from site.json, so moving the
 site to another domain is a one-line change there and a rebuild.
 
-The MedicalWebPage structured data gets datePublished (site.json), dateModified (the
+The MedicalWebPage structured data gets datePublished (companion.json), dateModified (the
 last commit to the companion's src/, or today when src/ has uncommitted changes), the
 publisher (one "Medical Companions" Organization, @id <site>/#org, whose
-parentOrganization is the publisher in site.json), the WebSite @id <site>/#site, inLanguage, and, once site.json names one, the reviewer
+parentOrganization is the publisher in site.json), the WebSite @id <site>/#site, inLanguage, and, once the companion's companion.json names one, the reviewer
 (reviewedBy, lastReviewed), who is then also named in the footer (the string
 review.line). Fonts are self-hosted (tools/fonts.py): each Google Fonts stylesheet
 link becomes inline @font-face rules for the files in /fonts/, the body and h1 faces are
@@ -106,7 +106,7 @@ LINFO = i18n.lang(LANG)
 if OUT is None: OUT = COMP / i18n.lang_dir(LANG) / "index.html"
 comp = i18n.companion(COMP.name)
 LANGS = comp.get("langs", ["en"])
-if LANG not in LANGS: print(f"warning: {LANG} is not in {COMP.name}'s langs in site.json", file=sys.stderr)
+if LANG not in LANGS: print(f"warning: {LANG} is not in {COMP.name}'s langs in companion.json", file=sys.stderr)
 STR = i18n.Strings(COMP.name, LANG)
 
 untranslated = []
@@ -175,7 +175,7 @@ shell = read(SRC / "10-shell.html")
 if "<!--LANGS-->" not in shell: sys.exit("10-shell.html has no <!--LANGS--> marker for the language switcher")
 parts = [head, shell.replace("<!--LANGS-->", SWITCH)]
 parts += [read(p) for p in section_files]
-foot = read(SRC / "90-foot.html")
+foot = read(SRC / "90-foot.html").replace("%LINKED_FROM%", i18n.linked_from(COMP.name, LANG))
 REVIEWER = i18n.reviewer(comp, LANG)
 if REVIEWER:
     e = lambda s: H.escape(s, quote=False)
@@ -295,7 +295,7 @@ def report(first):
         r = i18n.reviewer(comp, LANG)
         if r: print(f"reviewed ({LANG}): {r['name']}, {r.get('credentials', '')}, {r.get('date', '')}")
         elif LANG in comp.get("indexed_without_review", []): print(f"review ({LANG}): no reviewer named; indexed anyway (indexed_without_review)")
-        else: print(f"review ({LANG}): no reviewer named in site.json, so every page is noindex")
+        else: print(f"review ({LANG}): no reviewer named in companion.json, so every page is noindex")
 
 page_html, js_html = html.split("<!--JS-->")
 if SINGLE:

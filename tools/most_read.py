@@ -28,7 +28,8 @@ SRC, OUT, DATA = ROOT / "hub" / "most-read.json", ROOT / "hub" / "most-read.html
 # (https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy) and
 # may block generic ones: set MOST_READ_UA to one naming the site or a contact address.
 UA = {"User-Agent": os.environ.get("MOST_READ_UA") or "most-read-page/1.0 (static site build tool)"}
-CFG = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
+import i18n  # noqa: E402 - site.json plus every <slug>/companion.json
+CFG = i18n.CFG
 MONTHS = "January February March April May June July August September October November December".split()
 
 

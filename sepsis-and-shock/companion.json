@@ -1,0 +1,24 @@
+{
+  "order": 18,
+  "name": {
+    "en": "Sepsis Companion"
+  },
+  "langs": [
+    "en"
+  ],
+  "published": "2026-11-05",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "sep",
+    "condition": "Sepsis",
+    "light": "--sep:#6b3519; --sep-soft:#f3e4d9; --sep-drop:#f6f3ef; --sep-fever:#e0682a;",
+    "dark": "--sep:#eca57c; --sep-soft:#3b2317; --sep-drop:#15110e; --sep-fever:#f0803f;"
+  }
+}

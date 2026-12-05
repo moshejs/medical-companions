@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
-"""Build the whole site from site.json.
+"""Build the whole site from site.json and each companion's <slug>/companion.json.
 
     python3 tools/build_site.py                 (--no-prerender: skip step 6, e.g. without Chrome)
 
 S. recompiles each companion's src/sources.json from its research passes
    (tools/compile_sources.py; written only when it changes), so a pass or a correction
    reaches the pages. Companions whose passes are not in the repo are left as committed.
-0. self-hosts the fonts the parts name (tools/fonts.py): fonts/ and fonts/fonts.json
+0. self-hosts the fonts the parts name (tools/fonts.py): fonts/ and fonts/manifest/
 1. builds every companion in every language it lists (tools/build.py): a first page,
    a page per module and the shared app.js
-2. writes the hub, index.html, from hub/index.html (%SITE% and %CITED:slug% filled in,
+2. writes the hub, index.html, from hub/index.html and each companion's hub-card.html and
+   companion.json "hub" (%CARDS:shelf%, %VARS:light%, %VARS:dark%, %BOOKS%, %PARTS%; then %SITE% and %CITED:slug% filled in,
    and %LANGS:slug% / %LANGNAMES:slug%: a card's language links and names, for each
    language in the companion's "langs" whose first page may be indexed),
    its share-card.png from hub/share-card.html when either that or site.json changed,
    and 404.html from hub/404.html
 3. writes sitemap.xml and robots.txt (the crawler policy in tools/robots.py). The sitemap lists every built page that may be
    indexed (not noindex), each with the hreflang pairs from its own head. A translation
-   is noindex until it is complete and its reviewer is named in site.json (tools/build.py),
+   is noindex until it is complete and its reviewer is named in its companion.json (tools/build.py),
    so unreviewed pages never reach the sitemap
 4. writes redirects/<old repository>/: pages for each companion's old address that
    send visitors, and search engines, to the new one (an old #module link goes straight
@@ -73,7 +74,7 @@ noindex = lambda f: bool(re.search(r'<meta name="robots" content="[^"]*noindex',
 def hub_langs(slug):
     """The languages of SLUG the hub links to: those whose built first page may be indexed,
     so an unreviewed translation is not promoted from the hub."""
-    langs = i18n.companion(slug).get("langs") or sys.exit(f"hub names a companion that is not in site.json: {slug}")
+    langs = i18n.companion(slug).get("langs") or sys.exit(f"hub names a companion that has no companion.json: {slug}")
     return [l for l in langs if not noindex(ROOT / slug / i18n.lang_dir(l) / "index.html")]
 
 def hub_links(slug):
@@ -86,18 +87,61 @@ def hub_links(slug):
         return f'<a href="{i18n.lang_url(slug, l)[len(SITE) + 1:]}"{attrs}>{label}</a>'
     return "".join(link(l) for l in hub_langs(slug))
 
-hub = (ROOT / "hub" / "index.html").read_text(encoding="utf-8").replace("%SITE%", SITE)
+# the hub's per-companion parts come from each companion's folder (companion.json "hub" and
+# hub-card.html), so adding a companion does not edit hub/index.html
+def hub_parts(hub):
+    comps = CFG["companions"]
+    for c in comps:
+        h = c.get("hub") or sys.exit(f"{c['slug']}/companion.json has no \"hub\" (shelf, class, condition, light, dark)")
+        missing = [k for k in ("shelf", "class", "condition", "light", "dark") if not h.get(k)]
+        if missing: sys.exit(f"{c['slug']}/companion.json: hub lacks {', '.join(missing)}")
+    classes = [c["hub"]["class"] for c in comps]
+    dup = sorted({k for k in classes if classes.count(k) > 1})
+    if dup: sys.exit(f"two companions use the same hub class: {', '.join(dup)}")
+    shelves = set(re.findall(r"%CARDS:([a-z0-9-]+)%", hub))
+    stray = sorted({c["hub"]["shelf"] for c in comps} - shelves)
+    if stray: sys.exit(f"hub/index.html has no %CARDS:…% for the shelf {', '.join(stray)}")
+    def cards(m):
+        on = sorted((c for c in comps if c["hub"]["shelf"] == m.group(1)), key=lambda c: c["hub"].get("order", 1000))
+        out = []
+        for c in on:
+            card = (ROOT / c["slug"] / "hub-card.html").read_text(encoding="utf-8")
+            if f'<li class="book {c["hub"]["class"]}">' not in card or f'data-slug="{c["slug"]}"' not in card:
+                sys.exit(f"{c['slug']}/hub-card.html must be one <li class=\"book {c['hub']['class']}\"> with data-slug=\"{c['slug']}\"")
+            out.append(card if card.endswith("\n") else card + "\n")
+        return "".join(out).rstrip("\n")
+    hub = re.sub(r"%CARDS:([a-z0-9-]+)%", cards, hub)
+    part = lambda c: json.dumps({"@type": "MedicalWebPage", "name": c["name"]["en"], "url": f"%SITE%/{c['slug']}/",
+                                 "about": {"@type": "MedicalCondition", "name": c["hub"]["condition"]}},
+                                ensure_ascii=False, separators=(",", ":"))
+    fills = {"%PARTS%": ",\n".join(part(c) for c in comps),
+             "%VARS:light%": "\n".join("  " + c["hub"]["light"] for c in comps),
+             "%VARS:dark%": "\n".join("    " + c["hub"]["dark"] for c in comps),
+             "%BOOKS%": " ".join(f".book.{k}{{--c:var(--{k});--soft:var(--{k}-soft)}}" for k in classes)}
+    for k, v in fills.items():
+        if hub.count(k) != 1: sys.exit(f"hub/index.html must have {k} exactly once")
+        hub = hub.replace(k, v)
+    return hub
+
+# a footer clause for a companion that does not exist, or whose footer has no place for it, would be lost
+for c in CFG["companions"]:
+    for target in c.get("footer_links") or {}:
+        foot = ROOT / target / "src" / "90-foot.html"
+        if not foot.exists() or "%LINKED_FROM%" not in foot.read_text(encoding="utf-8"):
+            sys.exit(f"{c['slug']}/companion.json links from {target}'s footer, but {target}/src/90-foot.html has no %LINKED_FROM%")
+
+hub = hub_parts((ROOT / "hub" / "index.html").read_text(encoding="utf-8")).replace("%SITE%", SITE)
 hub = re.sub(r"%CITED:([a-z0-9-]+)%", lambda m: str(cited[m.group(1)]), hub)
 hub = re.sub(r"%LANGS:([a-z0-9-]+)%", lambda m: hub_links(m.group(1)), hub)
 hub = re.sub(r"%LANGNAMES:([a-z0-9-]+)%", lambda m: " · ".join(i18n.lang(l)["name"] for l in hub_langs(m.group(1))), hub)
-leftover = re.findall(r"%(?:SITE|CITED:[^%]*|LANGS:[^%]*|LANGNAMES:[^%]*)%", hub)
+leftover = re.findall(r"%(?:SITE|CITED:[^%]*|LANGS:[^%]*|LANGNAMES:[^%]*|CARDS:[^%]*|VARS:[^%]*|PARTS|BOOKS|LINKED_FROM)%", hub)
 if leftover: sys.exit(f"hub has unfilled placeholders: {leftover}")
 hub = fonts.page_fonts(hub, preload=[(fonts.first_family(hub, "body"), 400), (fonts.first_family(hub, "display"), fonts.h1_weight(hub))])  # as tools/build.py
 hub = i18n.head_icons(hub.replace("</head>", i18n.ANALYTICS + "</head>", 1))
 (ROOT / "index.html").write_text(hub, encoding="utf-8")
 print("wrote index.html (hub)")
 card, card_src = ROOT / "share-card.png", ROOT / "hub" / "share-card.html"
-if not card.exists() or card.stat().st_mtime < max(card_src.stat().st_mtime, (ROOT / "site.json").stat().st_mtime):
+if not card.exists() or card.stat().st_mtime < max(card_src.stat().st_mtime, (ROOT / "site.json").stat().st_mtime):  # site.json: the address on the card
     subprocess.run([sys.executable, str(ROOT / "tools" / "share_card.py"), str(card_src), str(card)], check=True)
 (ROOT / "404.html").write_text(i18n.head_icons((ROOT / "hub" / "404.html").read_text(encoding="utf-8").replace("%SITE%", SITE)
                               .replace("</head>", i18n.ANALYTICS + "</head>", 1)), encoding="utf-8")
