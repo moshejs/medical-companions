@@ -18,13 +18,13 @@ Access notes:
 - In preclinical studies, tiotropium's protection against methacholine-induced bronchoconstriction "lasted longer than 24 hours" (label). This is why it is dosed once daily [[FDA-SpirivaHandiHaler]].
 - The Ventolin HFA label says albuterol (salbutamol) acts preferentially on β2-adrenergic receptors. β2-receptors predominate in bronchial smooth muscle. They also make up 10% to 50% of the β-receptors in the human heart, which "raises the possibility that even selective beta2-agonists may have cardiac effects" [[FDA-VentolinHFA]].
 - Ventolin HFA is labelled for "treatment or prevention of bronchospasm" in people aged 4 and older with reversible obstructive airway disease. The labelled dose is "2 inhalations by oral inhalation every 4 to 6 hours" [[FDA-VentolinHFA]].
-- The Stiolto Respimat label describes the LAMA-LABA pairing as combining "2 different classes of medication (an anticholinergic and a beta-agonist) that have different effects on clinical and physiological indices" [[FDA-Stiolto]].
+- The Stiolto Respimat label describes the LAMA-LABA pairing as combining 2 different drug classes, an anticholinergic and a beta-agonist, whose clinical and physiological effects differ [[FDA-Stiolto]].
 
 ### inhalers · Short-acting relievers (SABA, SAMA)
 - A Cochrane review of 13 crossover trials found that regular SABA use for at least 7 days in stable COPD gave a small rise in post-bronchodilator FEV1: weighted mean difference 0.14 L (95% CI 0.04 to 0.25) [[Sestini2002]].
 - In the same review, daily breathlessness scores improved with β2-agonists (SMD 1.33; 95% CI 1.0 to 1.65). Patients preferred β2-agonists to placebo almost 10 times more often (OR 9.04; 95% CI 4.64 to 17.61) [[Sestini2002]].
 - The SABA trials were too short and too small to tell anything reliable about long-term adverse effects or mortality (review authors' conclusion) [[Sestini2002]].
-- For flare-ups, GOLD 2023 says SABA "with or without short-acting anticholinergics (SAMA), are the initial bronchodilators for acute treatment" of an exacerbation, given by MDI "with a spacer device if necessary, or nebulization" [[Agusti2023]].
+- For flare-ups, GOLD 2023 says a SABA, alone or together with a short-acting anticholinergic (SAMA), is the first bronchodilator used for the acute treatment of an exacerbation, given by MDI "with a spacer device if necessary, or nebulization" [[Agusti2023]].
 - Every maintenance product in this pass is labelled as not for acute symptoms. Examples: Trelegy "NOT indicated for the relief of acute bronchospasm"; Stiolto "NOT indicated to treat acute deterioration of COPD"; Daliresp "is not a bronchodilator" [[FDA-Trelegy,FDA-Stiolto,FDA-Daliresp]].
 
 ### inhalers · LAMA: tiotropium and the UPLIFT trial
@@ -48,9 +48,9 @@ Access notes:
 - Cochrane (7 studies, 12,223 participants): tiotropium versus LABA reduced the number of people with one or more exacerbations (OR 0.86; 95% CI 0.79 to 0.93) and exacerbation-related hospitalisation (OR 0.87; 95% CI 0.77 to 0.99). Mortality did not differ [[Chong2012]].
 
 ### inhalers · Dual bronchodilation (LAMA + LABA)
-- The ATS 2020 guideline makes "a strong recommendation for the use of long-acting β2-agonist (LABA)/long-acting muscarinic antagonist (LAMA) combination therapy over LABA or LAMA monotherapy in patients with COPD and dyspnea or exercise intolerance" [[Nici2020]].
-- GOLD 2023 changed Group B: "a dual long-acting bronchodilator combination ... is now recommended since dual therapy is more effective than monotherapy, with similar side effects" [[Agusti2023]].
-- GOLD 2023: for Group E, "LAMA + LABA is also the recommended initial therapy, except for those patients with blood eosinophils ≥300 cells/μl, in whom starting triple therapy (LABA + LAMA + ICS) can be considered". GOLD calls this "a practical recommendation; direct evidence is not available" [[Agusti2023]].
+- The ATS 2020 guideline makes a strong recommendation to use a long-acting β2-agonist (LABA) and a long-acting muscarinic antagonist (LAMA) together, rather than a LABA or a LAMA alone, in people with COPD who have dyspnoea or exercise intolerance [[Nici2020]].
+- GOLD 2023 changed Group B: it now recommends a combination of two long-acting bronchodilators, because it judges dual therapy more effective than monotherapy with similar side effects [[Agusti2023]].
+- GOLD 2023: for Group E, LAMA + LABA is again the recommended starting treatment, unless blood eosinophils are ≥300 cells/μl, when starting with triple therapy (LABA + LAMA + ICS) can be considered. GOLD calls this "a practical recommendation; direct evidence is not available" [[Agusti2023]].
 - DYNAGITO randomised 7880 patients to tiotropium-olodaterol or tiotropium alone. The exacerbation rate ratio was 0.93 (99% CI 0.85 to 1.02; P=0.0498), which missed the trial's 0.01 significance target. The authors concluded the combination "did not reduce exacerbation rate as much as expected" [[Calverley2018]].
 - FLAME (3362 patients, all with at least one exacerbation in the previous year) compared indacaterol-glycopyrronium (LABA+LAMA) with salmeterol-fluticasone (LABA+ICS) over 52 weeks. The primary end point was the annual rate of all exacerbations: 3.59 versus 4.03 (rate ratio 0.89; 95% CI 0.83 to 0.96; P=0.003). The LABA+LAMA was both noninferior and superior [[Wedzicha2016]].
 - In FLAME the moderate-or-severe exacerbation rate was 0.98 versus 1.19 (rate ratio 0.83; 95% CI 0.75 to 0.91). Pneumonia occurred in 3.2% versus 4.8% (P=0.02). The benefit did not depend on baseline blood eosinophil count [[Wedzicha2016]].
@@ -66,15 +66,15 @@ Access notes:
 - SUMMIT reported no excess pneumonia: 5% placebo, 6% combination, 5% fluticasone furoate, 4% vilanterol [[Vestbo2016]].
 - Cochrane (43 studies): fluticasone increased serious (hospitalised) pneumonia (OR 1.78; 95% CI 1.50 to 2.12), which is 18 more per 1000 treated over 18 months (high quality). Budesonide also raised it (OR 1.62; 95% CI 1.00 to 2.62; 6 more per 1000 over 9 months), but less precisely [[Kew2014]].
 - In that review, neither ICS significantly changed overall mortality versus controls (high-quality evidence). Pneumonia deaths were too rare to draw conclusions [[Kew2014]].
-- ICS-containing labels carry a pneumonia warning. The Trelegy label says "Physicians should remain vigilant for the possible development of pneumonia in patients with COPD as clinical features of pneumonia and exacerbations frequently overlap" [[FDA-Trelegy]].
+- ICS-containing labels carry a pneumonia warning. The Trelegy label tells physicians to stay alert for pneumonia developing in patients with COPD, because the clinical features of pneumonia and of exacerbations often overlap [[FDA-Trelegy]].
 
 ### escalation · The blood eosinophil count as an ICS biomarker
 - In a secondary analysis of two fluticasone furoate/vilanterol trials (3177 patients), adding the ICS cut exacerbations by 29% in patients with eosinophils ≥2% (0.91 vs 1.28 per year). Below 2% the cut was 10% (0.79 vs 0.89; P=0.28) [[Pascoe2015]].
 - The ICS effect in that analysis rose with eosinophil percentage: 24% at ≥2–<4%, 32% at 4–<6% and 42% at ≥6%. The pneumonia increase with ICS did not depend on eosinophils [[Pascoe2015]].
 - In a pooled analysis of three budesonide-formoterol trials (4528 patients), the ICS reduced exacerbations at eosinophil counts of 0.10 × 10⁹/L (100 cells/µL) or more (rate ratio 0.75; 95% CI 0.57 to 0.99). Eosinophil count and smoking history were the only independent predictors of response [[Bafadhel2018]].
-- GOLD 2023: "Adding ICS has little or no effect at a blood eosinophil count of <100 cells/μl, whereas blood eosinophils ≥300 cells/μl identify patients with a strong likelihood of treatment benefit". Between 100 and 300 there is "a continuous gradation" [[Agusti2023]].
+- GOLD 2023: adding an ICS does little or nothing when the blood eosinophil count is <100 cells/μl, whereas a count of ≥300 cells/μl marks patients who have a strong likelihood of benefit. Between 100 and 300 there is "a continuous gradation" [[Agusti2023]].
 - GOLD 2023 adds that decisions "can be based on historical eosinophil counts" because repeatability is reasonable, though variability is greater at higher thresholds [[Agusti2023]].
-- GOLD 2023: "The use of LABA + ICS in COPD is no longer encouraged. If there is an indication for an ICS, then LABA + LAMA + ICS has been shown to be superior to LABA + ICS and is therefore the preferred choice" [[Agusti2023]].
+- GOLD 2023 no longer encourages LABA + ICS in COPD. Where an ICS is indicated, it prefers LABA + LAMA + ICS, which has been shown to be superior to LABA + ICS [[Agusti2023]].
 - GOLD 2023: if a patient with COPD has concomitant asthma, "they should be treated as if they have asthma" [[Agusti2023]].
 
 ### escalation · Triple therapy: IMPACT and ETHOS
@@ -87,7 +87,7 @@ Access notes:
 - Triple therapy with budesonide 320 µg versus glycopyrrolate-formoterol in ETHOS: rate ratio 0.76 (95% CI 0.69 to 0.83). Versus budesonide-formoterol: 0.87 (95% CI 0.79 to 0.95). The budesonide 160 µg triple gave 0.75 (0.69 to 0.83) and 0.86 (0.79 to 0.95) [[Rabe2020]].
 - In ETHOS, confirmed pneumonia occurred in 3.5–4.5% of the ICS-containing groups versus 2.3% with glycopyrrolate-formoterol [[Rabe2020]].
 - Triple products, as labelled: Trelegy Ellipta COPD dose is "1 actuation of TRELEGY ELLIPTA 100/62.5/25 mcg once daily". Breztri Aerosphere COPD dose is "2 inhalations of BREZTRI AEROSPHERE 160 mcg/9 mcg/4.8 mcg twice daily" (US labelling states the glycopyrrolate dose per actuation differently from ETHOS's 18 µg) [[FDA-Trelegy,FDA-Breztri,Rabe2020]].
-- The ATS 2020 guideline makes "a conditional recommendation for the use of triple therapy ... over dual therapy with LABA/LAMA in patients with COPD and dyspnea or exercise intolerance who have experienced one or more exacerbations in the past year" [[Nici2020]].
+- The ATS 2020 guideline makes a conditional recommendation for triple therapy rather than LABA/LAMA dual therapy in people with COPD who have dyspnoea or exercise intolerance and have had one or more exacerbations in the past year [[Nici2020]].
 
 ### escalation · Triple therapy and mortality
 - IMPACT's final vital-status analysis (99.6% of 10,355) counted 98 deaths (2.36%) with triple, 109 (2.64%) with FF/VI and 66 (3.19%) with UMEC/VI. Triple versus UMEC/VI: HR 0.72 (95% CI 0.53 to 0.99; P=0.042). Triple versus FF/VI: HR 0.89 (95% CI 0.67 to 1.16) [[Lipson2020]].
@@ -103,19 +103,19 @@ Access notes:
 - At week 18 in WISDOM, trough FEV1 fell 38 mL more in the withdrawal group than with continued ICS (P<0.001), and 43 mL more at week 52 [[Magnussen2014]].
 - SUNSET switched 1053 non-frequently-exacerbating patients from long-term triple therapy to indacaterol/glycopyrronium. Trough FEV1 fell by 26 mL (95% CI −53 to 1), which crossed the −50 mL noninferiority bound. The exacerbation rate did not differ (rate ratio 1.08; 95% CI 0.83 to 1.40) [[Chapman2018]].
 - In SUNSET, patients with ≥300 eosinophils/µL at baseline lost more lung function and had higher exacerbation risk after ICS withdrawal [[Chapman2018]].
-- The ERS 2020 guideline made a conditional recommendation for "the withdrawal of ICS in patients with COPD without a history of frequent exacerbations". It made a strong recommendation "not to withdraw ICS in patients with blood eosinophil counts ≥300 eosinophils·µL-1" [[Chalmers2020]].
+- The ERS 2020 guideline made a conditional recommendation to withdraw ICS in people with COPD who have no history of frequent exacerbations. It made a strong recommendation against withdrawing ICS when the blood eosinophil count is ≥300 eosinophils·µL-1 [[Chalmers2020]].
 - The ERS guideline also strongly recommends treatment "with one or two long-acting bronchodilators if ICS are withdrawn" [[Chalmers2020]].
-- ATS 2020: "a conditional recommendation for ICS withdrawal for patients with COPD receiving triple therapy (ICS/LABA/LAMA) if the patient has had no exacerbations in the past year" [[Nici2020]].
-- GOLD 2023: "ICS de-escalation can be considered if pneumonia or other considerable side effects develop. In case of a blood eosinophil count ≥300 cells/μl, ICS de-escalation is more likely to be associated with development of exacerbations" [[Agusti2023]].
+- ATS 2020 makes a conditional recommendation to withdraw the ICS in people with COPD on triple therapy (ICS/LABA/LAMA) who have had no exacerbations in the past year [[Nici2020]].
+- GOLD 2023: stepping the ICS down can be considered if pneumonia or other considerable side effects appear. With a blood eosinophil count of ≥300 cells/μl, stepping down is more likely to be followed by exacerbations [[Agusti2023]].
 
 ### escalation · GOLD 2023 follow-up algorithm (as published)
 - GOLD 2023 bases follow-up treatment on two treatable traits, "dyspnea and occurrence of exacerbations" [[Agusti2023]].
-- Persistent dyspnoea on one long-acting bronchodilator: "a step up to LABA + LAMA is recommended". If that fails, "clinicians should consider switching inhaler device or molecules, as well as investigating and treating other causes of dyspnea" [[Agusti2023]].
-- Exacerbations on monotherapy: "escalation to LABA + LAMA is recommended, except for patients with blood eosinophils ≥300 cells/μl, who may be escalated to LABA + LAMA + ICS" [[Agusti2023]].
-- Exacerbations on LABA + LAMA: "escalation to LABA + LAMA + ICS is recommended if they have blood eosinophils ≥100 cells/μl" [[Agusti2023]].
-- Exacerbations despite triple therapy, or eosinophils <100 cells/µL: "the addition of roflumilast (particularly in patients with chronic bronchitis and an FEV1 < 50% predicted) or a macrolide (particularly in patients who are not current smokers) may be considered" [[Agusti2023]].
-- GOLD 2023 notes that "Treatment escalation has not been systematically tested, and trials of de-escalation are limited to withdrawing ICS" [[Agusti2023]].
-- The ATS 2020 guideline makes "a conditional recommendation against the use of maintenance oral corticosteroids in patients with COPD and a history of severe and frequent exacerbations" [[Nici2020]].
+- Persistent dyspnoea on one long-acting bronchodilator: "a step up to LABA + LAMA is recommended". If that fails, GOLD says clinicians should think about changing the inhaler device or the molecules, and should look for and treat other causes of dyspnoea [[Agusti2023]].
+- Exacerbations on monotherapy: GOLD recommends stepping up to LABA + LAMA, unless blood eosinophils are ≥300 cells/μl, in which case the step may be to LABA + LAMA + ICS [[Agusti2023]].
+- Exacerbations on LABA + LAMA: GOLD recommends stepping up to LABA + LAMA + ICS when blood eosinophils are ≥100 cells/μl [[Agusti2023]].
+- Exacerbations despite triple therapy, or eosinophils <100 cells/µL: GOLD says adding roflumilast (especially with chronic bronchitis and an FEV1 < 50% predicted) or a macrolide (especially in people who do not currently smoke) may be considered [[Agusti2023]].
+- GOLD 2023 notes that stepping treatment up has not been tested in a systematic way, and that de-escalation trials have only looked at withdrawing ICS [[Agusti2023]].
+- The ATS 2020 guideline makes a conditional recommendation against maintenance oral corticosteroids in people with COPD who have a history of severe and frequent exacerbations [[Nici2020]].
 
 ### escalation · Roflumilast (oral PDE4 inhibitor)
 - The Daliresp label explains that roflumilast and its active metabolite inhibit PDE4, "a major cyclic-3′,5′-adenosine monophosphate (cyclic AMP)-metabolizing enzyme in lung tissue". The exact therapeutic mechanism "is not well defined" [[FDA-Daliresp]].
@@ -125,7 +125,7 @@ Access notes:
 - REACT (1945 patients with severe COPD, chronic bronchitis and ≥2 exacerbations on ICS/LABA): the primary Poisson analysis gave rate ratio 0.868 (95% CI 0.753 to 1.002; P=0.0529). The predefined negative-binomial sensitivity analysis gave 0.858 (0.740 to 0.995; P=0.0424) [[Martinez2015]].
 - In REACT, withdrawals due to adverse events were 11% with roflumilast versus 5% with placebo [[Martinez2015]].
 - Cochrane (roflumilast 28 trials, 18,046 participants): PDE4 inhibitors lowered the odds of exacerbation (OR 0.78; 95% CI 0.73 to 0.84; high certainty), or 5 more people exacerbation-free per 100 treated. The FEV1 gain was 49.33 mL, called "small, clinically insignificant" [[Janjua2020]].
-- The Daliresp indication: "to reduce the risk of COPD exacerbations in patients with severe COPD associated with chronic bronchitis and a history of exacerbations". The label states "DALIRESP 250 mcg is a starting dose, for the first 4 weeks of treatment only and is not the effective (therapeutic) dose" [[FDA-Daliresp]].
+- The Daliresp indication is lowering the risk of COPD exacerbations in people whose severe COPD comes with chronic bronchitis and a history of exacerbations. The label states that DALIRESP 250 mcg is only a starting dose, used for the first 4 weeks, and is not the effective (therapeutic) dose [[FDA-Daliresp]].
 - Daliresp label adverse reactions (8 controlled trials, n=4438 vs 4192): diarrhoea 9.5% versus 2.7%, weight decreased 7.5% versus 2.1%, nausea 4.7% versus 1.4%, insomnia 2.4% versus 1.0% [[FDA-Daliresp]].
 - The Daliresp label warns of psychiatric events including suicidality: 5.9% with roflumilast versus 3.3% with placebo reported psychiatric adverse reactions [[FDA-Daliresp]].
 
@@ -145,8 +145,8 @@ Access notes:
 - In BOREAS, pre-bronchodilator FEV1 rose by 160 mL versus 77 mL at week 12 (difference 83 mL; 95% CI 42 to 125), sustained to week 52. SGRQ improved by 3.4 points more than placebo (95% CI −5.5 to −1.3) [[Bhatt2023]].
 - NOTUS (935 patients, same design) confirmed the result: 0.86 versus 1.30 exacerbations per year (rate ratio 0.66; 95% CI 0.54 to 0.82; P<0.001) [[Bhatt2024,NCT04456673]].
 - In NOTUS, the FEV1 difference was 82 mL at week 12 and 62 mL at week 52 (P=0.02). Unlike BOREAS, SGRQ did not differ significantly at 52 weeks [[Bhatt2024]].
-- The FDA approved Dupixent "as an add-on maintenance treatment in adult patients with inadequately controlled chronic obstructive pulmonary disease (COPD) and an eosinophilic phenotype" on 2024-09-27 (BLA 761055, supplement S-064) [[FDA-Dupixent]].
-- The Dupixent label COPD dose: "Recommended dosage for adult patients is 300 mg given every 2 weeks (Q2W)" [[FDA-Dupixent]].
+- The FDA approved Dupixent on 2024-09-27 (BLA 761055, supplement S-064) as an add-on maintenance treatment for adults whose COPD has an eosinophilic phenotype and is not adequately controlled [[FDA-Dupixent]].
+- The Dupixent label COPD dose for adults is 300 mg every 2 weeks (Q2W) [[FDA-Dupixent]].
 
 ### escalation · Biologics for eosinophilic COPD: mepolizumab
 - The Nucala label describes mepolizumab as an IL-5 antagonist that blocks IL-5 from binding the IL-5 receptor α chain on eosinophils [[FDA-Nucala]].
@@ -154,7 +154,7 @@ Access notes:
 - MATINEE primary end point: 0.80 versus 1.01 moderate-or-severe exacerbations per year (rate ratio 0.79; 95% CI 0.66 to 0.94; P=0.01) [[Sciurba2025]].
 - In MATINEE, median time to first moderate or severe exacerbation was 419 versus 321 days (HR 0.77; 95% CI 0.64 to 0.93). Quality-of-life and symptom differences were not significant [[Sciurba2025]].
 - The MATINEE paper says eosinophilic inflammation is present in 20 to 40% of patients with COPD [[Sciurba2025]].
-- The FDA approved Nucala for "add-on maintenance treatment of adult patients with inadequately controlled chronic obstructive pulmonary disease (COPD) and an eosinophilic phenotype" on 2025-05-22 (BLA 125526, S-007). The approval letter calls this the complete response to an FDA action letter of 7 September 2018 on the same supplement [[FDA-Nucala]].
+- The FDA approved Nucala on 2025-05-22 (BLA 125526, S-007) as an add-on maintenance treatment for adults whose COPD has an eosinophilic phenotype and is not adequately controlled. The approval letter calls this the complete response to an FDA action letter of 7 September 2018 on the same supplement [[FDA-Nucala]].
 - The Nucala label COPD dose: "100 mg administered subcutaneously once every 4 weeks" [[FDA-Nucala]].
 - Synthesis (Established for the trial populations): two biologic classes have reduced moderate-or-severe exacerbation rates by about 20–34% in people already on triple therapy with eosinophils ≥300/µL. No head-to-head trial exists [[Bhatt2023,Bhatt2024,Sciurba2025]].
 
@@ -163,8 +163,8 @@ Access notes:
 - ENHANCE-1 (760 patients) and ENHANCE-2 (789) tested nebulised ensifentrine versus placebo in people aged 40–80 with moderate-to-severe symptomatic COPD. 69% and 55% were also taking a LAMA or LABA [[Anzueto2023]].
 - ENHANCE primary end point: average FEV1 AUC over 0–12 h improved by 87 mL (95% CI 55 to 119) in ENHANCE-1 and 94 mL (65 to 124) in ENHANCE-2, both P<0.001 [[Anzueto2023,NCT04535986,NCT04542057]].
 - Over 24 weeks, ensifentrine reduced the rate of moderate-or-severe exacerbations: rate ratio 0.64 (0.40 to 1.00; P=0.050) in ENHANCE-1 and 0.57 (0.38 to 0.87; P=0.009) in ENHANCE-2. Symptoms and quality of life improved in ENHANCE-1 but not ENHANCE-2 [[Anzueto2023]].
-- The FDA approved Ohtuvayre (NDA 217389) on 2024-06-26 as a Type 1 new molecular entity, "for the maintenance treatment of chronic obstructive pulmonary disease (COPD) in adult patients" [[FDA-Ohtuvayre]].
-- The Ohtuvayre label dose is "3 mg (one unit-dose ampule) twice daily ... by oral inhalation using a standard jet nebulizer with a mouthpiece" [[FDA-Ohtuvayre]].
+- The FDA approved Ohtuvayre (NDA 217389) on 2024-06-26 as a Type 1 new molecular entity, for maintenance treatment of COPD in adults [[FDA-Ohtuvayre]].
+- The Ohtuvayre label dose is 3 mg (one unit-dose ampule) twice daily, breathed in by mouth from a standard jet nebuliser fitted with a mouthpiece [[FDA-Ohtuvayre]].
 - Ohtuvayre label adverse reactions in the pooled 24-week population (n=975 vs 574): back pain 1.8% versus 1.0%, hypertension 1.7% versus 0.9%, urinary tract infection 1.3% versus 1.0%, diarrhoea 1.0% versus 0.7%. The label also warns of paradoxical bronchospasm and psychiatric events [[FDA-Ohtuvayre]].
 
 ### inhalers · US approval timeline (Drugs@FDA)
@@ -181,15 +181,15 @@ Access notes:
 ### technique · Device types
 - Dry powder inhalers have an internal resistance. They depend on the patient's own inspiratory flow to break the powder into particles smaller than 5 µm that can reach the lower airways. This de-aggregation happens inside the device and is helped by fast acceleration at the start of the breath [[Mahler2017]].
 - Peak inspiratory flow depends on effort and respiratory-muscle strength. Both can be reduced in COPD by hyperinflation, hypoxaemia and muscle wasting [[Mahler2017]].
-- Soft mist inhalers (Respimat) need priming. The Spiriva Respimat label says to actuate "toward the ground until an aerosol cloud is visible and then repeat the process three more times" before first use [[FDA-SpirivaRespimat]].
-- pMDIs need priming too. The Breztri Aerosphere label says to "Prime ... before first time use and re-prime if not used for more than 7 days" [[FDA-Breztri]].
-- The only ensifentrine formulation is a nebuliser solution, for "a standard jet nebulizer equipped with a mouthpiece, connected to an air compressor". The label says it should not be mixed with other drugs [[FDA-Ohtuvayre]].
+- Soft mist inhalers (Respimat) need priming. The Spiriva Respimat label says to spray the inhaler towards the ground until a cloud of aerosol can be seen, and then to spray it three more times, before first use [[FDA-SpirivaRespimat]].
+- pMDIs need priming too. The Breztri Aerosphere label says to prime the inhaler before its first use and to prime it again if it has gone unused for more than 7 days [[FDA-Breztri]].
+- The only ensifentrine formulation is a nebuliser solution, for use in a standard jet nebuliser that has a mouthpiece and runs from an air compressor. The label says it should not be mixed with other drugs [[FDA-Ohtuvayre]].
 - GOLD 2023: device choice depends on "availability, patient preferences, and ability to perform the correct inhalation maneuver". Regular assessment at follow-up "is necessary to maintain their effective use" [[Agusti2023]].
 
 ### technique · Peak inspiratory flow (PIF)
 - A handheld inspiratory flow meter with an adjustable dial can mimic a DPI's resistance. It checks whether a patient reaches an optimal PIF of at least 60 L/min [[Mahler2017]].
 - Observational studies cited by Mahler found suboptimal PIF (<60 L/min) in 19–78% of stable outpatients with COPD and 32–47% of inpatients before discharge after an exacerbation [[Mahler2017]].
-- Mahler suggests that if PIF is below 60 L/min, "a different delivery system, such as a metered-dose or soft mist inhaler or nebulized therapy, should be considered" (author's review, not a guideline) [[Mahler2017]].
+- Mahler suggests that if PIF is below 60 L/min, another way of delivering the drug should be considered, such as a metered-dose inhaler, a soft mist inhaler or a nebuliser (author's review, not a guideline) [[Mahler2017]].
 - In 123 patients hospitalised for an exacerbation, 52% had suboptimal PIF. They had higher 90-day COPD readmission rates (28.1% vs 13.6%; P=0.048) and fewer median days to COPD readmission (63.5 vs 144) [[Loh2017]].
 - In that cohort, PIF was the only variable that predicted days to COPD readmission in a multivariable model (P=0.041) (single-centre observational; Early evidence) [[Loh2017]].
 

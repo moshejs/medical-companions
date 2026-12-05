@@ -8,7 +8,7 @@ This file reports what trials, guidelines and labels say. It does not tell anyon
 
 Access notes:
 - NCBI E-utilities were rate-limited at times (the IP is shared with parallel passes). PubMed `esearch`/`esummary` found and confirmed most records, retrying after short pauses. Every abstract was read from its Europe PMC MEDLINE record.
-- The full GOLD 2023 report (with the detailed long-term oxygen criteria) is on goldcopd.org and is not indexed. The GOLD Executive Summary [[Agusti2023]] says the oxygen criteria "remain unchanged and are described in detail in the GOLD 2023 report". The published PaO2/SpO2 thresholds below therefore come from the ATS 2020 guideline [[Jacobs2020]], which quotes the NOTT and MRC entry criteria. The ATS text was read from the open full text (PMC7667898).
+- The full GOLD 2023 report (with the detailed long-term oxygen criteria) is on goldcopd.org and is not indexed. The GOLD Executive Summary [[Agusti2023]] says the oxygen criteria have not changed and that the full GOLD 2023 report sets them out in detail. The published PaO2/SpO2 thresholds below therefore come from the ATS 2020 guideline [[Jacobs2020]], which quotes the NOTT and MRC entry criteria. The ATS text was read from the open full text (PMC7667898).
 - **The NOTT survival anchor points are secondary-sourced.** The NOTT 1980 abstract gives only the 1.94 mortality ratio. The 12- and 24-month mortality figures (11.9% vs 20.6%; 22.4% vs 40.8%) were read from the NOTT row of the data table in the open systematic review [[Arif2022]] (PMC8859503). They are attributed to both NOTT1980 and Arif2022. The MRC figures come from the MRC abstract itself.
 
 ## Findings
@@ -19,14 +19,14 @@ Access notes:
 - Ipratropium gave a small, non-cumulative FEV1 benefit that disappeared when the inhaler was stopped. It "did not influence the long-term decline of FEV1" [[Anthonisen1994]].
 - In 3818 Lung Health Study participants with analysable results, people who stopped smoking gained an average of 47 mL (2%) in FEV1 in the year after quitting [[Scanlon2000]].
 - After that first year, sustained quitters lost FEV1 at half the rate of continuing smokers: 31 ± 48 versus 62 ± 55 mL per year (mean ± SD). The authors described this as comparable to never-smokers [[Scanlon2000]].
-- Respiratory symptoms did not predict change in lung function. Smokers with airflow obstruction benefited from quitting "despite previous heavy smoking, advanced age, poor baseline lung function, or airway hyperresponsiveness" [[Scanlon2000]].
-- Fletcher and Peto's cohort of London working men found that a susceptible smoker who stops "will not recover his lung function, but the average further rates of loss of FEV1 will revert to normal" [[Fletcher1977]].
+- Respiratory symptoms did not predict change in lung function. Smokers with airflow obstruction benefited from quitting even if they had smoked heavily, were older, had poor lung function at baseline or had hyperresponsive airways [[Scanlon2000]].
+- Fletcher and Peto's cohort of London working men found that a susceptible smoker who stops does not get his lost lung function back, but from then on his FEV1 falls, on average, at the normal rate [[Fletcher1977]].
 - At 5 years, 21.7% of the Lung Health Study special-intervention group had stopped smoking since entry, versus 5.4% of usual care [[Anthonisen2005]].
 - After up to 14.5 years, all-cause mortality was 8.83 versus 10.38 per 1000 person-years (special intervention versus usual care; P = 0.03). The hazard ratio for usual care versus intervention was 1.18 (95% CI 1.02–1.37) [[Anthonisen2005]].
 - Of the 731 deaths in that follow-up, 33% were from lung cancer, 22% from cardiovascular disease and 7.8% from non-cancer respiratory disease [[Anthonisen2005]].
-- The authors conclude that cessation programmes "can have a substantial effect on subsequent mortality, even when successful in a minority of participants" [[Anthonisen2005]].
+- The authors conclude that cessation programmes can make a substantial difference to later mortality even when only a minority of participants manage to quit [[Anthonisen2005]].
 - GOLD's figure of therapies with evidence of reduced mortality cites the 14.5-year Lung Health Study for smoking cessation, alongside long-term oxygen (NOTT, MRC), pulmonary rehabilitation, triple therapy (IMPACT, ETHOS), NIV and lung volume reduction surgery [[Agusti2023]].
-- GOLD 2023 states: "Approximately 40% of people with COPD continue to smoke despite knowing that they have the disease". It adds that "All patients who continue to smoke should be offered help and treatment to quit" [[Agusti2023]].
+- GOLD 2023 states that about 40% of people with COPD carry on smoking even though they know they have the disease. It adds that everyone who is still smoking should be offered help and treatment to stop [[Agusti2023]].
 
 ### quitting · Medicines and support that help people with COPD quit
 - A Cochrane review of 16 trials (13,123 participants) in smokers with COPD found high-quality evidence that pharmacotherapy plus high-intensity behavioural treatment beats placebo plus the same behavioural treatment (RR 2.53, 95% CI 1.83–3.50; 4 studies, 1540 participants) [[vanEerd2016]].
@@ -40,10 +40,10 @@ Access notes:
 - Cytisine helped more people quit than placebo (RR 1.30, 95% CI 1.15–1.47; moderate certainty) [[LivingstoneBanks2023]].
 - People taking varenicline were probably more likely to report serious adverse events (RR 1.23, 95% CI 1.01–1.48; moderate certainty). The estimates for cardiac (RR 1.20) and neuropsychiatric (RR 0.89) serious adverse events had confidence intervals compatible with both benefit and harm [[LivingstoneBanks2023]].
 - Across 133 trials (64,640 participants), any form of NRT raised long-term abstinence compared with control (RR 1.55, 95% CI 1.49–1.61). The pooled RRs were gum 1.49, patch 1.64, tablets/lozenges 1.52, inhalator 1.90 and nasal spray 2.02 [[HartmannBoyce2018]].
-- The NRT review concluded that NRTs "increase the rate of quitting by 50% to 60%, regardless of setting". NRT can rarely cause non-ischaemic chest pain and palpitations (OR 1.88 for chest pains or palpitations) [[HartmannBoyce2018]].
+- The NRT review concluded that NRTs raise the quit rate by 50% to 60% whatever the setting. NRT can rarely cause non-ischaemic chest pain and palpitations (OR 1.88 for chest pains or palpitations) [[HartmannBoyce2018]].
 - Across 52 trials (19,488 participants), combining pharmacotherapy with behavioural support increased quitting compared with usual care or brief advice (RR 1.83, 95% CI 1.68–1.98). The effect was larger when people were recruited in healthcare settings (RR 1.97) [[Stead2016]].
 - That review left the Lung Health Study out of pooling because its very intensive programme produced a much larger effect (RR 3.88, 95% CI 3.35–4.50) [[Stead2016]].
-- An ERS expert statement notes that many people with pulmonary diseases "are not given specific advice on the benefits or referred for intensive cessation treatments and, therefore, continue smoking". It also describes managing people who find it hard to quit with standard approaches [[JimenezRuiz2015]].
+- An ERS expert statement notes that many people with pulmonary diseases get no specific advice about the benefits of quitting and no referral for intensive cessation treatment, and so carry on smoking. It also describes managing people who find it hard to quit with standard approaches [[JimenezRuiz2015]].
 
 ### quitting · Neuropsychiatric safety: EAGLES and the varenicline label
 - EAGLES randomised 8144 motivated smokers, with and without psychiatric disorders, at 140 centres in 16 countries. The arms were varenicline 1 mg twice a day, bupropion 150 mg twice a day, nicotine patch 21 mg/day with taper, or placebo, each for 12 weeks [[Anthenelli2016]].
@@ -59,10 +59,10 @@ Access notes:
 - Among people abstinent at 1 year in that trial, 80% in the e-cigarette group were still using their product at 52 weeks, versus 9% in the NRT group [[Hajek2019]].
 - The e-cigarette group reported greater declines in cough and phlegm from baseline. Throat or mouth irritation was more common with e-cigarettes (65.3% vs 51.2%) and nausea more common with NRT (37.9% vs 31.3%) [[Hajek2019]].
 - The 2024 Cochrane living review (88 studies, 27,235 participants) found high-certainty evidence that nicotine e-cigarettes increase quit rates compared with NRT (RR 1.59, 95% CI 1.29–1.93). That might mean four more quitters per 100 [[Lindson2024]].
-- The review found no evidence of serious harm from nicotine e-cigarettes, but "the longest follow-up was two years and the number of studies was small" (Early evidence for long-term safety) [[Lindson2024]].
+- The review found no evidence of serious harm from nicotine e-cigarettes, but follow-up was two years at most and the studies were few (Early evidence for long-term safety) [[Lindson2024]].
 
 ### quitting · Vaccines
-- GOLD 2023 states that, "Depending on local guidelines, patients should be offered vaccination against influenza, pneumococcus, COVID-19, pertussis, and herpes zoster, if they have not already received these" [[Agusti2023]].
+- GOLD 2023 states that, depending on local guidelines, people with COPD should be offered vaccines against influenza, pneumococcus, COVID-19, pertussis and herpes zoster if they have not yet had them [[Agusti2023]].
 - GOLD 2023 also states that people with COPD "should have COVID-19 vaccination in line with national guidelines" [[Agusti2023]].
 - In the Cochrane review of influenza vaccine for COPD, inactivated vaccine reduced total exacerbations per vaccinated person compared with placebo (MD −0.37, 95% CI −0.64 to −0.11; 2 RCTs, 180 participants; low-quality evidence) [[Kopsaftis2018]].
 - The influenza benefit came from fewer "late" exacerbations, those 3–4 or more weeks after vaccination (MD −0.39). There was no increase in early exacerbations, and local reactions were mild and transient [[Kopsaftis2018]].
@@ -75,11 +75,11 @@ Access notes:
 - On 26 June 2024, ACIP recommended a single dose of any FDA-approved RSV vaccine (Arexvy, Abrysvo or mResvia) for all adults aged ≥ 75 and for adults aged 60–74 at increased risk of severe RSV disease. It stated that people already vaccinated "should not receive another dose" [[Britton2024]].
 
 ### rehab · What pulmonary rehabilitation is
-- The ATS/ERS 2013 statement defines pulmonary rehabilitation as "a comprehensive intervention based on a thorough patient assessment followed by patient-tailored therapies that include, but are not limited to, exercise training, education, and behavior change, designed to improve the physical and psychological condition of people with [chronic respiratory disease] and to promote the long-term adherence to health-enhancing behaviors" (as quoted in the 2023 ATS guideline) [[Spruit2013,Rochester2023]].
+- The ATS/ERS 2013 statement defines pulmonary rehabilitation as a comprehensive intervention that starts from a thorough assessment of the patient and then delivers therapies tailored to that person, with exercise training, education and behaviour change among them. Its aims are to improve the physical and psychological condition of people with chronic respiratory disease and to support lasting adherence to health-enhancing behaviours (as given in the 2023 ATS guideline) [[Spruit2013,Rochester2023]].
 - The 2013 statement adds new evidence on rehabilitation in acutely ill people with COPD, its role in chronic disease management, and the role of health behaviour change in keeping the benefits [[Spruit2013]].
 - The 2023 ATS guideline makes a strong recommendation for pulmonary rehabilitation in adults with stable COPD and after hospitalisation for an exacerbation (moderate-quality evidence for both) [[Rochester2023]].
 - The same guideline makes a strong recommendation to offer a choice of centre-based rehabilitation or telerehabilitation. It makes a conditional recommendation for either supervised maintenance or usual care after the first programme (low-quality evidence) [[Rochester2023]].
-- The 2023 ATS guideline states that "Less than 5% of people with COPD who may benefit from PR receive it" [[Rochester2023]].
+- The 2023 ATS guideline states that fewer than 5% of the people with COPD who could benefit from PR actually get it [[Rochester2023]].
 - GOLD 2023 states that patients with high symptom burden and exacerbation risk (GOLD groups B and E) "should be recommended to take part in a formal PR program". It also says tele-rehabilitation "is safe and has similar benefits to those of center-based PR" [[Agusti2023]].
 
 ### rehab · What it achieves in stable COPD
@@ -87,7 +87,7 @@ Access notes:
 - Rehabilitation improved Chronic Respiratory Questionnaire domains beyond the 0.5-unit minimal important difference: dyspnoea MD 0.79, fatigue 0.68, emotional function 0.56 and mastery 0.71 [[McCarthy2015]].
 - SGRQ total score improved by 6.89 points (95% CI −9.26 to −4.52), more than the 4-unit threshold [[McCarthy2015]].
 - Six-minute walk distance improved by 43.93 m (95% CI 32.64–55.21; 38 studies, 1879 participants). Maximal exercise improved by 6.77 W [[McCarthy2015]].
-- The Cochrane authors concluded that "additional RCTs comparing pulmonary rehabilitation and conventional care in COPD are not warranted" [[McCarthy2015]].
+- The Cochrane authors concluded that further RCTs comparing pulmonary rehabilitation with conventional care in COPD are not needed [[McCarthy2015]].
 - Exercise-only programmes and programmes with more complex add-ons did not differ significantly in effect. Hospital-based programmes showed larger CRQ effects than community-based ones, but the authors warn this may be confounded [[McCarthy2015]].
 
 ### rehab · After an exacerbation, and when to start
@@ -96,7 +96,7 @@ Access notes:
 - In 197,376 US Medicare beneficiaries hospitalised for COPD in 2014, only 2721 (1.5%) started pulmonary rehabilitation within 90 days of discharge [[Lindenauer2020]].
 - One-year mortality was 7.3% in those who started within 90 days versus 19.6% in those who started later or never (HR 0.63, 95% CI 0.57–0.69). Every 3 additional sessions was associated with lower risk (HR 0.91). The authors caution that residual confounding is possible (observational) [[Lindenauer2020]].
 - An early rehabilitation programme started within 48 hours of admission (389 patients, 82% with COPD) did not reduce 12-month readmissions: 62% versus 58% (HR 1.1, 95% CI 0.86–1.43) [[Greening2014]].
-- In that trial, 1-year mortality was higher in the intervention group (OR 1.74, 95% CI 1.05–2.88). The authors suggest that progressive exercise beyond standard physiotherapy "should not be started during the early stages of the acute illness" [[Greening2014]].
+- In that trial, 1-year mortality was higher in the intervention group (OR 1.74, 95% CI 1.05–2.88). The authors suggest that progressive exercise beyond standard physiotherapy should not begin while the acute illness is in its early stages [[Greening2014]].
 
 ### rehab · Home-based and telerehabilitation
 - In a 166-person equivalence trial, home-based rehabilitation (one home visit plus seven weekly physiotherapist phone calls) was non-inferior to centre-based rehabilitation for 6MWD at the end of the programme (difference +18.6 m favouring home) [[Holland2017]].
@@ -117,11 +117,11 @@ Access notes:
 - ATS 2020 reports the entry criteria of the two founding trials:
   - NOTT: PaO2 ≤ 55 mm Hg, or ≤ 59 mm Hg plus oedema, haematocrit ≥ 55% or P pulmonale.
   - MRC: PaO2 40–60 mm Hg (5.3–8.0 kPa) with at least one prior episode of ankle oedema [[Jacobs2020]].
-- The Cochrane review of domiciliary oxygen concluded that long-term home oxygen "improved survival in a selected group of COPD patients with severe hypoxaemia (arterial PaO2 less than 55 mm Hg (8.0 kPa))" [[Cranston2005]].
+- The Cochrane review of domiciliary oxygen concluded that long-term home oxygen improved survival in selected people with COPD and severe hypoxaemia, which it gave as an arterial PaO2 below 55 mm Hg (8.0 kPa) [[Cranston2005]].
   - The review gives 55 mm Hg as 8.0 kPa. 55 mm Hg is about 7.3 kPa, and ATS 2020 pairs 55 mm Hg with 7.3 kPa [[Jacobs2020]].
 - Cochrane found no survival benefit from home oxygen in mild to moderate hypoxaemia, or in people whose only desaturation was at night [[Cranston2005]].
-- The BTS 2015 home oxygen guideline covers assessment, follow-up and risk assessment, "particularly in the clinically challenging area of home oxygen users who smoke". Its numeric PaO2 thresholds were not read here (full text not accessed) [[Hardinge2015]].
-- GOLD 2023 states that the criteria for prescribing long-term oxygen and ventilatory support "remain unchanged and are described in detail in the GOLD 2023 report" [[Agusti2023]].
+- The BTS 2015 home oxygen guideline covers assessment, follow-up and risk assessment, with particular attention to the clinically difficult question of home oxygen users who smoke. Its numeric PaO2 thresholds were not read here (full text not accessed) [[Hardinge2015]].
+- GOLD 2023 states that the criteria for prescribing long-term oxygen and ventilatory support have not changed and that the full GOLD 2023 report sets them out in detail [[Agusti2023]].
 
 ### oxygen · NOTT and MRC: the survival trials
 - NOTT randomised 203 people with hypoxaemic COPD at six centres. The arms were continuous oxygen or 12-hour nocturnal oxygen, with follow-up for at least 12 months (mean 19.3 months) [[NOTT1980]].
@@ -134,7 +134,7 @@ Access notes:
   - pH < 7.40: 16.0% vs 42.2% [[Jacobs2020]].
 - The MRC trial enrolled 87 people under 70 with chronic bronchitis or emphysema, severe hypoxaemia, CO2 retention and a history of heart failure. They were randomised to oxygen by nasal prongs for at least 15 h daily (usually 2 L/min) or no oxygen [[MRC1981]].
 - In MRC, 19 of 42 oxygen-treated patients (45%) died over 5 years, versus 30 of 45 controls (67%) [[MRC1981]].
-- In the 66 men in MRC, "the survival advantage of oxygen did not emerge until 500 days had elapsed". Of the 12 female controls, 8 were dead at 3 years [[MRC1981]].
+- In the 66 men in MRC, oxygen showed no survival advantage until 500 days had passed. Of the 12 female controls, 8 were dead at 3 years [[MRC1981]].
 - ATS 2020 summarises MRC as a 5-year mortality risk reduction of 59% (RR 0.41, 95% CI 0.17–0.98). It did not pool the two trials because their thresholds, comparators, durations and time points differ [[Jacobs2020]].
 - The Cochrane review reports Peto ORs for mortality of 0.45 (95% CI 0.25–0.81) for NOTT at 24 months and 0.42 (95% CI 0.18–0.98) for MRC over 5 years [[Cranston2005]].
 
@@ -184,13 +184,13 @@ Access notes:
 - Pneumothorax was the most common serious adverse event in LIBERATE, in 26.6% of valve patients between the procedure and day 45. Four deaths occurred in the valve group during that phase [[Criner2018]].
 - IMPACT (93 patients with homogeneous emphysema and no collateral ventilation on Chartis): FEV1 changed by +13.7% with valves versus −3.2% with standard care at 3 months (difference 17.0%). Pneumothorax occurred in 25.6% [[Valipour2016]].
 - EMPROVE (172 patients, Spiration valve versus medical management): FEV1 differed by 0.101 L at 6 months and 0.099 L at 12 months. Serious thoracic adverse events were 31.0% versus 11.9%, mainly a 12.4% rate of serious pneumothorax [[Criner2019]].
-- The FDA approved the Zephyr Endobronchial Valve System (PMA P180002) on 29 June 2018 for "adult patients with hyperinflation associated with severe emphysema in regions of the lung that have little to no collateral ventilation" [[FDA-Zephyr]].
+- The FDA approved the Zephyr Endobronchial Valve System (PMA P180002) on 29 June 2018 for adults with hyperinflation from severe emphysema in parts of the lung where collateral ventilation is slight or absent [[FDA-Zephyr]].
 - The FDA approved the Spiration Valve System (PMA P180007) on 3 December 2018 for adults with breathlessness and hyperinflation from severe emphysema "in regions of the lung that have low collateral ventilation" [[FDA-Spiration]].
 
 ### advanced · Lung transplantation
 - The 2021 ISHLT consensus calls the BODE index "the most familiar" prognostic model for COPD transplant timing, but notes it overestimated mortality in transplant candidates [[Leard2021]].
   - In OPTN/UNOS candidates, median survival in BODE quartile 4 (7–10) was 59 months, versus 37 months in the original BODE cohort.
-- ISHLT 2021 states that a BODE score of 7–10 "still appears to identify a group of transplant-eligible patients whose predicted median survival without transplant is less than the observed median survival of patients with COPD post-transplant (6.0 years)". It "therefore stands as the best guideline for listing patients" [[Leard2021]].
+- ISHLT 2021 states that a BODE score of 7–10 still seems to pick out transplant-eligible patients whose predicted median survival without a transplant is shorter than the median survival seen in people with COPD after transplant (6.0 years). It "therefore stands as the best guideline for listing patients" [[Leard2021]].
 - ISHLT 2021 names FEV1 < 20% predicted as an additional listing consideration. It names pulmonary hypertension, chronic hypercapnia and severe exacerbations as other mortality factors that may influence listing [[Leard2021]].
 - ISHLT 2021 suggests referral for consultation in patients with BODE 5–6 and FEV1 20–25% predicted. It also suggests referral for a BODE increase of more than 1 over 24 months or a pulmonary artery-to-aorta diameter ratio > 1 on CT [[Leard2021]].
 - In 9883 people with COPD in the ISHLT registry (1987–2006), median survival after lung transplantation was 5.0 years [[Thabut2008]].
@@ -205,7 +205,7 @@ Access notes:
 - EXACTLE (77 PiZ subjects, Prolastin 60 mg/kg weekly versus placebo for 2–2.5 years) found a trend toward slower CT density loss (P = 0.049–0.084 across methods) and no change in exacerbation frequency [[Dirksen2009]].
 
 ### advanced · Palliative care and breathlessness
-- GOLD 2023 states: "All patients with advanced COPD should be considered for end-of-life and palliative care support to optimize symptom control and allow patients and their families to make informed choices about future management" [[Agusti2023]].
+- GOLD 2023 states that everyone with advanced COPD should be considered for end-of-life and palliative care support, so that symptoms are controlled as well as possible and patients and families can make informed choices about what comes next [[Agusti2023]].
 - In a randomised trial of 105 people with advanced disease and refractory breathlessness, a breathlessness support service combining palliative care, respiratory medicine, physiotherapy and occupational therapy improved breathlessness mastery (MD 0.58, 95% CI 0.01–1.15) [[Higginson2014]].
 - Six-month survival in that trial was 94% (50/53) with the service versus 75% (39/52) with usual care. The survival difference was significant for COPD and interstitial lung disease, and the authors say it "requires further investigation" (Early evidence) [[Higginson2014]].
 - A handheld fan directed at the face for 5 minutes reduced breathlessness compared with directing it at the legs (P = 0.003; 50 participants, crossover) [[Galbraith2010]].

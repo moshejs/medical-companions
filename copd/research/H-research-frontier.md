@@ -20,7 +20,7 @@ Access notes:
 
 ### frontier · Why new routes are needed
 - In COURSE, patients already on triple inhaled therapy with at least two exacerbations in the previous year still had 2.11 moderate or severe exacerbations per year on placebo. This is the unmet need that the newer add-on biologics target [[Singh2025COURSE]].
-- Three newer drugs have reached US labels for COPD so far. Dupilumab and mepolizumab are labelled as add-on maintenance treatment for adults with inadequately controlled COPD and an eosinophilic phenotype. Ensifentrine is labelled for maintenance treatment of COPD in adults (Established) [[FDA-Dupixent,FDA-Nucala,FDA-Ohtuvayre]].
+- Three newer drugs have reached US labels for COPD so far. Dupilumab and mepolizumab are labelled as add-on maintenance treatment for adults whose COPD has an eosinophilic phenotype and is not adequately controlled. Ensifentrine is labelled for maintenance treatment of COPD in adults (Established) [[FDA-Dupixent,FDA-Nucala,FDA-Ohtuvayre]].
 - The eosinophil-targeted route is therefore Established, but only for a subgroup. MATINEE notes that eosinophilic inflammation is present in 20 to 40% of patients with COPD [[Sciurba2025]].
 - The "treatable traits" proposal (2016) treats asthma and COPD as a continuum of diseases with shared mechanisms (endotypes) and observable features (phenotypes) that call for individualised treatment. Its working definition of precision medicine is treatment based on genetic, biomarker, phenotypic or psychosocial characteristics (Hypothesis, now partly tested) [[Agusti2016]].
 

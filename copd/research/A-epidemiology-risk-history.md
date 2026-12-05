@@ -15,12 +15,12 @@ Access notes:
 ## Findings
 
 ### what · Definition
-- GOLD 2023 defines COPD as "a heterogeneous lung condition characterized by chronic respiratory symptoms (dyspnea, cough, expectoration, and/or exacerbations) due to abnormalities of the airways (bronchitis, bronchiolitis) and/or alveoli (emphysema) that cause persistent, often progressive, airflow obstruction" [[Agusti2023]].
+- GOLD 2023 defines COPD as a lung condition that differs from person to person and is marked by long-lasting respiratory symptoms (dyspnoea, cough, sputum production and/or exacerbations). The symptoms come from abnormalities of the airways (bronchitis, bronchiolitis) and/or the alveoli (emphysema), which produce airflow obstruction that persists and often progresses [[Agusti2023]].
 - GOLD 2023 deliberately separates this definition from epidemiology, causes, risk factors and diagnostic criteria, which it discusses on their own [[Agusti2023]].
 - Diagnosis needs a post-bronchodilator FEV1/FVC ratio below 0.7 on forced spirometry, in someone with symptoms (dyspnoea, chronic cough or sputum, recurrent lower respiratory infections) and/or exposure to risk factors [[Agusti2023]].
 - GOLD 2023 notes that airflow obstruction that is not fully reversible is not specific for COPD; it also occurs in asthma and other diseases, so clinical context and risk factors must be considered [[Agusti2023]].
 - If the post-bronchodilator ratio on a single test falls between 0.60 and 0.80, GOLD 2023 advises confirming it with repeat spirometry on a separate occasion [[Agusti2023]].
-- GOLD 2023 describes COPD as resulting from dynamic, cumulative and repeated gene–environment interactions over the lifetime that damage the lungs and/or alter their normal development or ageing ("GETomics") [[Agusti2023]].
+- GOLD 2023 describes COPD as the product of gene–environment interactions that build up and recur across a lifetime, harming the lungs and/or changing how they normally develop or age ("GETomics") [[Agusti2023]].
 - The 2001 NHLBI/WHO GOLD workshop summary was the first GOLD global strategy for diagnosis, management and prevention of COPD [[Pauwels2001,Petty2006]].
 - The 2006 history review defined COPD (following GOLD 2001) as chronic airflow obstruction that is progressive and only partly reversible, including chronic bronchitis, emphysema and chronic asthmatic bronchitis [[Petty2006]].
 
@@ -240,7 +240,7 @@ Access notes:
 6. Kicker: 2001–2023. Title: GOLD. From the 2001 global strategy to the 2023 definition, etiotypes and ABE tool [[Pauwels2001,Agusti2023]].
 
 ### Exam hooks
-- GOLD 2023 definition: a heterogeneous lung condition with chronic respiratory symptoms due to airway and/or alveolar abnormalities causing persistent, often progressive airflow obstruction [[Agusti2023]].
+- GOLD 2023 definition: a heterogeneous lung condition in which airway and/or alveolar abnormalities cause chronic respiratory symptoms and persistent, often progressive airflow obstruction [[Agusti2023]].
 - Diagnosis needs post-bronchodilator FEV1/FVC below 0.7; repeat the test if a single result is between 0.60 and 0.80 [[Agusti2023]].
 - Global prevalence (ages 30–79, 2019): 10.3% GOLD vs 7.6% LLN; 391.9 million people; 80.5% in LMICs [[Adeloye2022]].
 - COPD caused 3.3 million deaths in 2019; deaths rose from 2.5 million in 1990 while the age-standardised death rate fell 41.7% [[Safiri2022]].

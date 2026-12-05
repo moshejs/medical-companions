@@ -12,7 +12,7 @@ Access notes:
 ## Findings
 
 ### lungs · Definition and the two lesions
-- GOLD 2023 defines COPD as "a heterogeneous lung condition" with chronic respiratory symptoms caused by abnormalities of the airways (bronchitis, bronchiolitis) and/or alveoli (emphysema) that cause persistent, often progressive, airflow obstruction [[Agusti2023]].
+- GOLD 2023 defines COPD as "a heterogeneous lung condition" in which abnormalities of the airways (bronchitis, bronchiolitis) and/or the alveoli (emphysema) give rise to long-lasting respiratory symptoms and to airflow obstruction that persists and often progresses [[Agusti2023]].
 - GOLD 2023 describes COPD as the result of gene–environment interactions over a lifetime that damage the lungs and/or change their normal development or ageing [[Agusti2023]].
 - A 2015 Nature Reviews primer describes COPD as obstruction of the small airways (chronic obstructive bronchiolitis) plus emphysema, which together cause air trapping and breathlessness on exertion. The inflammation is usually corticosteroid resistant, and the disease involves accelerated lung ageing and abnormal repair (Established) [[Barnes2015]].
 - Hogg (Lancet 2004) explains airflow limitation as a prolonged time constant for lung emptying: small conducting airways have more resistance, and emphysema makes the lung more compliant [[Hogg2004Lancet]].

@@ -17,7 +17,7 @@ Call-now box (for every page built from this file): A COPD flare-up can become a
 ## Findings
 
 ### flareups · What an exacerbation is: the Rome definition (GOLD 2023)
-- GOLD 2023 adopted the Rome proposal, which defines an exacerbation of COPD (ECOPD) as "an event characterized by dyspnea and/or cough and sputum that worsen over ≤14 days, which may be accompanied by tachypnea and/or tachycardia and is often associated with increased local and systemic inflammation caused by airway infection, pollution, or other insult to the airways" [[Agusti2023,Celli2022]].
+- GOLD 2023 adopted the Rome proposal, which defines an exacerbation of COPD (ECOPD) as an episode in which breathlessness and/or cough and sputum get worse over ≤14 days. A fast breathing rate and/or a fast heart rate may come with it, and it is often linked to more local and systemic inflammation set off by airway infection, pollution or another insult to the airways [[Agusti2023,Celli2022]].
 - GOLD 2023 says the previous definition ("acute worsening of respiratory symptoms that results in additional therapy") was "highly non-specific". It graded severity after the fact (mild, moderate, severe) by how much healthcare was used, which GOLD calls "useless to guide treatment at the point of care" [[Agusti2023]].
 - Rome grades severity at the point of care with dyspnoea on a 0–10 visual analogue scale (VAS), respiratory rate, heart rate, resting oxygen saturation (and its change from baseline) and C-reactive protein (CRP). An ABG is added in emergency or hospital settings to decide on ventilatory support [[Agusti2023,Celli2022]].
 - Rome "mild" thresholds: VAS dyspnoea <5, respiratory rate <24 breaths/min, heart rate <95 bpm, resting SpO2 ≥92% on air (or the usual oxygen prescription) with a change of ≤3% (when known), and CRP <10 mg/L (if obtained) [[Jacobson2023,Celli2022]].
@@ -46,7 +46,7 @@ Call-now box (for every page built from this file): A COPD flare-up can become a
 ### flareups · Frequent exacerbators
 - In ECLIPSE (2138 patients followed for 3 years), first-year exacerbation rates were 0.85 per person in GOLD stage 2, 1.34 in stage 3 and 2.00 in stage 4 [[Hurst2010]].
 - Frequent exacerbations (two or more in the first year) occurred in 22% of stage 2, 33% of stage 3 and 47% of stage 4 patients [[Hurst2010]].
-- In ECLIPSE, "the single best predictor of exacerbations, across all GOLD stages, was a history of exacerbations". The phenotype was stable over 3 years. It was also linked to reflux or heartburn, worse quality of life and a raised white-cell count [[Hurst2010]].
+- In ECLIPSE, a history of exacerbations predicted further exacerbations better than any other single factor, at every GOLD stage. The phenotype was stable over 3 years. It was also linked to reflux or heartburn, worse quality of life and a raised white-cell count [[Hurst2010]].
 - In 99,574 UK primary care patients followed for up to 10 years, around one quarter never had an exacerbation [[Rothnie2018]].
 - In that cohort, the number of exacerbations in year 1 predicted the long-term rate in a graded way: HR 1.71 for one event up to HR 3.41 for five or more [[Rothnie2018]].
 - Frequent moderate exacerbations raised the risk of death in a graded way (HR 1.10 for two up to 1.57 for five or more). A severe (hospitalised) exacerbation carried HR 1.79 [[Rothnie2018]].
@@ -61,7 +61,7 @@ Call-now box (for every page built from this file): A COPD flare-up can become a
 ### flareups · Prevention (overview; drug detail is in pass D)
 - A Lancet review lists inhaled corticosteroids, long-acting bronchodilators and their combinations as reducing exacerbation frequency and severity. It calls pulmonary rehabilitation, self-management and home ventilatory support "increasingly important" [[WedzichaSeemungal2007]] (Established).
 - The CHEST/Canadian Thoracic Society guideline grouped prevention into non-pharmacological, inhaled and oral therapies [[Criner2015]].
-- The ECLIPSE authors conclude that the frequent-exacerbator susceptibility "has implications for the targeting of exacerbation-prevention strategies across the spectrum of disease severity" [[Hurst2010]].
+- The ECLIPSE authors conclude that the frequent-exacerbator susceptibility matters for how exacerbation-prevention strategies are aimed, at every level of disease severity [[Hurst2010]].
 - Suissa and colleagues propose "delaying the second severe exacerbation" as a strategic target for COPD management [[Suissa2012]].
 
 ### hospital · Mortality and natural history after admission
@@ -87,7 +87,7 @@ Call-now box (for every page built from this file): A COPD flare-up can become a
 - A Cochrane review of 8 trials (870 patients) found hospital at home reduced readmissions compared with inpatient care (RR 0.76, 95% CI 0.59–0.99). The mortality trend (RR 0.65, 0.40–1.04) was not significant. Trials excluded people with arterial pH <7.35 [[Jeppesen2012]].
 
 ### hospital · Bronchodilators
-- GOLD 2023: SABA, with or without SAMA, are the initial bronchodilators for an exacerbation, given by MDI with a spacer if needed, or by nebuliser. If a nebuliser is used, "air-driven is preferable to oxygen-driven nebulization to avoid the potential risk of increasing PaCO2" [[Agusti2023]].
+- GOLD 2023: SABA, with or without SAMA, are the initial bronchodilators for an exacerbation, given by MDI with a spacer if needed, or by nebuliser. If a nebuliser is used, GOLD prefers one driven by air rather than by oxygen, because of the possible risk of raising PaCO2 [[Agusti2023]].
 - GOLD 2023 recommends continuing long-acting bronchodilators during the exacerbation, or starting them as soon as possible before discharge. It does not recommend IV methylxanthines because of lack of efficacy and significant side effects [[Agusti2023]].
 - The BTS 2017 oxygen guideline says nebulised bronchodilators for patients with hypercapnic acidosis should be given by ultrasonic nebuliser or by a jet nebuliser driven by compressed air, with supplemental oxygen by nasal cannulae [[ODriscoll2017Summary]].
 - For ambulances using oxygen-driven nebulisers in known COPD, the BTS guideline says to limit oxygen-driven nebulisation to 6 minutes [[ODriscoll2017Summary]].
@@ -101,7 +101,7 @@ Call-now box (for every page built from this file): A COPD flare-up can become a
 - In 210 inpatients, 5 days of oral prednisolone 60 mg was non-inferior to IV prednisolone 60 mg: 90-day treatment failure was 56.3% (oral) versus 61.7% (IV) [[deJong2007]].
 - REDUCE (314 emergency patients, 92% admitted) compared prednisone 40 mg daily for 5 versus 14 days. Re-exacerbation within 180 days was 37.2% versus 38.4% (HR 0.95, 90% CI 0.70–1.29; non-inferior) [[Leuppi2013]].
 - In REDUCE, cumulative prednisone dose was 379 mg (5 days) versus 793 mg (14 days) [[Leuppi2013]].
-- GOLD 2023 states: "A dose of 40 mg prednisone-equivalent per day for 5 days is recommended". Longer courses "increase the risk of pneumonia and mortality", and oral prednisolone is "equally effective to intravenous administration" [[Agusti2023]].
+- GOLD 2023 recommends 40 mg prednisone-equivalent a day for 5 days. Longer courses "increase the risk of pneumonia and mortality", and oral prednisolone is "equally effective to intravenous administration" [[Agusti2023]].
 - ERS/ATS 2017 made conditional recommendations for oral corticosteroids in outpatients and for oral rather than intravenous corticosteroids in hospitalised patients [[Wedzicha2017]].
 - In an eosinophil-guided pilot, 49% of exacerbations were not given prednisolone. Among exacerbations with eosinophils ≤2%, treatment failure was 15% with prednisolone versus 2% with placebo [[Bafadhel2012]] (Early evidence).
 - CORTICO-COP (318 inpatients) gave prednisolone only on days with blood eosinophils ≥0.3 × 10⁹/L. Days alive and out of hospital were 8.9 versus 9.3 (non-inferior), and median steroid duration was 2 versus 5 days [[Sivapalan2019]] (Early evidence).
@@ -109,7 +109,7 @@ Call-now box (for every page built from this file): A COPD flare-up can become a
 
 ### hospital · Antibiotics
 - Anthonisen's 1987 crossover trial (362 exacerbations) defined exacerbations by increased dyspnoea, sputum volume and sputum purulence. Treatment success was 68% with antibiotic versus 55% with placebo, and deterioration was 10% versus 19% [[Anthonisen1987]].
-- GOLD 2023: antibiotics "should be given to patients with ECOPD who have increased sputum volume and sputum purulence and most of those requiring mechanical ventilation (invasive or noninvasive)". The recommended length is 5–7 days [[Agusti2023]].
+- GOLD 2023: antibiotics are for people with ECOPD whose sputum has grown in volume and turned purulent, and for most of those who need mechanical ventilation (invasive or noninvasive). The recommended length is 5–7 days [[Agusti2023]].
 - GOLD 2023 lists usual initial empirical choices as an aminopenicillin with clavulanic acid, a macrolide, a tetracycline or, in selected patients, a quinolone, chosen by local resistance patterns. Sputum cultures are advised for frequent exacerbators, severe obstruction or ventilated patients because of possible *Pseudomonas* or resistant organisms [[Agusti2023]].
 - A Cochrane review (19 trials, 2663 people) found antibiotics reduced treatment failure in outpatients (RR 0.72; 295 to 212 per 1000; low-quality evidence). In non-ICU inpatients the reduction with current antibiotics was not significant (RR 0.65, 95% CI 0.38–1.12) [[Vollenweider2018]].
 - In the single ICU trial in that review, antibiotics greatly reduced treatment failure (RR 0.19; 565 to 107 per 1000) and mortality (Peto OR 0.21) [[Vollenweider2018,Nouira2001]].
@@ -126,8 +126,8 @@ Call-now box (for every page built from this file): A COPD flare-up can become a
 - Patients given titrated oxygen per protocol were less likely to have respiratory acidosis (mean pH difference 0.12) or hypercapnia (mean PaCO2 difference −33.6 mmHg) [[Austin2010]].
 - The titrated arm targeted SpO2 88–92% [[Austin2010]] (unverified: target range not stated in the abstract).
 - A Cochrane review found this was still the only included pre-hospital trial (214 confirmed-COPD participants): 2 deaths with titrated oxygen versus 11 with high flow (RR 0.22; NNT 14). Certainty was low [[Kopsaftis2020]].
-- BTS 2017: oxygen should be prescribed to achieve "a target saturation of 94–98% for most acutely ill patients or 88–92% or patient-specific target range for those at risk of hypercapnic respiratory failure" [[ODriscoll2017,ODriscoll2017Summary]].
-- BTS 2017, before blood gases are available in COPD: "use a 24% Venturi mask at 2–3 L/min or 28% Venturi mask at 4 L/min or nasal cannulae at 1–2 L/min". Adjust to 94–98% if PCO2 is normal (unless there is a history of NIV or IMV) and recheck gases after 30–60 min [[ODriscoll2017Summary]].
+- BTS 2017: oxygen should be prescribed to reach a saturation of 94–98% in most acutely ill patients, or 88–92% (or a range set for the individual patient) in those at risk of hypercapnic respiratory failure [[ODriscoll2017,ODriscoll2017Summary]].
+- BTS 2017, before blood gases are available in COPD: give oxygen by a 24% Venturi mask at 2–3 L/min, a 28% Venturi mask at 4 L/min, or nasal cannulae at 1–2 L/min. Adjust to 94–98% if PCO2 is normal (unless there is a history of NIV or IMV) and recheck gases after 30–60 min [[ODriscoll2017Summary]].
 - BTS 2017 states that the risk of respiratory acidosis in hypercapnic respiratory failure rises if PaO2 is above 10.0 kPa because of excessive oxygen [[ODriscoll2017Summary]].
 - BTS 2017 warns that "sudden cessation of supplementary oxygen therapy can cause life-threatening rebound hypoxaemia". If oxygen-induced hypercapnia is suspected, oxygen should be stepped down to the lowest level that keeps 88–92%, not stopped [[ODriscoll2017Summary]].
 - BTS 2017 recommends oxygen alert cards for patients with previous hypercapnic failure. Without a card, those who previously needed NIV or ventilation should start on 24% Venturi at 2–3 L/min with an initial target of 88–92% [[ODriscoll2017Summary]].
@@ -141,24 +141,24 @@ Call-now box (for every page built from this file): A COPD flare-up can become a
 - In that review, NIV shortened hospital stay by 3.39 days and improved pH by 0.05 and PaO2 by 7.47 mmHg at one hour. Intolerance was more frequent (risk difference 0.11) [[Osadnik2017]].
 - The Cochrane review found benefit of similar size for mild (pH 7.30–7.35) and more severe (pH <7.30) acidosis, and in ICU or ward settings [[Osadnik2017]].
 - The Cochrane inclusion definition of acute hypercapnic respiratory failure was a mean admission pH <7.35 and PaCO2 >45 mmHg (6 kPa) [[Osadnik2017]].
-- The earlier 2003 meta-analysis (8 trials) reported RR 0.41 for mortality and 0.42 for intubation. It said NIV "should be tried early in the course of respiratory failure and before severe acidosis" [[Lightowler2003]].
+- The earlier 2003 meta-analysis (8 trials) reported RR 0.41 for mortality and 0.42 for intubation. It said NIV belongs early in respiratory failure, before severe acidosis sets in [[Lightowler2003]].
 - ERS/ATS 2017 made a strong recommendation for NIV in acute or acute-on-chronic respiratory failure in COPD exacerbations [[Wedzicha2017,Rochwerg2017]].
-- ERS/ATS NIV 2017, as quoted in a review, also strongly recommends a trial of NIV in "patients considered to require endotracheal intubation and mechanical ventilation, unless the patient is immediately deteriorating" [[Rochwerg2017,Trethewey2018]].
+- ERS/ATS NIV 2017, as reported in a review, also strongly recommends a trial of NIV in patients judged to need intubation and mechanical ventilation, unless they are deteriorating immediately [[Rochwerg2017,Trethewey2018]].
 - GOLD 2023: NIV "is the preferred initial mode of ventilation". Once patients can tolerate at least 4 hours of unassisted breathing, NIV can be stopped directly without weaning [[Agusti2023]].
 - GOLD 2023 does not recommend respiratory stimulants (e.g. caffeine, doxapram) for exacerbations [[Agusti2023]].
-- The ERS 2022 high-flow nasal cannula guideline suggests "trialling NIV prior to use of HFNC in patients with COPD and hypercapnic ARF" (conditional) [[Oczkowski2022]].
+- The ERS 2022 high-flow nasal cannula guideline suggests trying NIV before HFNC in people with COPD and hypercapnic acute respiratory failure (conditional) [[Oczkowski2022]].
 - GOLD 2023 notes that high-flow nasal therapy did not prevent intubation in hospitalised exacerbations [[Agusti2023]].
 
 ### hospital · NIV in practice: who, where, how fast
-- BTS/ICS 2016, recommendation 25: "NIV should be started when pH <7.35 and pCO2 >6.5 kPa persist or develop despite optimal medical therapy" (grade A) [[Davidson2016,Davidson2016Summary]].
-- BTS/ICS 2016, recommendation 26: "Severe acidosis alone does not preclude a trial of NIV in an appropriate area with ready access to staff who can perform safe endotracheal intubation" (grade B) [[Davidson2016Summary]].
+- BTS/ICS 2016, recommendation 25: start NIV when pH <7.35 and pCO2 >6.5 kPa are still present, or appear, despite optimal medical therapy (grade A) [[Davidson2016,Davidson2016Summary]].
+- BTS/ICS 2016, recommendation 26: severe acidosis on its own does not rule out a trial of NIV, provided it is done in a suitable area where staff able to intubate safely are close at hand (grade B) [[Davidson2016Summary]].
 - BTS/ICS 2016, recommendation 24: for most exacerbations, initial management should be optimal medical therapy with a target saturation of 88–92% (grade A). Recommendation 4: oxygen should be adjusted to SaO2 88–92% in all causes of hypercapnic respiratory failure treated with NIV (grade A) [[Davidson2016Summary]].
 - BTS/ICS 2016 notes that acute hypercapnic respiratory failure complicates around 20% of COPD exacerbations. About 12% of hypercapnic COPD patients died during admission, and 33% if the acidosis developed after admission [[Davidson2016Summary]].
 - BTS/ICS 2016, Box 1, lists indications for invasive ventilation: imminent respiratory arrest, severe distress, failure of or contraindication to NIV, "persisting pH <7.15 or deterioration in pH despite NIV", and GCS <8 [[Davidson2016Summary]].
 - BTS/ICS 2016 good practice: maximise time on NIV in the first 24 h, then taper daytime use over 2–3 days before stopping overnight. NIV can be discontinued once pH and pCO2 have normalised and the patient is generally improved (recommendation 31, grade B) [[Davidson2016Summary]].
 - BTS/ICS 2016 recommends one nurse for every 2 NIV patients, especially in the first 24 h [[Davidson2016Summary]].
 - BTS/ICS 2016 recommends documenting an individualised plan for what happens if NIV fails before treatment starts. Advanced age alone should not preclude a trial of NIV (grade A) [[Davidson2016Summary]].
-- BTS Quality Standard 4: patients who meet criteria "should start NIV within 60 min of the blood gas result associated with the clinical decision to provide NIV and within 120 min of hospital arrival" [[Davies2018]].
+- BTS Quality Standard 4: patients who meet criteria should be on NIV within 60 min of the blood gas result that led to the decision to give NIV, and within 120 min of arriving at hospital [[Davies2018]].
 - BTS Quality Standard 6: all patients on acute NIV should have blood gases within 2 hours of starting. Failure to improve should trigger specialist review within 30 min [[Davies2018]].
 - A UK national audit of 9716 admissions found 20% acidotic on admission, with another 6% becoming acidotic later. Of 1077 NIV patients, 55% had pH <7.26 [[Roberts2011]].
 - In that audit, hospital mortality was 25% on NIV and 39% when acidosis developed late. 30% of patients with persisting respiratory acidosis did not get NIV [[Roberts2011]].
@@ -199,9 +199,9 @@ Call-now box (for every page built from this file): A COPD flare-up can become a
 
 ### bloodgas · Published decision thresholds (as stated)
 - BTS 2017: if PCO2 is raised but pH ≥7.35 ([H⁺] ≤45 nmol/L) and/or bicarbonate is high (>28 mmol/L), "the patient has probably got long-standing hypercapnia". Keep 88–92% and repeat gases at 30–60 min [[ODriscoll2017Summary]].
-- BTS 2017: "If the patient is hypercapnic (PCO2 >6 kPa or 45 mm Hg) and acidotic (pH <7.35 or [H+] >45 nmol/L), start NIV with targeted oxygen therapy if respiratory acidosis persists for more than 30 min after initial standard medical management" [[ODriscoll2017Summary]].
-- BTS/ICS 2016: NIV when pH <7.35 and pCO2 >6.5 kPa persist or develop despite optimal medical therapy (grade A) [[Davidson2016Summary]].
-- BTS/ICS 2016: "Conventionally, a pH <7.35 and a PCO2 >6.5 kPa defines acute respiratory failure". "More severe degrees of acidosis, such as pH <7.25, have been used as a threshold for considering provision of IMV" [[Davidson2016Summary]].
+- BTS 2017: for a patient who is hypercapnic (PCO2 >6 kPa or 45 mm Hg) and acidotic (pH <7.35 or [H+] >45 nmol/L), NIV with targeted oxygen should be started when the respiratory acidosis lasts more than 30 min after initial standard medical management [[ODriscoll2017Summary]].
+- BTS/ICS 2016: NIV when pH <7.35 and pCO2 >6.5 kPa are still present, or appear, despite optimal medical therapy (grade A) [[Davidson2016Summary]].
+- BTS/ICS 2016: by convention, acute respiratory failure is defined by a pH <7.35 together with a PCO2 >6.5 kPa. Deeper acidosis, for example pH <7.25, has served as a threshold for considering IMV [[Davidson2016Summary]].
 - BTS/ICS 2016 Box 1: persisting pH <7.15, or a falling pH despite NIV, is an indication for invasive ventilation [[Davidson2016Summary]].
 - BTS/ICS 2016: permissive hypercapnia (pH 7.2–7.25) may be needed during invasive ventilation in severe obstruction to avoid high airway pressures (grade D). Expiratory time should be long (I:E 1:3 or more) with a low rate of 10–15/min to limit dynamic hyperinflation [[Davidson2016Summary]].
 - Rome severe exacerbation: PaCO2 >45 mmHg and pH <7.35 [[Lee2023,Celli2022]].
@@ -215,7 +215,7 @@ Call-now box (for every page built from this file): A COPD flare-up can become a
 - McKeever reported agreement for pH and HCO3⁻, not for CO2. Venous PCO2 should not be read as arterial PaCO2 [[McKeever2016]].
 - BTS 2017: arterialised earlobe gases measure pH and PCO2 accurately, but PO2 "underestimates the oxygen tension by 0.5–1 kPa" [[ODriscoll2017Summary]].
 - BTS 2017 (C2): local anaesthesia should be used for all arterial samples except in emergencies (grade A) [[ODriscoll2017Summary]].
-- BTS 2017: "The presence of a normal SpO2 does not negate the need for blood gas measurements especially if the patient is on supplemental oxygen therapy" [[ODriscoll2017Summary]].
+- BTS 2017: a normal SpO2 does not remove the need to measure blood gases, particularly when the patient is on supplemental oxygen [[ODriscoll2017Summary]].
 - BTS 2017: recheck gases after 30–60 min in COPD or other hypercapnia risk "even if the initial PCO2 measurement was normal" [[ODriscoll2017Summary]].
 - The European COPD Audit found that only 81.6% of admitted patients had blood gases taken [[Hartl2016]].
 
