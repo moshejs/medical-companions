@@ -26,6 +26,7 @@ Animated, cited study and patient-education guides, one disease each, on one sit
 | [Stroke Companion](stroke/README.md) (ischaemic and haemorrhagic stroke, from recognition to recovery) | `/stroke/` | English |
 | [GBS Companion](guillain-barre-syndrome/README.md) (Guillain-Barré syndrome, from the immune attack on nerves to recovery) | `/guillain-barre-syndrome/` | English |
 | [Obesity Companion](obesity/README.md) (obesity, from appetite biology to GLP-1 medicines and metabolic surgery) | `/obesity/` | English |
+| [COPD Companion](copd/README.md) (chronic obstructive pulmonary disease, emphysema and inhaled treatment) | `/copd/` | English |
 
 The hub at `/` links to each one and carries the shared method and disclaimer. Every companion links back to it, and its structured data names the site (`isPartOf`).
 
