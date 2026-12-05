@@ -6,7 +6,7 @@
    cohort on one timeline. Numbers from research pass F, cited in steps, captions and HTML. */
 const RH_STEPS=[
  {from:0,at:.08,k:'Assess',t:'Start with a full assessment',
-  txt:'Pulmonary rehabilitation is defined as "a comprehensive intervention based on a thorough patient assessment followed by patient-tailored therapies that include, but are not limited to, exercise training, education, and behavior change" [[Spruit2013,Rochester2023]]. GOLD 2023 recommends a formal programme for people in groups B and E [[Agusti2023]].',
+  txt:'Pulmonary rehabilitation is defined as a broad intervention that starts from a thorough assessment of the person and then delivers therapies tailored to them, among them exercise training, education and behaviour change [[Spruit2013,Rochester2023]]. GOLD 2023 recommends a formal programme for people in groups B and E [[Agusti2023]].',
   pt:'A programme starts by finding out what each person can do and what they need, then builds exercise and teaching around that [[Spruit2013]].',
   hook:'PR = assessment + tailored exercise training, education and behaviour change (ATS/ERS 2013) [[Spruit2013]].'},
  {from:.17,at:.25,k:'Train',t:'Exercise for 8–12 weeks',
@@ -22,7 +22,7 @@ const RH_STEPS=[
   pt:'People who started rehab in the three months after leaving hospital were less likely to die in the next year, though this kind of study cannot prove cause [[Lindenauer2020]].',
   hook:'Medicare: PR within 90 days of discharge, 1-year mortality 7.3% vs 19.6% (observational) [[Lindenauer2020]].'},
  {from:.67,at:.74,k:'Not too soon',t:'Avoid the acute phase',
-  txt:'An early programme started within 48 hours of admission (389 patients, 82% with COPD) did not reduce 12-month readmissions: 62% versus 58% (HR 1.1, 95% CI 0.86–1.43). One-year mortality was higher with the intervention (OR 1.74, 95% CI 1.05–2.88), and the authors suggest that progressive exercise beyond standard physiotherapy "should not be started during the early stages of the acute illness" [[Greening2014]].',
+  txt:'An early programme started within 48 hours of admission (389 patients, 82% with COPD) did not reduce 12-month readmissions: 62% versus 58% (HR 1.1, 95% CI 0.86–1.43). One-year mortality was higher with the intervention (OR 1.74, 95% CI 1.05–2.88), and the authors suggest that progressive exercise beyond standard physiotherapy should not begin while the acute illness is still in its early stages [[Greening2014]].',
   pt:'Starting hard exercise in the first two days of a hospital stay did not help in a trial [[Greening2014]].',
   hook:'Rehab within 48 h of admission: no fewer readmissions; 1-year mortality OR 1.74 [[Greening2014]].'},
  {from:.83,at:.9,k:'Keep going',t:'Home, telehealth and maintenance',
@@ -57,7 +57,7 @@ const RH_TXT={
   /* timing slider */
   zones:['in hospital','first 48 h','≤ 90 days after discharge','later or never'],ticks:['admission','discharge','90 days'],start:'start',
   day:[
-   {cls:'no',v:'Within 48 hours of admission: no fewer readmissions',p:'In a randomised trial of 389 patients (82% with COPD), early progressive rehabilitation did not reduce 12-month readmissions (62% vs 58%; HR 1.1, 95% CI 0.86–1.43), and 1-year mortality was higher (OR 1.74, 95% CI 1.05–2.88). The authors suggest progressive exercise beyond standard physiotherapy "should not be started during the early stages of the acute illness" [[Greening2014]].'},
+   {cls:'no',v:'Within 48 hours of admission: no fewer readmissions',p:'In a randomised trial of 389 patients (82% with COPD), early progressive rehabilitation did not reduce 12-month readmissions (62% vs 58%; HR 1.1, 95% CI 0.86–1.43), and 1-year mortality was higher (OR 1.74, 95% CI 1.05–2.88). The authors suggest progressive exercise beyond standard physiotherapy should not begin while the acute illness is still in its early stages [[Greening2014]].'},
    {cls:'yes',v:'Within 90 days after discharge: linked with lower 1-year mortality',p:'In the Medicare cohort, 1-year mortality was 7.3% versus 19.6% (HR 0.63, 95% CI 0.57–0.69), and every 3 additional sessions was associated with lower risk (HR 0.91); residual confounding is possible [[Lindenauer2020]]. In trials of rehabilitation after exacerbations, readmissions fell (OR 0.44), SGRQ improved by 7.80 points and 6MWD by 62 m; mortality did not change significantly (OR 0.68, 95% CI 0.28–1.67) [[Puhan2016]]. ATS 2023 strongly recommends rehabilitation after hospitalisation [[Rochester2023]].'},
    {cls:'maybe',v:'Later than 90 days, or never',p:'This was the Medicare comparison group: 1-year mortality 19.6%. It was by far the largest group, because only 1.5% of 197,376 people started within 90 days [[Lindenauer2020]]. The ATS guideline states that fewer than 5% of people with COPD who may benefit receive rehabilitation [[Rochester2023]].'}]
 };

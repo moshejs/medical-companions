@@ -4,7 +4,7 @@ Pass date: 2026-11-07. Modules served: quitting, rehab, oxygen, advanced.
 
 This pass covers the treatments for COPD that are not inhaled medicines. It includes stopping smoking (the Lung Health Study, varenicline, nicotine replacement, bupropion, cytisine, e-cigarettes), vaccines (influenza, pneumococcal, RSV, and GOLD's list including COVID-19, pertussis and zoster), and pulmonary rehabilitation (stable disease, after an exacerbation, at home and by telehealth). It also covers long-term oxygen (NOTT, MRC, LOTT, INOX, REDOX), home non-invasive ventilation (Köhnlein, HOT-HMV), lung volume reduction surgery (NETT), endobronchial valves (LIBERATE, TRANSFORM, IMPACT, STELVIO, BeLieVeR-HIFi, EMPROVE), lung transplantation (ISHLT), alpha-1 antitrypsin augmentation (RAPID, RAPID-OLE, EXACTLE), and palliative care and breathlessness (opioids including BEAMS and MORDYC, palliative oxygen, the handheld fan, an integrated breathlessness service).
 
-This file reports what trials, guidelines and labels say. It does not tell anyone what to do. Doses are quoted from the label or trial that used them.
+This file reports what trials, guidelines and labels say. It does not tell anyone what to do. Doses are reported from the label or trial that used them.
 
 Access notes:
 - NCBI E-utilities were rate-limited at times (the IP is shared with parallel passes). PubMed `esearch`/`esummary` found and confirmed most records, retrying after short pauses. Every abstract was read from its Europe PMC MEDLINE record.

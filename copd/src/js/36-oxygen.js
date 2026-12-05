@@ -10,7 +10,7 @@ const OX_STEPS=[
   pt:'Home oxygen was studied in people whose oxygen level was very low while resting and breathing room air [[Jacobs2020]].',
   hook:'LTOT threshold (ATS 2020): PaO2 ≤ 55 mm Hg / SpO2 ≤ 88%, or 56–59 mm Hg / 89% with oedema, haematocrit ≥ 55% or P pulmonale [[Jacobs2020]].'},
  {from:.17,at:.3,k:'MRC 1981',t:'Oxygen vs none',
-  txt:'The MRC trial randomised 87 people under 70 with severe hypoxaemia, CO2 retention and heart failure to oxygen by nasal prongs for at least 15 h daily (usually 2 L/min) or no oxygen. Over 5 years, 19 of 42 oxygen-treated patients (45%) died versus 30 of 45 controls (67%). In the 66 men, "the survival advantage of oxygen did not emerge until 500 days had elapsed" [[MRC1981]].',
+  txt:'The MRC trial randomised 87 people under 70 with severe hypoxaemia, CO2 retention and heart failure to oxygen by nasal prongs for at least 15 h daily (usually 2 L/min) or no oxygen. Over 5 years, 19 of 42 oxygen-treated patients (45%) died versus 30 of 45 controls (67%). In the 66 men, oxygen showed no survival advantage until 500 days had passed [[MRC1981]].',
   pt:'People who used oxygen at least 15 hours a day lived longer than people who had none [[MRC1981]].',
   hook:'MRC: ≥ 15 h/day oxygen vs none, 45% vs 67% dead at 5 years [[MRC1981]].'},
  {from:.34,at:.46,k:'NOTT 1980',t:'More hours, fewer deaths',
