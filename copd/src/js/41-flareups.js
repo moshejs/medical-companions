@@ -16,7 +16,7 @@ const FU_STEPS=[
   pt:`The airways swell and fill with phlegm. Air gets stuck in the lungs, so breathing is harder work. [[WedzichaSeemungal2007]]`,
   hook:`Exacerbation means more airway and systemic inflammation plus hyperinflation; symptoms worsen before lung function does. [[WedzichaSeemungal2007,Seemungal2000]]`},
  {from:.33,at:.4,k:'Symptoms',t:'Breathlessness, cough and sputum worsen over ≤14 days',sh:'Symptoms',
-  txt:`GOLD 2023 adopted the Rome definition: an event of breathlessness and/or cough and sputum "that worsen over ≤14 days, which may be accompanied by tachypnea and/or tachycardia". [[Agusti2023,Celli2022]] Rome grades severity at the time, from a 0–10 breathlessness score, breathing rate, heart rate, oxygen saturation and CRP, adding a blood gas in hospital. [[Agusti2023,Jacobson2023]] Try the grades below.`,
+  txt:`GOLD 2023 adopted the Rome definition: a spell in which breathlessness, cough and sputum, or some of them, get worse over ≤14 days, sometimes with faster breathing or a faster heart rate. [[Agusti2023,Celli2022]] Rome grades severity at the time, from a 0–10 breathlessness score, breathing rate, heart rate, oxygen saturation and CRP, adding a blood gas in hospital. [[Agusti2023,Jacobson2023]] Try the grades below.`,
   pt:`A flare-up means breathing, cough or phlegm gets clearly worse over a few days, up to two weeks. [[Agusti2023]]`,
   hook:`Rome: worsening over ≤14 days, graded at the point of care rather than afterwards by healthcare use. [[Agusti2023]]`},
  {from:.48,at:.54,k:'Act early',t:'Each day of delay slows recovery',sh:'Act early',
@@ -28,7 +28,7 @@ const FU_STEPS=[
   pt:`Many flare-ups settle in about a week, but some take more than a month, and a few never fully settle. [[Seemungal2000]]`,
   hook:`Median recovery 6 days (peak flow) and 7 days (symptoms); 7.1% not recovered at 91 days. [[Seemungal2000]]`},
  {from:.86,at:.94,k:'Pattern',t:'One flare-up predicts the next',sh:'Pattern',
-  txt:`In ECLIPSE (2138 people over 3 years), "the single best predictor of exacerbations, across all GOLD stages, was a history of exacerbations", and the frequent-flare-up pattern stayed stable. [[Hurst2010]] In 99,574 UK primary-care patients, the number of flare-ups in year 1 predicted the long-term rate in a graded way (HR 1.71 for one, up to 3.41 for five or more). [[Rothnie2018]]`,
+  txt:`In ECLIPSE (2138 people over 3 years), having had flare-ups before predicted further flare-ups better than any other single factor at every GOLD stage, and the frequent-flare-up pattern stayed stable. [[Hurst2010]] In 99,574 UK primary-care patients, the number of flare-ups in year 1 predicted the long-term rate in a graded way (HR 1.71 for one, up to 3.41 for five or more). [[Rothnie2018]]`,
   pt:`If you have had one flare-up, you are more likely to have another. That is why prevention matters. [[Hurst2010]]`,
   hook:`The best predictor of a future exacerbation is a past exacerbation. [[Hurst2010]]`}
 ];

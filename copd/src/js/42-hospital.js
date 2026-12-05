@@ -6,7 +6,7 @@
    and going home. Then a trial results explorer (bars or ratio plots) and the DECAF score. */
 const HS_STEPS=[
  {from:0,at:.07,k:'Arrival',t:'Controlled oxygen, then a blood gas',ts:'Controlled oxygen, then a blood gas',sh:'Arrival',
-  txt:`Before blood gases are known in COPD, BTS 2017 says to "use a 24% Venturi mask at 2–3 L/min or 28% Venturi mask at 4 L/min or nasal cannulae at 1–2 L/min", aiming for 88–92%. If the PCO2 is normal, the target is adjusted to 94–98% (unless there is a history of NIV or invasive ventilation), and gases are rechecked after 30–60 minutes. [[ODriscoll2017Summary]] GOLD 2023 adds that Venturi masks give more accurate delivery than nasal prongs. [[Agusti2023]]`,
+  txt:`Before blood gases are known in COPD, BTS 2017 advises a Venturi mask, either 24% at 2–3 L/min or 28% at 4 L/min, or else nasal cannulae at 1–2 L/min, aiming for 88–92%. If the PCO2 is normal, the target is adjusted to 94–98% (unless there is a history of NIV or invasive ventilation), and gases are rechecked after 30–60 minutes. [[ODriscoll2017Summary]] GOLD 2023 adds that Venturi masks give more accurate delivery than nasal prongs. [[Agusti2023]]`,
   pt:`In hospital, staff give a measured amount of oxygen and take a blood sample from an artery to check oxygen, carbon dioxide and acid. [[ODriscoll2017Summary]]`,
   hook:`Before gases: 24% Venturi at 2–3 L/min or 28% at 4 L/min, target 88–92%, recheck gases at 30–60 min. [[ODriscoll2017Summary]]`},
  {from:.16,at:.22,k:'Medicines',t:'Bronchodilators, 5 days of steroid, antibiotics if sputum is purulent',ts:'Bronchodilator, steroid, antibiotic',sh:'Medicines',
@@ -14,7 +14,7 @@ const HS_STEPS=[
   pt:`A short course of steroid tablets (often 5 days) helps the airways calm down. Antibiotics help most when phlegm increases and changes colour. [[Leuppi2013,Anthonisen1987]]`,
   hook:`Prednisone 40 mg for 5 days is as good as 14 days (REDUCE), and oral works as well as IV. [[Leuppi2013,deJong2007]]`},
  {from:.3,at:.36,k:'Check the acid',t:'pH below 7.35 with high CO2 despite treatment',ts:'Is the blood acidic?',sh:'Acid',
-  txt:`BTS/ICS 2016: "NIV should be started when pH &lt;7.35 and pCO2 &gt;6.5 kPa persist or develop despite optimal medical therapy". [[Davidson2016Summary]] BTS 2017 puts it as respiratory acidosis with PCO2 &gt;6 kPa persisting for more than 30 minutes after initial standard management. [[ODriscoll2017Summary]] Choose the not-acidotic example to see the NIV lane stay empty.`,
+  txt:`BTS/ICS 2016: start NIV if pH &lt;7.35 with pCO2 &gt;6.5 kPa is still present, or appears, although medical treatment has been optimised. [[Davidson2016Summary]] BTS 2017 puts it as respiratory acidosis with PCO2 &gt;6 kPa persisting for more than 30 minutes after initial standard management. [[ODriscoll2017Summary]] Choose the not-acidotic example to see the NIV lane stay empty.`,
   pt:`If carbon dioxide builds up and the blood turns acidic despite treatment, a mask machine (NIV) can help. [[Osadnik2017]]`,
   hook:`NIV line (BTS/ICS): pH &lt;7.35 and pCO2 &gt;6.5 kPa persisting despite optimal medical therapy. [[Davidson2016Summary]]`},
  {from:.42,at:.5,k:'NIV',t:'The mask machine within the hour',ts:'The mask machine within the hour',sh:'NIV',

@@ -27,7 +27,7 @@ const LV_STEPS=[
   pt:'A plan works best with a care team behind it. Not everyone can manage alone, and that is not a failure [[Bucknall2012]].',
   hook:'Glasgow trial: only 42% became successful self-managers; a VA programme was stopped for excess deaths (28 vs 10) [[Bucknall2012,Fan2012]].'},
  {from:.83,at:.9,k:'Plan ahead',t:'Future wishes',
-  txt:'GOLD 2023 states that all patients with advanced COPD should be considered for end-of-life and palliative care support [[Agusti2023]]. In a cluster-randomised trial in 165 people with advanced COPD, one 1.5-hour, structured, nurse-led advance care planning session improved the quality of end-of-life communication with physicians (p &lt; 0.001) and made an advance care planning discussion within 6 months more likely (p = 0.003), without raising distress [[Houben2019]].',
+  txt:'GOLD 2023 states that end-of-life and palliative care support should be considered for everyone with advanced COPD [[Agusti2023]]. In a cluster-randomised trial in 165 people with advanced COPD, one 1.5-hour, structured, nurse-led advance care planning session improved the quality of end-of-life communication with physicians (p &lt; 0.001) and made an advance care planning discussion within 6 months more likely (p = 0.003), without raising distress [[Houben2019]].',
   pt:'It is normal to talk with your team about the care you would want if you became very ill. One planned talk with a nurse helped people and their families [[Houben2019]].',
   hook:'One nurse-led advance care planning session improved end-of-life communication without raising distress [[Houben2019]].'}
 ];

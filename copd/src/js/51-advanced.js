@@ -26,7 +26,7 @@ const AV_STEPS=[
   pt:'For people with alpha-1 deficiency, weekly infusions of the missing protein slowed the loss of lung tissue on scans, but did not bring lost tissue back [[Chapman2015,McElvaney2017]].',
   hook:'RAPID: A1PI slowed CT density loss at TLC (−1.45 vs −2.19 g/L/yr) [[Chapman2015]].'},
  {from:.84,at:.92,k:'Comfort',t:'Palliative care alongside',
-  txt:'GOLD 2023 states that all patients with advanced COPD should be considered for end-of-life and palliative care support [[Agusti2023]]. A breathlessness support service combining palliative care, respiratory medicine, physiotherapy and occupational therapy improved breathlessness mastery (MD 0.58) [[Higginson2014]], and a handheld fan directed at the face reduced breathlessness compared with the legs (P = 0.003) [[Galbraith2010]].',
+  txt:'GOLD 2023 states that end-of-life and palliative care support should be considered for everyone with advanced COPD [[Agusti2023]]. A breathlessness support service combining palliative care, respiratory medicine, physiotherapy and occupational therapy improved breathlessness mastery (MD 0.58) [[Higginson2014]], and a handheld fan directed at the face reduced breathlessness compared with the legs (P = 0.003) [[Galbraith2010]].',
   pt:'A small fan blowing on the face can ease breathlessness, and palliative care teams help with symptoms and with planning ahead [[Galbraith2010,Higginson2014]].',
   hook:'Handheld fan to the face reduced breathlessness (P = 0.003); palliative oxygen was no better than air [[Galbraith2010,Abernethy2010]].'}
 ];

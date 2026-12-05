@@ -10,7 +10,7 @@ const BG_STEPS=[
   pt:`COPD lungs do not match air and blood well, so oxygen levels can run low, and some people build up carbon dioxide. [[Wagner1977,Davidson2016Summary]]`,
   hook:`Hypoxaemia in COPD comes from V/Q mismatch, not diffusion limitation. [[Wagner1977]]`},
  {from:.16,at:.22,k:'Targets',t:'Two published targets',sh:'Targets',
-  txt:`BTS 2017: oxygen should be prescribed to achieve "a target saturation of 94–98% for most acutely ill patients or 88–92% or patient-specific target range for those at risk of hypercapnic respiratory failure". [[ODriscoll2017Summary]] GOLD 2023: oxygen for a flare-up "should be titrated to a target saturation of 88–92%". [[Agusti2023]] NEWS2 has a second saturation scale with an 88–92% target for people with hypercapnic failure. [[Echevarria2019]]`,
+  txt:`BTS 2017: oxygen should be prescribed to a saturation target, which is 94–98% for most people who are acutely ill, and 88–92% or a range set for the individual in people at risk of hypercapnic respiratory failure. [[ODriscoll2017Summary]] GOLD 2023: oxygen for a flare-up "should be titrated to a target saturation of 88–92%". [[Agusti2023]] NEWS2 has a second saturation scale with an 88–92% target for people with hypercapnic failure. [[Echevarria2019]]`,
   pt:`People with COPD may be given less oxygen than you would expect: staff often aim for about 88–92%. [[ODriscoll2017Summary]]`,
   hook:`94–98% for most acutely ill patients; 88–92% for those at risk of hypercapnic failure (BTS 2017). [[ODriscoll2017Summary]]`},
  {from:.32,at:.44,k:'Too much',t:'Too much oxygen: carbon dioxide climbs',sh:'Too much',
@@ -26,7 +26,7 @@ const BG_STEPS=[
   pt:`If oxygen has pushed carbon dioxide up, it is turned down step by step, never switched off suddenly. [[ODriscoll2017Summary]]`,
   hook:`Oxygen-induced hypercapnia: step down to keep 88–92%; stopping abruptly risks rebound hypoxaemia. [[ODriscoll2017Summary]]`},
  {from:.86,at:.93,k:'Check',t:'Check the gas, carry the card',sh:'Check',
-  txt:`BTS 2017: "The presence of a normal SpO2 does not negate the need for blood gas measurements especially if the patient is on supplemental oxygen therapy", and in COPD gases are rechecked after 30–60 minutes "even if the initial PCO2 measurement was normal". BTS recommends oxygen alert cards for people who have had hypercapnic failure. [[ODriscoll2017Summary]] GOLD 2023 warns that pulse oximetry "may overestimate blood oxygen content among individuals with darker skin tones". [[Agusti2023]]`,
+  txt:`BTS 2017: a normal SpO2 does not make blood gases unnecessary, above all in someone who is being given extra oxygen, and in COPD gases are rechecked after 30–60 minutes "even if the initial PCO2 measurement was normal". BTS recommends oxygen alert cards for people who have had hypercapnic failure. [[ODriscoll2017Summary]] GOLD 2023 warns that pulse oximetry "may overestimate blood oxygen content among individuals with darker skin tones". [[Agusti2023]]`,
   pt:`A finger oxygen reading is not enough on its own. A blood gas test, and an oxygen alert card, help staff give the right amount. [[ODriscoll2017Summary]]`,
   hook:`A normal SpO2 does not remove the need for a blood gas; recheck at 30–60 min in COPD. [[ODriscoll2017Summary]]`}
 ];
