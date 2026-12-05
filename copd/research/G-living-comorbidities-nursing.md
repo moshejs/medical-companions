@@ -58,7 +58,7 @@ Access notes:
 ### living · Advance care planning and palliative support
 - In a comparison of 50 people with end-stage COPD and 50 with inoperable lung cancer, the COPD group had worse daily living and physical, social and emotional function. Ninety percent had clinically relevant anxiety or depression on HADS (vs 52% with lung cancer), and none had access to specialist palliative care (vs 30% with lung cancer) [[Gore2000]].
 - A cluster-randomised trial of one 1.5-hour, structured, nurse-led advance care planning session in 165 people with advanced COPD improved the quality of patient–physician end-of-life communication (p < 0.001) and made an advance care planning discussion with a physician within 6 months more likely (p = 0.003), without raising distress [[Houben2019]].
-- GOLD 2023 states that all patients with advanced COPD should be considered for end-of-life and palliative care support, to optimise symptom control and allow patients and families to make informed choices [[Agusti2023]].
+- GOLD 2023 advises that end-of-life and palliative care support should be considered for everyone with advanced COPD, so that symptoms are controlled as well as possible and patients and families can make informed choices [[Agusti2023]].
 - A South London breathlessness support service (palliative care, respiratory medicine, physiotherapy and occupational therapy) improved breathlessness mastery at 6 weeks (mean difference 0.58, 95% CI 0.01 to 1.15) in 105 people with refractory breathlessness. Six-month survival was 94% vs 75%, a safety finding the authors say needs further study [[Higginson2014]].
 
 ### comorbid · The comorbidome: how many conditions, and which ones matter
@@ -78,7 +78,7 @@ Access notes:
 - In a post hoc analysis of the IMPACT trial (10,355 people), cardiovascular adverse event risk rose during a moderate exacerbation (HR 2.63) and much more during a severe one (HR 21.84), stayed raised for 30 days after a moderate exacerbation (HR 1.63), and returned to baseline by 90 days, even in people at low cardiovascular risk [[Dransfield2022]].
 
 ### comorbid · Beta-blockers and statins
-- GOLD 2023 states that cardiovascular disease in COPD should be treated per established guidelines, including selective β1-blockers when there is a clear cardiovascular indication [[Agusti2023]].
+- According to GOLD 2023, cardiovascular disease in people with COPD should be managed as established guidelines set out; that includes selective β1-blockers where a clear cardiovascular indication exists [[Agusti2023]].
 - In BLOCK COPD (532 people without a beta-blocker indication), extended-release metoprolol did not delay the first exacerbation (median 202 vs 222 days; HR 1.05, 95% CI 0.84 to 1.32) and was linked to more exacerbations needing hospital admission (HR 1.91, 95% CI 1.29 to 2.83). The trial stopped early for futility and safety concerns [[Dransfield2019]].
 - In BICS (515 people with ≥ 2 treated exacerbations in the prior year), bisoprolol titrated up to 5 mg/day did not change the exacerbation rate (2.03 vs 2.01 per year; adjusted IRR 0.97, 95% CI 0.84 to 1.13), and serious adverse events were similar (14.5% vs 14.3%) [[Devereux2024]].
 - In STATCOPE (885 people without a statin indication), simvastatin 40 mg daily did not change exacerbation rates (1.36 vs 1.39 per person-year) or time to first exacerbation (223 vs 231 days) [[Criner2014]].
@@ -91,12 +91,12 @@ Access notes:
 - In NLST, 24.2% of low-dose CT screens were positive, and 96.4% of those positives were false positives [[Aberle2011]].
 - In the Dutch–Belgian NELSON trial (13,195 men aged 50–74), volume CT screening lowered lung-cancer mortality at 10 years (2.50 vs 3.30 deaths per 1,000 person-years; rate ratio 0.76, 95% CI 0.61 to 0.94) [[deKoning2020]].
 - The USPSTF 2021 recommends annual low-dose CT screening for adults aged 50–80 with a 20 pack-year history who smoke or quit within the past 15 years (B recommendation), widening the 2013 criteria of age 55 and 30 pack-years [[Krist2021]].
-- GOLD 2023 states that annual low-dose CT is recommended for lung cancer screening in COPD due to smoking, as in the general population, and that there are insufficient data for COPD not due to smoking [[Agusti2023]].
+- GOLD 2023 recommends a yearly low-dose CT to screen for lung cancer when COPD is due to smoking, in line with the general population, and says the data are insufficient for COPD that is not due to smoking [[Agusti2023]].
 
 ### comorbid · Bones, frailty, muscle and weight
 - A systematic review found osteoporosis in 9–69% and osteopenia in 27–67% of people with COPD, generally more than in healthy people. Correlates were body composition, disease severity and corticosteroid use, and no treatment trials had been done in COPD-only samples [[GraatVerboom2009]].
 - In 255 Dutch outpatients, half had radiological evidence of osteoporosis once bone density scans and spinal X-rays (for vertebral fractures) were combined. Prevalence did not differ by GOLD stage, and most people with osteoporosis were untreated [[GraatVerboom2011]].
-- GOLD 2023 states that osteoporosis in COPD is often underdiagnosed and that recurrent systemic corticosteroids raise its risk and should be avoided if possible [[Agusti2023]].
+- According to GOLD 2023, osteoporosis often goes undiagnosed in COPD; repeated courses of systemic corticosteroids raise the risk and should be avoided where possible [[Agusti2023]].
 - A meta-analysis of 27 studies found frailty in 19% (95% CI 14 to 24) and pre-frailty in 56% of people with COPD. COPD roughly doubled the odds of frailty (OR 1.97, 95% CI 1.53 to 2.53) [[Marengoni2018]].
 - Among 816 people referred for pulmonary rehabilitation, 25.6% were frail (Fried criteria). Frail people had twice the odds of not completing the programme (OR 2.20), but those who completed it did well, and 61.3% no longer met frailty criteria afterwards [[Maddocks2016]].
 - The ATS/ERS 2014 statement calls limb muscle dysfunction a key systemic consequence of COPD, linked to poorer exercise tolerance, quality of life and survival. It names exercise training as the most potent treatment [[Maltais2014]].
@@ -110,7 +110,7 @@ Access notes:
 - In the FLOW cohort (1,202 with COPD, 302 controls), COPD was linked to anxiety (OR 1.85). Anxiety predicted a shorter 6-minute walk (−66.3 feet), more functional limitation (OR 2.41) and more exacerbations over time (HR 1.39) [[Eisner2010G]].
 - An ACCP workshop concluded that anxiety and depression in COPD are common, worsen disability and health-care use, are underdiagnosed, and are treated effectively in only a small proportion of patients [[Maurer2008]].
 - A Cochrane review of psychological therapy for anxiety in COPD found 3 trials of cognitive behavioural therapy (319 people) with a modest improvement in Beck Anxiety Inventory score (mean difference −4.41 points, 95% CI −8.28 to −0.53; low-quality evidence) [[Usmani2017]].
-- GOLD 2023 calls anxiety and depression important and underdiagnosed comorbidities that are associated with poor prognosis [[Agusti2023]].
+- GOLD 2023 describes anxiety and depression as important comorbidities in COPD that are often missed and are linked to a poor prognosis [[Agusti2023]].
 - A review of cognition in COPD concluded that cognitive function is only mildly impaired without hypoxaemia, that cognitive dysfunction is more common with hypoxaemia, and that it may be linked to higher mortality and disability [[Dodd2010]].
 
 ### comorbid · Sleep apnoea, reflux and blood clots

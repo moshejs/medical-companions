@@ -1,7 +1,7 @@
 /* =============== 2.2 Symptoms, exacerbations & GOLD groups =============== */
 /* Main scrubber: five assessment rows fill in for one illustrative person (made-up values, published
    thresholds) while a dot moves through the GOLD 2023 ABE grid. Interactives: an mMRC picker
-   (grades paraphrased), eight CAT-domain sliders (item wording NOT reproduced: the CAT is licensed),
+   (grades restated in our own words), eight CAT-topic sliders (item and anchor wording NOT reproduced: the CAT is licensed),
    the ABE group from those two, an eosinophil band explainer and a BODE explainer. */
 const AS_STEPS=[
  {from:0,at:.1,k:'Confirm',t:'Spirometry first',
@@ -43,11 +43,11 @@ const AS_TXT={
   mmHi:'More symptomatic in GOLD’s terms (mMRC 2 or more) [[Han2013,Cheng2023]].',
   mmBode:p=>`BODE points for this grade: ${p} of a possible 3 [[Kamath2020,Celli2004]].`,
   mmMrc:'The mMRC numbers the original MRC scale’s steps from 0 instead of 1, so mMRC grade 2 corresponds to MRC grade 3. This mapping is inferred from the two numbering schemes, not stated by the sources.',
-  /* CAT domains: domain, what the 0 end and the 5 end describe (paraphrased, not the licensed wording) */
-  cat:[['Cough','never coughs','coughs all the time'],['Phlegm','no phlegm in the chest','chest full of phlegm'],
-       ['Chest tightness','chest not tight','chest very tight'],['Breathlessness on a hill or one flight of stairs','not breathless','very breathless'],
-       ['Activities at home','not limited','very limited'],['Confidence leaving home','confident','not at all confident'],
-       ['Sleep','sleeps soundly','does not sleep soundly'],['Energy','lots of energy','no energy at all']],
+  /* CAT topics: a neutral topic label, then a generic description of the 0 end and the 5 end (the licensed item and anchor wording is NOT reproduced; it is on the published form) */
+  cat:[['Cough','no problem','severe'],['Phlegm','no problem','severe'],
+       ['Chest tightness','no problem','severe'],['Breathlessness on hills or stairs','no problem','severe'],
+       ['Activities at home','no problem','severe'],['Confidence leaving home','no problem','severe'],
+       ['Sleep','no problem','severe'],['Energy','no problem','severe']],
   catHead:v=>`<span class="kicker">Domain total, 0–40</span><div class="big-num">${v}</div>`,
   band:{low:'Low impact (below 10)',med:'Medium impact (10–20)',high:'High impact (above 20)',vhigh:'Very high impact (above 30)'},
   bandSrc:'Impact bands as reported with the CAT; a score of 5 is the upper limit of normal in healthy non-smokers [[Minov2015]].',

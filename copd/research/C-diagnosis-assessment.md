@@ -8,13 +8,13 @@ Access notes:
 - Every source was confirmed with PubMed esummary (authors, title, journal, year, volume, pages, PMID, PMCID, DOI). Abstracts were read through PubMed efetch. Full texts were read through Europe PMC (fullTextXML) where open access: GOLD 2023 executive summary (Agusti2023), the 2019 spirometry standard (Graham2019), the ATS race statement (Bhakta2023), the pre-COPD perspective (Han2021), and the ABE, BODE, CAT, mMRC and z-score papers listed in Provenance.
 - The GOLD 2023 figures (GOLD grade table, ABE tool, mMRC and CAT panels) are images in the executive summary. Their content is therefore cited from the GOLD text plus open-access papers that restate it in words (Cheng2023, Lin2025, Han2013, Minov2015, Xiong2026, Sandberg2026).
 - The ERS/ATS 2022 interpretation standard (Stanojevic2022) and the original CAT paper (Jones2009) are not open access, and the ERJ site returned HTTP 403. Their specific thresholds (z-score bands, the >10%-of-predicted bronchodilator criterion) are cited through open-access papers that apply them (Moffett2023, Zhao2025).
-- **Copyright note for builders on the CAT and mMRC wording.** The CAT/CAAT is a copyrighted, licensed questionnaire. Under this project's copyright rules I do not reproduce its 16 anchor statements or the mMRC grade sentences word for word. Below, each item gives its domain, what its 0 and 5 ends describe, and the scoring rules, so a teaching calculator can be built. The verbatim CAT anchors are printed in Minov2015 (open access, Methods) and Fadaii 2011 (PMC4153166). The verbatim mMRC grades are printed in Xiong2026 (Table 1) and in the GOLD report's mMRC figure. A builder who wants the exact text on the page should link to those sources, or get permission from the CAT copyright holder (licence terms not checked: catestonline.org was not accessed).
+- **Copyright note for builders on the CAT and mMRC wording.** The CAT/CAAT is a copyrighted, licensed questionnaire. Under this project's copyright rules I do not reproduce its 16 anchor statements or the mMRC grade sentences word for word. Below, each item gives only a neutral topic label, with the 0 and 5 ends described in general terms, and the scoring rules, so a teaching calculator can be built. The verbatim CAT anchors are printed in Minov2015 (open access, Methods) and Fadaii 2011 (PMC4153166). The verbatim mMRC grades are printed in Xiong2026 (Table 1) and in the GOLD report's mMRC figure. A builder who wants the exact text on the page should link to those sources, or get permission from the CAT copyright holder (licence terms not checked: catestonline.org was not accessed).
 
 ## Findings
 
 ### spirometry · The diagnostic rule
-- GOLD 2023 defines COPD as "a heterogeneous lung condition" with chronic respiratory symptoms (dyspnoea, cough, expectoration and/or exacerbations) caused by abnormalities of the airways (bronchitis, bronchiolitis) and/or alveoli (emphysema), which cause persistent, often progressive, airflow obstruction [[Agusti2023]].
-- GOLD 2023 says a COPD diagnosis should be considered in anyone with dyspnoea, chronic cough or sputum, recurrent lower respiratory tract infections and/or exposure to risk factors. A post-bronchodilator FEV1/FVC ratio < 0.7 on forced spirometry "is needed to establish the diagnosis" [[Agusti2023]].
+- GOLD 2023 describes COPD as "a heterogeneous lung condition": long-term respiratory symptoms (breathlessness, cough, sputum and/or exacerbations) come from abnormalities of the airways (bronchitis, bronchiolitis) and/or the alveoli (emphysema), and these lead to airflow obstruction that persists and often progresses [[Agusti2023]].
+- GOLD 2023 advises thinking of COPD in anyone who has breathlessness, a long-term cough or sputum, repeated lower respiratory tract infections and/or exposure to risk factors. A post-bronchodilator FEV1/FVC ratio < 0.7 on forced spirometry "is needed to establish the diagnosis" [[Agusti2023]].
 - GOLD 2023 points out that airflow obstruction that is not fully reversible is not specific to COPD: asthma and other diseases can show it too, so the clinical context and risk factors must also be weighed [[Agusti2023]].
 - If a single post-bronchodilator ratio falls between 0.60 and 0.80, GOLD 2023 advises repeating spirometry on a separate occasion, because biological variation can move the ratio. An initial ratio < 0.6 is "very unlikely" to rise spontaneously above 0.7 [[Agusti2023]].
 - GOLD 2023 no longer recommends using the degree of reversibility to guide treatment. Reversibility varies over time in the same patient, does not separate COPD from asthma, and does not predict long-term response to bronchodilators or corticosteroids. The one exception: if airflow limitation disappears after bronchodilator, that is incompatible with COPD [[Agusti2023]].
@@ -69,30 +69,30 @@ Access notes:
 - After spirometry confirms COPD, GOLD 2023 lists four assessment goals: (1) severity of airflow limitation (GOLD grade); (2) nature and size of current symptoms; (3) previous moderate and severe exacerbations, "the best estimate of the risk of future exacerbations"; and (4) presence and type of multimorbidity [[Agusti2023]].
 - GOLD 2017 first separated the spirometric grade from the ABCD groups, which from then on came only from symptoms and exacerbation history [[Vogelmeier2017]].
 
-### assessment · The mMRC dyspnoea scale (published content, paraphrased)
-- The mMRC is a five-point (0–4) self-rating of breathlessness during activity [[Lin2025,Sandberg2026]]. Grades as published (paraphrased; verbatim text in [[Xiong2026]] Table 1 and the GOLD mMRC figure):
-  - Grade 0: breathless only with strenuous exercise [[Xiong2026,Sandberg2026]].
-  - Grade 1: short of breath when hurrying on level ground or walking up a slight hill [[Xiong2026]].
-  - Grade 2: walks slower than people of the same age on the level because of breathlessness, or has to stop for breath when walking at their own pace on the level [[Xiong2026]].
-  - Grade 3: stops for breath after walking about 100 metres or after a few minutes on level ground [[Xiong2026]].
-  - Grade 4: too breathless to leave the house, or breathless when dressing or undressing [[Xiong2026,Sandberg2026]].
+### assessment · The mMRC dyspnoea scale (published content, restated in different words)
+- The mMRC is a five-point (0–4) self-rating of breathlessness during activity [[Lin2025,Sandberg2026]]. The grades, restated in different words (official wording in [[Xiong2026]] Table 1 and the GOLD mMRC figure):
+  - Grade 0: only hard exercise brings on breathlessness [[Xiong2026,Sandberg2026]].
+  - Grade 1: breathless when rushing on the flat or going up a gentle slope [[Xiong2026]].
+  - Grade 2: on the flat, breathlessness makes the person slower than others of a similar age, or forces a pause even at their own speed [[Xiong2026]].
+  - Grade 3: has to pause for breath after roughly 100 metres, or a few minutes, of walking on the flat [[Xiong2026]].
+  - Grade 4: breathlessness keeps the person at home, or comes on while getting dressed or undressed [[Xiong2026,Sandberg2026]].
 - Scoring: the person picks the single grade that fits best. There are no sub-scores [[Xiong2026]]. GOLD uses mMRC 0–1 as "less symptomatic" and ≥ 2 as "more symptomatic" [[Han2013,Cheng2023]].
 - The scale descends from the original MRC dyspnoea scale, which ran from grade 1 to 5 [[Bestall1999]]. The mMRC renumbers the same steps 0–4, so MRC grade 3 corresponds to mMRC grade 2 (the mapping is inferred from the two numbering schemes, not stated by these sources).
 - In 100 COPD rehabilitation patients graded MRC 3 (n = 32), 4 (n = 34) and 5 (n = 34), MRC grade was significantly associated with shuttle distance, SGRQ, CRQ, mood and extended activities of daily living [[Bestall1999]].
 - In 153 patients with various respiratory diseases, the MRC scale, baseline dyspnoea index and oxygen-cost diagram correlated with one another (r = 0.48 to 0.70) and showed satisfactory agreement between observers [[Mahler1988]].
 
-### assessment · The COPD Assessment Test (CAT / CAAT) (published content, paraphrased)
+### assessment · The COPD Assessment Test (CAT / CAAT) (published content, topic labels only)
 - The CAT has eight items. They were chosen by psychometric and Rasch analysis from 21 candidate items in three studies (Europe and the USA, n = 1,503). Cronbach's α was 0.88, test–retest ICC 0.8, and correlation with the COPD-specific SGRQ r = 0.80 [[Jones2009]].
 - Each item is a 6-point scale scored 0 to 5 (0 = no impairment) between two opposite statements. The total is the sum of the eight items, 0–40, and higher scores mean worse health status [[Minov2015,Jones2011]].
-- The eight items (domain: what the 0 end and the 5 end describe; paraphrased, verbatim in [[Minov2015]]):
-  - 1 Cough: never coughs → coughs all the time [[Minov2015]].
-  - 2 Phlegm: no phlegm (mucus) in the chest → chest completely full of phlegm [[Minov2015]].
-  - 3 Chest tightness: chest not tight at all → chest very tight [[Minov2015]].
-  - 4 Breathlessness: not breathless walking up a hill or one flight of stairs → very breathless doing so [[Minov2015]].
-  - 5 Home activities: not limited in activities at home → very limited [[Minov2015]].
-  - 6 Confidence: confident leaving home despite the lung condition → not at all confident leaving home because of it [[Minov2015]].
-  - 7 Sleep: sleeps soundly → does not sleep soundly because of the lung condition [[Minov2015]].
-  - 8 Energy: lots of energy → no energy at all [[Minov2015]].
+- The eight items, as neutral topic labels only. For every item, 0 = no problem and 5 = severe; the official item and anchor wording is on the published form [[Minov2015]]:
+  - 1 Cough [[Minov2015]].
+  - 2 Phlegm [[Minov2015]].
+  - 3 Chest tightness [[Minov2015]].
+  - 4 Breathlessness on hills or stairs [[Minov2015]].
+  - 5 Activities at home [[Minov2015]].
+  - 6 Confidence leaving home [[Minov2015]].
+  - 7 Sleep [[Minov2015]].
+  - 8 Energy [[Minov2015]].
 - Impact bands as reported with the CAT: < 10 low; 10–20 medium; > 20 high; > 30 very high. A score of 5 is the upper limit of normal in healthy non-smokers [[Minov2015]].
 - GOLD uses CAT < 10 as "less symptomatic" and CAT ≥ 10 as "more symptomatic" [[Han2013,Cheng2023]].
 - The minimum clinically important difference for the CAT is 2 points. ROC curves consistently gave −2. Mean change was −2.5 after 8 weeks of pulmonary rehabilitation (n = 565) and −3.0 from discharge to 3 months after an exacerbation admission (n = 147) [[Kon2014]].
@@ -218,7 +218,7 @@ Access notes:
 - COPD needs a post-bronchodilator FEV1/FVC < 0.70 in the right clinical context; symptoms and exposure alone do not make the diagnosis [[Agusti2023]].
 - GOLD grade (1–4) comes from post-bronchodilator FEV1 % predicted: ≥ 80, 50–79, 30–49, < 30 [[Lin2025,Agusti2023]].
 - ABE: group E = ≥ 2 moderate exacerbations or ≥ 1 hospitalised exacerbation in the past year; A vs B splits at mMRC 2 / CAT 10 [[Cheng2023,Agusti2023]].
-- mMRC grade 2: slower than peers on the level, or stops at own pace. Grade 3: stops after about 100 m or a few minutes [[Xiong2026]].
+- mMRC grade 2: on the flat, slower than others of a similar age, or forced to pause even at their own speed. Grade 3: a pause for breath after roughly 100 m or a few minutes [[Xiong2026]].
 - The CAT has 8 items scored 0–5, a total of 0–40, and an MCID of 2 points [[Minov2015,Kon2014]].
 - A GOLD 2023 repeat-spirometry rule: an initial ratio of 0.60–0.80 should be confirmed on another occasion [[Agusti2023]].
 - The fixed ratio overdiagnoses older people. The LLN of FEV1/FVC falls below 0.70 at a median age of 42 (men) and 48 (women) [[Swanney2008]].
@@ -430,7 +430,7 @@ Access notes:
 - Full texts read via Europe PMC fullTextXML: Agusti2023 (PMC10111975, definition, diagnosis, terminology, ABE text, imaging, eosinophils), Graham2019 (PMC6794117, manoeuvre, acceptability, grading Table 10, withholding Table 8), Bhakta2023 (PMC10112445, worked example), Han2021 (PMC7885837, GOLD 0 history), Cheng2023 (PMC10615105, ABE and ABCD rules in words), Lin2025 (PMC12100575, GOLD grade cut-offs in words), Adesoye2026 (PMC13311567, GOLD 2026 ABE and CAAT/mMRC split), Choate2026 (PMC13519300, CAAT definition), Minov2015 (PMC4397825, CAT items, 0–5 scoring, impact bands), Xiong2026 (PMC13161153, mMRC grade wording), Sandberg2026 (PMC13474475, mMRC end anchors), Kamath2020 (PMC7842444) and Guerra2018 (PMC5833113, BODE point table), Moffett2023 (PMC10236239, z-score bands), Zhao2025 (PMC12606916, 2021/2022 bronchodilator criterion).
 - Not accessible: full texts of Stanojevic2022 and Jones2009 (erj.ersjournals.com returned HTTP 403), Celli2004 (NEJM, not open access), Bestall1999 full text (Europe PMC returned HTTP 500 on repeated attempts). The GOLD 2026 report itself was not accessed, so the GOLD 2026 ABE change is reported only as described by Adesoye2026, and its exact thresholds are marked unverified.
 - The GOLD 2023 grade table, ABE figure and mMRC/CAT panels are images. Their content is cited from GOLD's text plus the open-access restatements above.
-- Copyright: the CAT/CAAT anchors and the mMRC grade sentences are paraphrased, not quoted. Verbatim versions are in Minov2015 (Methods) and Xiong2026 (Table 1). The CAT is a licensed instrument; check its licence before printing it verbatim.
+- Copyright: the CAT/CAAT items appear as topic labels with a generic range (anchors not reproduced), and the mMRC grades are restated in different words, not quoted. Verbatim versions are in Minov2015 (Methods) and Xiong2026 (Table 1). The CAT is a licensed instrument; check its licence before printing it verbatim.
 - Derived numbers: the volume–time series are generated from a single-exponential model, V(t) = FVC·(1 − e^(−t/τ)) with τ = −1/ln(1 − FEV1/FVC), fitted to cited FEV1 and FVC values. They are labelled derived and illustrative. The healthy curve's FEV1/FVC of 0.80 is an assumption, not a sourced value. The ABE percentages for Cheng2023 were computed from the published counts. The mMRC-to-MRC renumbering is inferred, not stated by a source.
 - Reuse: Graham2019, Stanojevic2022, Quanjer2012, Bowerman2023 and Bhakta2023 keep the keys and text used in cystic-fibrosis/src/sources.json. No other cited PMID was found in another companion's sources.json.
 - Not used after checking: Postma & Rabe 2015 NEJM asthma–COPD overlap review (no abstract), the 2021 ESC heart failure guideline (no abstract), the 2002 ATS 6MWT statement (no abstract), Celli 2022 "Definition and nomenclature" (no abstract), Fletcher 1959 BMJ (original MRC questionnaire; no abstract), and Singh 2014 ECLIPSE eosinophils (no abstract).
