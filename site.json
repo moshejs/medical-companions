@@ -517,6 +517,57 @@
       }
     },
     {
+      "slug": "stroke",
+      "langs": [
+        "en"
+      ],
+      "name": {
+        "en": "Stroke Companion"
+      },
+      "published": "2026-11-08",
+      "reviewers": {
+        "en": {
+          "name": "",
+          "credentials": "",
+          "date": ""
+        }
+      }
+    },
+    {
+      "slug": "guillain-barre-syndrome",
+      "langs": [
+        "en"
+      ],
+      "name": {
+        "en": "GBS Companion"
+      },
+      "published": "2026-11-10",
+      "reviewers": {
+        "en": {
+          "name": "",
+          "credentials": "",
+          "date": ""
+        }
+      }
+    },
+    {
+      "slug": "obesity",
+      "langs": [
+        "en"
+      ],
+      "name": {
+        "en": "Obesity Companion"
+      },
+      "published": "2026-11-11",
+      "reviewers": {
+        "en": {
+          "name": "",
+          "credentials": "",
+          "date": ""
+        }
+      }
+    },
+    {
       "slug": "copd",
       "langs": [
         "en"
@@ -524,7 +575,7 @@
       "name": {
         "en": "COPD Companion"
       },
-      "published": "2026-11-07",
+      "published": "2026-12-04",
       "reviewers": {
         "en": {
           "name": "",

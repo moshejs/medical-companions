@@ -16,9 +16,9 @@ inits.history=()=>{
     {y:1892,chip:'Tschernogubow',lbl:'1892',who:'Tschernogubow (Chernogubov)',role:'Russian dermatologist',head:'The first full description',g:'scar',
      txt:`The Russian dermatologist Tschernogubow (also spelled Chernogubov) published the first comprehensive description. One source dates his report to 1891. [[Forghani2019,Rauterberg2025]]`},
     {y:1901,chip:'Ehlers',lbl:'1901',who:'Edvard Ehlers',role:'Danish dermatologist',head:'A distinct condition',g:'bruise',
-     txt:`The Danish dermatologist Edvard Ehlers recognised the condition as a distinct entity. EDS is one of the oldest known causes of bruising and bleeding. [[Parapia2008,Forghani2019]]`},
+     txt:`The Danish dermatologist Edvard Ehlers described it as a condition in its own right. Easy bruising and bleeding in EDS have been noticed for a very long time. [[Parapia2008,Forghani2019]]`},
     {y:1908,chip:'Danlos',lbl:'1908',who:'Henri-Alexandre Danlos',role:'French dermatologist',head:'Stretchy, fragile skin',g:'pull',
-     txt:`The French dermatologist Henri-Alexandre Danlos suggested that skin extensibility and fragility were the cardinal features. [[Parapia2008]]`},
+     txt:`The French dermatologist Henri-Alexandre Danlos proposed that stretchy, fragile skin was the key sign. [[Parapia2008]]`},
     {y:1936,chip:'Parkes-Weber',lbl:'1936',who:'Frederick Parkes-Weber',role:'English dermatologist',head:'A name: "Ehlers-Danlos syndrome"',g:'name',
      txt:`The English dermatologist Frederick Parkes-Weber suggested the name "Ehlers-Danlos syndrome". [[Forghani2019]]`},
     {y:1964,chip:'Carter &amp; Wilkinson',lbl:'1964',who:'Carter and Wilkinson',role:'a score of joint laxity',head:'Counting lax joints',g:'limb',
@@ -54,7 +54,7 @@ inits.history=()=>{
     {y:2024,chip:'Ritelli',lbl:'2024',who:'Ritelli and colleagues',role:'an Italian reference centre',head:'Are the criteria too strict?',g:'crowd',
      txt:`327 people (213 families) previously diagnosed under the Villefranche or Brighton criteria were reassessed; the authors concluded that the 2017 criteria should be made less stringent. One genetics team finds adults rarely meet them when strictly applied. [[Ritelli2024,VanDijk2024]]`},
     {y:2026,chip:'Criteria review',lbl:'today',who:'Clinicians, researchers and families',role:'criteria under review',head:'The next criteria',k:'rev',
-     txt:`The debate continues. Until a revised version appears in a peer-reviewed journal, the 2017 International Classification remains the published standard. The latest on the revision is in <a href="#frontier" data-go="frontier">Toward better treatment</a>. [[Malfait2017,Ritelli2024,VanDijk2024]]`}];
+     txt:`A revised classification was published in December 2026. It names each genetically confirmed type by its gene and clinical type, and the steering committee's majority view is that hEDS and HSD are one spectrum, to be named HSD and no longer classified as a type of EDS. The unified diagnostic criteria are still to come, so the 2017 hEDS criteria remain the ones in print. The latest on the revision is in <a href="#frontier" data-go="frontier">Toward better treatment</a>. [[Malfait2017,Ritelli2024,VanDijk2024,Malfait2026,Mendoza-Londono2026]]`}];
   /* positions: on the scale, then spread so neighbours are at least .011 apart */
   EV.forEach((e,i)=>{e.u=uOf(e.y);if(i&&e.u<EV[i-1].u+.011)e.u=EV[i-1].u+.011});
   EV[EV.length-1].u=Math.min(EV[EV.length-1].u,.985);
@@ -83,7 +83,7 @@ inits.history=()=>{
      pt:`Since 2017 there are 13 kinds of EDS. Twelve can be confirmed with a gene test; hypermobile EDS is diagnosed with a checklist and an examination. [[Malfait2017]]`,
      hook:`2017: 13 types; all except hEDS need a causative variant. HSD = symptomatic hypermobility that fits no syndrome. [[Malfait2017,Castori2017]]`},
     {from:U(2018)-.0005,at:U(2018)+.002,k:'Era 6 · 2018 to today',t:'After 2017',
-     txt:`The HEDGE study (from 2018) is sequencing the genomes of people with hEDS; most experts expect hEDS will not turn out to have a single-gene cause (<span class="ev hyp">Hypothesis</span>). By 2020 a primer counted 14 types and 20 genes. An Italian centre argued in 2024 that the 2017 hEDS criteria should be less stringent, and a revision is being worked on; until it is published, the 2017 criteria are the standard. [[Douglas2026,VanDijk2024,Malfait2020,Ritelli2024,Malfait2017]]`,
+     txt:`The HEDGE study (from 2018) is sequencing the genomes of people with hEDS; most experts expect hEDS will not turn out to have a single-gene cause (<span class="ev hyp">Hypothesis</span>). By 2020 a primer counted 14 types and 20 genes. An Italian centre argued in 2024 that the 2017 hEDS criteria should be less stringent. A revised classification was published in December 2026; its unified criteria for hEDS and HSD are still to come, so the 2017 criteria remain the ones in print. [[Douglas2026,VanDijk2024,Malfait2020,Ritelli2024,Malfait2017,Malfait2026]]`,
      pt:`Researchers are reading the full genetic code of about 1,000 people with hypermobile EDS to look for its causes. [[VanDijk2024]]`,
      hook:`Malfait 2020 counts 14 types (20 genes): classical-like EDS type 2 (AEBP1) was added after 2017. HEDGE (begun 2018): 1,000 genomes. [[Malfait2020,Malek2021,Douglas2026,VanDijk2024]]`}];
   const setSt=stepWire($('#hiSteps'),STEPS,rg,t=>draw(t),()=>stop());
@@ -213,7 +213,7 @@ inits.history=()=>{
   /* ---------- who was who ---------- */
   const WHO=[
     ['Edvard Ehlers','1901 · Denmark','Danish dermatologist','In 1901 Ehlers recognised the condition as a distinct entity, the first half of its name. [[Parapia2008,Forghani2019]]'],
-    ['Henri-Alexandre Danlos','1908 · France','French dermatologist','In 1908 Danlos suggested that skin extensibility and fragility were the cardinal features. The name "Ehlers-Danlos syndrome" followed in 1936, proposed by Frederick Parkes-Weber. [[Parapia2008,Forghani2019]]'],
+    ['Henri-Alexandre Danlos','1908 · France','French dermatologist','In 1908 Danlos proposed that stretchy, fragile skin was the key sign. The name "Ehlers-Danlos syndrome" followed in 1936, proposed by Frederick Parkes-Weber. [[Parapia2008,Forghani2019]]'],
     ['Beighton','1969 to 1998','first author of the score and of two classifications','Beighton\'s 1973 study of 1,083 Tswana Africans gave the nine-point Beighton score. Beighton was also first author of the Berlin (1988) and Villefranche (1998) nosologies. [[Beighton1973,Clinch2011,Beighton1988,Beighton1998]]'],
     ['Byers','1997 to 2020','vascular EDS and collagen genes','Byers and colleagues traced arthrochalasia to exon 6 of COL1A1 and COL1A2 (1997) and described 220 index patients with vascular EDS (2000). Byers was first author of the 2017 vEDS consensus, which recommends confirming a COL3A1 variant before giving the diagnosis. [[Byers1997,Pepin2000,Byers2017]]'],
     ['Malfait','2017 and 2020','the International Classification','Malfait was first author of the 2017 International Classification, which recognises 13 types, and of the 2020 primer that counts 14 types caused by variants in 20 genes. [[Malfait2017,Malfait2020]]'],

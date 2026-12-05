@@ -23,6 +23,9 @@ Animated, cited study and patient-education guides, one disease each, on one sit
 | [Cirrhosis Companion](cirrhosis/README.md) (cirrhosis of the liver and its complications) | `/cirrhosis/` | English |
 | [Sepsis Companion](sepsis-and-shock/README.md) (sepsis, septic shock and the other types of shock) | `/sepsis-and-shock/` | English |
 | [CF Companion](cystic-fibrosis/README.md) (cystic fibrosis and CFTR modulators) | `/cystic-fibrosis/` | English |
+| [Stroke Companion](stroke/README.md) (ischaemic and haemorrhagic stroke, from recognition to recovery) | `/stroke/` | English |
+| [GBS Companion](guillain-barre-syndrome/README.md) (Guillain-Barré syndrome, from the immune attack on nerves to recovery) | `/guillain-barre-syndrome/` | English |
+| [Obesity Companion](obesity/README.md) (obesity, from appetite biology to GLP-1 medicines and metabolic surgery) | `/obesity/` | English |
 | [COPD Companion](copd/README.md) (chronic obstructive pulmonary disease, emphysema and inhaled treatment) | `/copd/` | English |
 
 The hub at `/` links to each one and carries the shared method and disclaimer. Every companion links back to it, and its structured data names the site (`isPartOf`).
@@ -34,6 +37,9 @@ The hub at `/` links to each one and carries the shared method and disclaimer. E
 ```
 site.json            the site address, the languages table, and the companions (names, languages, reviewers, old addresses)
 hub/index.html       the hub page source (hub/share-card.html renders its share image, hub/404.html the not-found page)
+hub/<name>.html      the bodies of the site's own pages, about/, privacy/ and most-read/, wrapped by hub/_page-head.html
+hub/most-read.json   the English Wikipedia articles /most-read/ ranks; tools/most_read.py fetches their views and
+                     writes hub/most-read.html and hub/most-read.data.json (rerun it to update the page)
 tools/               build tools shared by every companion; tools/i18n/<lang>.json holds the UI strings they share
 tools/core/          the script runtime every companion shares (helpers, routing, nav, theme, the player, boot)
 <companion>/src/     a companion's parts: head and styles, shell, sections, js, sources.json, pages.json, strings.json
@@ -151,3 +157,9 @@ Vercel's production branch is `site`. `vercel.json`'s `ignoreCommand` skips any 
 ### Old addresses
 
 `tools/build_site.py` writes `redirects/<old repository>/` (not committed). `old` in a companion's site.json entry is optional: a companion that never had another address has none, and gets no redirects. Copying a folder's contents over the old repository's site sends visitors, including any `#module` link, and search engines to the new address. GitHub Pages cannot send a real 301, so each page uses a canonical link and an immediate meta refresh, which Google treats as a permanent move.
+
+## Licence
+
+All rights reserved. The code and the written content are not licensed for reuse; see [LICENSE](LICENSE). The web fonts under `fonts/` and any quoted or cited third-party work keep their own licences.
+
+Each font family's licence, copied from google/fonts, ships with the fonts in `fonts/licenses/`; [fonts/LICENSES.md](fonts/LICENSES.md) maps every font file to its licence and copyright (kept by `tools/font_licenses.py`, checked in CI).

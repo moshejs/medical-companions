@@ -98,7 +98,7 @@ Access notes:
 
 ### fibrosis · How fast fibrosis progresses (decades, not months)
 - Untreated hepatitis C (2235 patients): the median fibrosis progression rate was 0.133 METAVIR units per year (95% CI 0.125–0.143) [[Poynard1997]].
-- In the same cohort, the median estimated time to cirrhosis was 30 years (28–32). It ranged from 13 years in men infected after age 40 to 42 years in women who did not drink alcohol and were infected before age 40 [[Poynard1997]].
+- In the same cohort, the median estimated time to cirrhosis was 30 years (28–32). The shortest estimate was 13 years, for men infected after age 40; the longest was 42 years, for non-drinking women infected before age 40 [[Poynard1997]].
 - In the same cohort, 33% had an expected median time to cirrhosis of under 20 years, and 31% would never progress or would take at least 50 years [[Poynard1997]].
 - Three factors independently sped progression: infection after age 40, drinking 50 g of alcohol or more daily, and male sex. HCV genotype had no effect [[Poynard1997]].
 - Meta-analysis of 111 hepatitis C studies (n=33,121): annual stage transition probabilities were F0→F1 0.117, F1→F2 0.085, F2→F3 0.120 and F3→F4 0.116 [[Thein2008]].
@@ -433,6 +433,7 @@ Access notes:
 - [vanRijn2021DHOPE] van Rijn R, Schurink IJ, de Vries Y, van den Berg AP, Cortes Cerisuelo M, Darwish Murad S, et al. Hypothermic Machine Perfusion in Liver Transplantation - A Randomized Trial. N Engl J Med. 2021;384(15):1391-1401. PMID 33626248; doi:10.1056/NEJMoa2031532. (validated: PubMed)
 - [Tao2025Xeno] Tao KS, Yang ZX, Zhang X, Zhang HT, Yue SQ, Yang YL, et al. Gene-modified pig-to-human liver xenotransplantation. Nature. 2025;641(8064):1029-1036. PMID 40140580; PMCID PMC12095057; doi:10.1038/s41586-025-08799-1. (validated: PubMed)
 - [Zhang2026Xeno] Zhang W, Xu Q, Xu K, Jiang R, Wang S, Zheng M, et al. Genetically engineered pig-to-human liver xenotransplantation. J Hepatol. 2026;84(3):587-598. PMID 41076089; doi:10.1016/j.jhep.2025.08.044. (validated: PubMed)
+- [Lawitz2026Efinopegdutide] Lawitz E, Wong VW, Shankar RR, Francque S, Patel K, Miele L, et al. Efficacy and safety of efinopegdutide in adults with metabolic dysfunction-associated steatohepatitis and stage 2-3 fibrosis: a phase 2b, randomised, placebo-controlled study. Lancet. 2026 (online ahead of print 2026-11-09). PMID 43003105; doi:10.1016/S0140-6736(26)02043-X. (validated: PubMed)
 
 ## Provenance
 - Validation: all 81 journal sources were matched in a single batched PubMed `esummary` call (authors, title, journal, year, volume/issue/pages, PMCID, DOI), after first being located and read through Europe PMC core records. The 8 trial registrations were checked on ClinicalTrials.gov API v2 (status, enrolment and primary completion dates as of 2026-11-04). The REZDIFFRA label was checked on openFDA (indication, limitation of use and dose wording quoted as published).

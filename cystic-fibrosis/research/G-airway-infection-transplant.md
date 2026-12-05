@@ -71,6 +71,8 @@ Corrections to the brief:
 - Dornase alfa trial (477 randomised): 6-week change was +0.18% when stopping versus −0.16% when continuing. The difference was 0.35% (95% CI −0.45 to 1.14), so stopping was non-inferior [[MayerHamblett2023SIMPLIFY]].
 - Lung clearance index also did not change meaningfully (hypertonic saline trial difference 0.06, 95% CI −0.31 to 0.44). There were no treatment-related serious adverse events [[MayerHamblett2023SIMPLIFY]].
 - Respiratory adverse events were slightly more common among those who stopped, mainly in the small adult subgroup with ppFEV1 60 to <70%. The trial was not powered for exacerbations (Early evidence for people with lower lung function) [[MayerHamblett2023SIMPLIFY]].
+- CF STORM (UK; 40 centres; registry-based, open-label, randomised non-inferiority trial; ISRCTN14081521): people aged ≥6 years on ETI for at least 3 months with ppFEV1 ≥40% were randomised to stop (297) or continue (294) daily nebulised dornase alfa, hypertonic saline or both. Median age 15.5 years; mean baseline ppFEV1 89.4%. Primary outcome, change in ppFEV1 at 52 weeks (195 per group with data): 0.15 (stop) vs −0.79 (continue); adjusted difference 0.97 points (95% CI −0.51 to 2.45), within the −3 point margin, so stopping was non-inferior (Early evidence) [[Davies2026STORM]].
+- In CF STORM, pulmonary exacerbations were more frequent after stopping: 0.90 vs 0.67 per person-year (IRR 1.34, 95% CI 1.06 to 1.71). Exacerbations treated with intravenous antibiotics did not differ significantly: 0.12 vs 0.08 per person-year (IRR 1.55, 95% CI 0.78 to 3.08). The authors recommend a more cautious approach for people with ppFEV1 40–69% [[Davies2026STORM]].
 
 ### clearance · Airway clearance techniques and exercise
 - The CFF 2009 airway-clearance guideline recommends airway clearance "on a regular basis in all patients". It states that no technique has been shown superior, so the prescription should be individualised [[Flume2009ACT]].
@@ -108,7 +110,7 @@ Corrections to the brief:
 - At week 20, FEV1 rose 10% on tobramycin versus a 2% fall on placebo (P < 0.001). Sputum P. aeruginosa density fell 0.8 log10 CFU/g versus a 0.3 rise [[Ramsey1999TOBI]].
 - Hospitalisation was 26% less likely on tobramycin (95% CI 2% to 43%), with no detectable ototoxicity or nephrotoxicity [[Ramsey1999TOBI]].
 - Isolates with tobramycin MIC ≥8 μg/mL rose from 25% to 32% on tobramycin, versus 20% to 17% on placebo [[Ramsey1999TOBI]].
-- TOBI label, quoted as published: 300 mg twice daily by inhalation "in alternating periods of 28 days on drug, followed by 28 days off drug", for people aged ≥6 years with P. aeruginosa [[FDA-TOBI]].
+- TOBI label: 300 mg twice daily by inhalation in repeating cycles of 28 days on and 28 days off, for people aged ≥6 years with P. aeruginosa [[FDA-TOBI]].
 - The TOBI label notes that safety and efficacy were not shown under age 6, at FEV1 <25% or >75% predicted, or with Burkholderia cepacia. Its warnings cover bronchospasm, ototoxicity (tinnitus, hearing loss), nephrotoxicity, neuromuscular effects and embryo-fetal toxicity [[FDA-TOBI]].
 - AIR-CF1 (164 people aged ≥6, FEV1 25–75%, no recent antipseudomonal antibiotics or azithromycin) gave 28 days of aztreonam lysine 75 mg three times daily [[RetschBogart2009AZLI]].
 - In AIR-CF1, CFQ-R respiratory score improved by 9.7 points and FEV1 by 10.3% predicted versus placebo [[RetschBogart2009AZLI]].
@@ -151,12 +153,12 @@ Corrections to the brief:
 
 ### infection · Infection prevention and control (CFF 2013 update), quoted as published
 - Core principle: "all individuals with CF may harbor potentially transmissible pathogens", so the precautions apply to everyone with CF, whatever their culture results [[Saiman2014IPC]].
-- Quoted as published: "Separate all people with CF from others with CF, regardless of their respiratory tract culture results, at least 6 feet (2 meters) in all settings" [[Saiman2014IPC]].
+- Everyone with CF should keep at least 6 feet (2 metres) from others with CF in every setting, whatever their airway culture results [[Saiman2014IPC]].
 - The guideline cites data that droplets can travel as far as 6 feet (2 metres) [[Saiman2014IPC]].
 - People with CF should wear a surgical mask in healthcare settings. Staff should use Contact Precautions (gown and gloves) for all people with CF, in both clinic and hospital [[Saiman2014IPC]].
 - People with CF, their families and friends should all perform hand hygiene [[Saiman2014IPC]].
 - Inpatients with CF should have a single-patient room. Only people with CF from the same household may share [[Saiman2014IPC]].
-- Quoted as published: "Only 1 person with CF may attend a CF Foundation–sponsored indoor event" [[Saiman2014IPC]].
+- No more than one person with CF should attend an indoor event sponsored by the CF Foundation [[Saiman2014IPC]].
 - The guideline recommends against CF-specific camps and retreats, and encourages camps and sports with people who do not have CF [[Saiman2014IPC]].
 - Pulmonary function testing options include testing in the exam room at the start of the visit, a negative-pressure room, a HEPA-filtered lab, or allowing 30 minutes between people with CF [[Saiman2014IPC]].
 - The guideline cites P. aeruginosa recovered from hospital-room air 45 minutes to 2 hours after a person with CF left [[Saiman2014IPC]].
@@ -183,7 +185,7 @@ Corrections to the brief:
 
 ### transplant · Transplant outcomes and special infections
 - The CFF guideline cites the ISHLT registry report: median post-transplant survival among adults with CF of 9.5 years (population statistic) [[Ramos2019Referral]].
-- 2005–2016 CF lung transplant survival at 1, 3 and 5 years: US (2,653 recipients) 88.3%, 71.8% and 60.3%; Canada (470) 90.5%, 79.9% and 69.7%. People in the US were also more likely to die on the waitlist [[Stephenson2021Transplant]].
+- 2005–2016 CF lung transplant survival at 1, 3 and 5 years: US (2,653 recipients) 88.3%, 71.8% and 60.3%; Canada (470) 90.5%, 79.9% and 69.7%. Deaths on the waitlist were also more likely in the US [[Stephenson2021Transplant]].
 - Among people with FEV1 <40%, US residents had a higher risk of death without transplant than Canadians (HR 1.79, 95% CI 1.52 to 2.1) and a lower transplant rate (HR 0.66) [[Ramos2021ALD]].
 - These gaps were larger for people with Medicaid/Medicare and for non-white people [[Ramos2021ALD]].
 - In 121 CF transplants at one US centre, people infected with B. cepacia complex before transplant had higher 6-month mortality (33% versus 12%, p = 0.01). Genomovar III (B. cenocepacia) carried the highest risk (5 of 12 versus 0 of 8 deaths) [[Aris2001Bcc]].
@@ -334,6 +336,7 @@ Corrections to the brief:
 - [Rosenfeld2012ISIS] Rosenfeld M, Ratjen F, Brumback L, Daniel S, Rowbotham R, McNamara S, et al. Inhaled hypertonic saline in infants and children younger than 6 years with cystic fibrosis: the ISIS randomized controlled trial. JAMA. 2012;307(21):2269-77. PMID 22610452; PMCID PMC3586815; doi:10.1001/jama.2012.5214. (validated: PubMed)
 - [Saiman2003Azithro] Saiman L, Marshall BC, Mayer-Hamblett N, Burns JL, Quittner AL, Cibene DA, et al. Azithromycin in patients with cystic fibrosis chronically infected with Pseudomonas aeruginosa: a randomized controlled trial. JAMA. 2003;290(13):1749-56. PMID 14519709; doi:10.1001/jama.290.13.1749. (validated: PubMed)
 - [MayerHamblett2023SIMPLIFY] Mayer-Hamblett N, Ratjen F, Russell R, Donaldson SH, Riekert KA, Sawicki GS, et al. Discontinuation versus continuation of hypertonic saline or dornase alfa in modulator treated people with cystic fibrosis (SIMPLIFY): results from two parallel, multicentre, open-label, randomised, controlled, non-inferiority trials. Lancet Respir Med. 2023;11(4):329-340. PMID 36343646; PMCID PMC10065895; doi:10.1016/S2213-2600(22)00434-9. (validated: PubMed)
+- [Davies2026STORM] Davies G, Jones AP, Brayshaw E, Cooper R, Allen L, Bradley JM, et al. Stopping versus continuing nebulised mucoactive therapy in people with cystic fibrosis established on elexacaftor-tezacaftor-ivacaftor (CF STORM): a multicentre, registry-based, randomised, controlled, non-inferiority trial. Lancet Respir Med. 2026 (online ahead of print 2026-11-26). PMID 43098161; doi:10.1016/S2213-2600(26)00328-0. (validated: PubMed|Crossref)
 - [Konstan1995Ibuprofen] Konstan MW, Byard PJ, Hoppel CL, Davis PB. Effect of high-dose ibuprofen in patients with cystic fibrosis. N Engl J Med. 1995;332(13):848-54. PMID 7503838; doi:10.1056/NEJM199503303321303. (validated: PubMed)
 - [Ramsey1999TOBI] Ramsey BW, Pepe MS, Quan JM, Otto KL, Montgomery AB, Williams-Warren J, et al. Intermittent administration of inhaled tobramycin in patients with cystic fibrosis. Cystic Fibrosis Inhaled Tobramycin Study Group. N Engl J Med. 1999;340(1):23-30. PMID 9878641; doi:10.1056/NEJM199901073400104. (validated: PubMed)
 - [Ratjen2010ELITE] Ratjen F, Munck A, Kho P, Angyalosi G. Treatment of early Pseudomonas aeruginosa infection in patients with cystic fibrosis: the ELITE trial. Thorax. 2010;65(4):286-91. PMID 19996339; doi:10.1136/thx.2009.121657. (validated: PubMed)

@@ -808,6 +808,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Conti2026",
+  "text": "Conti AA, Bozhilova N, Eraydin IE, Stringer D, Johansson L, Marhenke R, et al. External trigeminal nerve stimulation in youth with ADHD: a randomized, sham-controlled, phase 2b trial. Nat Med. 2026;32(2):582-590. PMID 41545587; PMCID PMC12920111; doi:10.1038/s41591-025-04075-x.",
+  "link": "https://doi.org/10.1038/s41591-025-04075-x",
+  "areas": [
+   "G"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Cooper2011",
   "text": "Cooper WO, Habel LA, Sox CM, Chan KA, Arbogast PG, Cheetham TC, et al. ADHD drugs and serious cardiovascular events in children and young adults. N Engl J Med. 2011;365(20):1896-904. PMID 22043968; PMCID PMC4943074; doi:10.1056/NEJMoa1110212.",
   "link": "https://doi.org/10.1056/nejmoa1110212",
@@ -1263,6 +1273,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Fabiano2026",
+  "text": "Fabiano GA, Merrill BM, Gallo RF, Ramos M, Jusko M, Tower D, et al. Attention-Deficit/Hyperactivity Disorder Accommodations, Behavior Therapy, and Stimulant Medication: A Randomized Clinical Trial. JAMA Pediatr. 2026 (online 2026-11-13, ahead of print):e265973. PMID 43023970; doi:10.1001/jamapediatrics.2026.5973.",
+  "link": "https://doi.org/10.1001/jamapediatrics.2026.5973",
+  "areas": [
+   "H"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Faraone2001DRD4",
   "text": "Faraone SV, Doyle AE, Mick E, Biederman J. Meta-analysis of the association between the 7-repeat allele of the dopamine D(4) receptor gene and attention deficit hyperactivity disorder. Am J Psychiatry. 2001;158(7):1052-1057. PMID 11431226; doi:10.1176/appi.ajp.158.7.1052.",
   "link": "https://doi.org/10.1176/appi.ajp.158.7.1052",
@@ -1326,6 +1346,17 @@
    "D",
    "E",
    "G",
+   "H"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Faraone2026",
+  "text": "Faraone SV, Pritchard AE, Bellgrove MA, Buitelaar JK, Yang L, Rohde LA, et al. The World Federation of ADHD International Consensus Statement: 2026 update. Neurosci Biobehav Rev. 2026;193:107083 (online 2026-11-17, ahead of print). PMID 43044899; doi:10.1016/j.neubiorev.2026.107083.",
+  "link": "https://doi.org/10.1016/j.neubiorev.2026.107083",
+  "areas": [
+   "A",
    "H"
   ],
   "unverified": false,
@@ -1894,6 +1925,16 @@
   ],
   "unverified": false,
   "validated": "Europe PMC"
+ },
+ {
+  "key": "Handel2021",
+  "text": "Händel MN, Rohde JF, Rimestad ML, Bandak E, Birkefoss K, Tendal B, et al. Efficacy and Safety of Polyunsaturated Fatty Acids Supplementation in the Treatment of Attention Deficit Hyperactivity Disorder (ADHD) in Children and Adolescents: A Systematic Review and Meta-Analysis of Clinical Trials. Nutrients. 2021;13(4):1226. PMID 33917727; PMCID PMC8068201; doi:10.3390/nu13041226.",
+  "link": "https://doi.org/10.3390/nu13041226",
+  "areas": [
+   "F"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
  },
  {
   "key": "Hannestad2010",
@@ -2667,6 +2708,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Loo2026",
+  "text": "Loo S, Dillon A, Salgari G, Stiles K, Cowen J, Chang S, et al. Clinical Efficacy of Trigeminal Nerve Stimulation in Pediatric ADHD: A Double-Blind Randomized Controlled Trial. Res Sq [Preprint]. 2026 (posted 2026-10-30):rs.3.rs-11461111. Preprint, not peer reviewed. PMID 42990756; PMCID PMC13734273; doi:10.21203/rs.3.rs-11461111/v1.",
+  "link": "https://doi.org/10.21203/rs.3.rs-11461111/v1",
+  "areas": [
+   "G"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "LopezPinar2018",
   "text": "López-Pinar C, Martínez-Sanchís S, Carbonell-Vayá E, Fenollar-Cortés J, Sánchez-Meca J. Long-Term Efficacy of Psychosocial Treatments for Adults With Attention-Deficit/Hyperactivity Disorder: A Meta-Analytic Review. Front Psychol. 2018;9:638. PMID 29780342; PMCID PMC5946687; doi:10.3389/fpsyg.2018.00638.",
   "link": "https://doi.org/10.3389/fpsyg.2018.00638",
@@ -2708,7 +2759,7 @@
  },
  {
   "key": "Luo2026JAMAIM",
-  "text": "Luo S, Gong Q, Ai Y, Zhang J, Chan L, Wong WCW, et al. Prenatal Acetaminophen (Paracetamol) Use and the Risk of Autism and/or Attention-Deficit/Hyperactivity Disorder Among Sibling-Matched Cohorts. JAMA Intern Med. 2026;186(9):1102-1111. PMID 42371637; doi:10.1001/jamainternmed.2026.2215.",
+  "text": "Luo S, Gong Q, Ai Y, Zhang J, Chan L, Wong WCW, et al. Prenatal Acetaminophen (Paracetamol) Use and the Risk of Autism and/or Attention-Deficit/Hyperactivity Disorder Among Sibling-Matched Cohorts. JAMA Intern Med. 2026;186(9):1102-1111. PMID 42371637; doi:10.1001/jamainternmed.2026.2215. An erratum was published online on 2026-11-23 (JAMA Intern Med, e266013): coding errors; figures here follow the corrected abstract.",
   "link": "https://doi.org/10.1001/jamainternmed.2026.2215",
   "areas": [
    "B"
@@ -3423,6 +3474,16 @@
   "link": "https://doi.org/10.1038/s41467-024-50247-7",
   "areas": [
    "B"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Oliva2021",
+  "text": "Oliva F, Malandrone F, di Girolamo G, Mirabella S, Colombi N, Carletto S, et al. The efficacy of mindfulness-based interventions in attention-deficit/hyperactivity disorder beyond core symptoms: A systematic review, meta-analysis, and meta-regression. J Affect Disord. 2021;292:475-486. PMID 34146899; doi:10.1016/j.jad.2021.05.068.",
+  "link": "https://doi.org/10.1016/j.jad.2021.05.068",
+  "areas": [
+   "F"
   ],
   "unverified": false,
   "validated": "PubMed"
@@ -4709,6 +4770,16 @@
   ],
   "unverified": false,
   "validated": "Europe PMC"
+ },
+ {
+  "key": "vanKernebeek2024",
+  "text": "van Kernebeek MW, Crunelle CL. The Beginnings of Attention Deficit in a Dutch 18th Century Medical Treatise. J Atten Disord. 2024;28(8):1236-1241. PMID 38500265; doi:10.1177/10870547241238926.",
+  "link": "https://doi.org/10.1177/10870547241238926",
+  "areas": [
+   "A"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
  },
  {
   "key": "Veronesi2024",

@@ -63,6 +63,9 @@
   --cir:#0b5670; --cir-soft:#d8e8ed; --cir-lobe:#f4ead9; --cir-node:#b98a2e;
   --sep:#6b3519; --sep-soft:#f3e4d9; --sep-drop:#f6f3ef; --sep-fever:#e0682a;
   --cf:#5b2760; --cf-soft:#f2e4f1; --cf-lobe:#f6f4f2; --cf-pot:#2fb3a8;
+  --str:#1d3f5e; --str-soft:#dde8f1; --str-lobe:#f5f3ef; --str-dot:#d9622b;
+  --gbs:#33296e; --gbs-soft:#e7e4f6; --gbs-myelin:#ffffff; --gbs-axon:#e8d9b5; --gbs-node:#e0a23a;
+  --ob:#00695e; --ob-soft:#ddf1ed; --ob-fat:#f6c08e; --ob-ring:#ffffff;
   --copd:#2f4a5e; --copd-soft:#e1e9ef; --copd-lobe:#f3f5f6; --copd-dot:#a3541b;
   --display:"Newsreader",Georgia,"Times New Roman",serif;
   --body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -92,6 +95,9 @@
     --cir:#6cc3dc; --cir-soft:#0f303b; --cir-lobe:#0c1a20; --cir-node:#e0b35a;
     --sep:#eca57c; --sep-soft:#3b2317; --sep-drop:#15110e; --sep-fever:#f0803f;
     --cf:#e3a8e6; --cf-soft:#3a1e3e; --cf-lobe:#161218; --cf-pot:#8fe6dc;
+    --str:#9fc3e6; --str-soft:#172a3b; --str-lobe:#10161c; --str-dot:#ee8a55;
+    --gbs:#bcb2f7; --gbs-soft:#2a2450; --gbs-myelin:#121019; --gbs-axon:#5a4a33; --gbs-node:#e8ad4a;
+    --ob:#5fd0bd; --ob-soft:#123631; --ob-fat:#e9a774; --ob-ring:#0f1514;
     --copd:#9cc0db; --copd-soft:#1d2f3d; --copd-lobe:#11161b; --copd-dot:#f0a669;
     color-scheme:dark;
   }
@@ -143,7 +149,7 @@ h1 .soft{display:block;font-style:italic;font-weight:400;color:var(--muted);font
   border-radius:20px;box-shadow:0 1px 0 var(--line),0 10px 28px -18px rgba(70,40,15,.35);transition:box-shadow .35s var(--ease),transform .35s var(--ease)}
 .book:hover{transform:translateY(-2px);box-shadow:0 1px 0 var(--line),0 18px 36px -18px rgba(70,40,15,.42)}
 .book.alz{--c:var(--alz);--soft:var(--alz-soft)} .book.fmf{--c:var(--fmf);--soft:var(--fmf-soft)} .book.mg{--c:var(--mg);--soft:var(--mg-soft)}
-.book.gout{--c:var(--gout);--soft:var(--gout-soft)} .book.als{--c:var(--als);--soft:var(--als-soft)} .book.pd{--c:var(--pd);--soft:var(--pd-soft)} .book.ms{--c:var(--ms);--soft:var(--ms-soft)} .book.crc{--c:var(--crc);--soft:var(--crc-soft)} .book.eds{--c:var(--eds);--soft:var(--eds-soft)} .book.tb{--c:var(--tb);--soft:var(--tb-soft)} .book.bpd{--c:var(--bpd);--soft:var(--bpd-soft)} .book.adhd{--c:var(--adhd);--soft:var(--adhd-soft)} .book.aut{--c:var(--aut);--soft:var(--aut-soft)} .book.bip{--c:var(--bip);--soft:var(--bip-soft)} .book.aud{--c:var(--aud);--soft:var(--aud-soft)} .book.mi{--c:var(--mi);--soft:var(--mi-soft)} .book.cir{--c:var(--cir);--soft:var(--cir-soft)} .book.sep{--c:var(--sep);--soft:var(--sep-soft)} .book.cf{--c:var(--cf);--soft:var(--cf-soft)} .book.copd{--c:var(--copd);--soft:var(--copd-soft)}
+.book.str{--c:var(--str);--soft:var(--str-soft)} .book.gout{--c:var(--gout);--soft:var(--gout-soft)} .book.als{--c:var(--als);--soft:var(--als-soft)} .book.pd{--c:var(--pd);--soft:var(--pd-soft)} .book.ms{--c:var(--ms);--soft:var(--ms-soft)} .book.crc{--c:var(--crc);--soft:var(--crc-soft)} .book.eds{--c:var(--eds);--soft:var(--eds-soft)} .book.tb{--c:var(--tb);--soft:var(--tb-soft)} .book.bpd{--c:var(--bpd);--soft:var(--bpd-soft)} .book.adhd{--c:var(--adhd);--soft:var(--adhd-soft)} .book.aut{--c:var(--aut);--soft:var(--aut-soft)} .book.bip{--c:var(--bip);--soft:var(--bip-soft)} .book.aud{--c:var(--aud);--soft:var(--aud-soft)} .book.mi{--c:var(--mi);--soft:var(--mi-soft)} .book.cir{--c:var(--cir);--soft:var(--cir-soft)} .book.sep{--c:var(--sep);--soft:var(--sep-soft)} .book.cf{--c:var(--cf);--soft:var(--cf-soft)} .book.gbs{--c:var(--gbs);--soft:var(--gbs-soft)} .book.ob{--c:var(--ob);--soft:var(--ob-soft)} .book.copd{--c:var(--copd);--soft:var(--copd-soft)}
 .cover{position:relative;display:grid;place-items:center;align-self:start;aspect-ratio:3/4;border-radius:6px 12px 12px 6px;background:var(--soft);overflow:hidden}
 .cover::before{content:"";position:absolute;inset:0 auto 0 0;width:13px;background:var(--c);opacity:.9}
 .cover::after{content:"";position:absolute;right:15px;top:0;bottom:0;width:6px;background:var(--c);opacity:.22}
@@ -483,6 +489,57 @@ footer a{padding-block:13px} /* a 44px tap target that takes no room in the line
           </div>
         </div>
       </li>
+      <li class="book str">
+        <a class="cover" href="stroke/" tabindex="-1" aria-hidden="true"><svg class="emblem" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--str)"/><path d="M7.6 21.2C6.9 14.9 12.2 8.8 19.6 8.2C26.9 7.6 33.2 12 33.6 18.3C33.9 21.4 32.3 23.6 29.6 24C28.6 26.2 26.4 26.9 24.6 25.9C24.2 28.2 24.6 29.8 25.3 31.3H21.6C20.6 29.3 20.2 27.5 20.4 25.9C17.2 27.6 12.9 27.5 11.9 25.1C9.4 25.2 7.9 23.6 7.6 21.2Z" fill="var(--str-lobe)"/><path d="M14.2 24.2C16.6 21.7 19.2 21 22.3 19.7M22.3 19.7C22.9 16.6 22.2 14.3 20.6 12.3M22.3 19.7C25.1 19.9 27 18.8 28.8 16.8" fill="none" stroke="var(--str)" stroke-width="1.7" stroke-linecap="round"/><circle cx="22.3" cy="19.7" r="3.3" fill="var(--str-dot)"/></svg></a>
+        <div class="page">
+          <h3><a href="stroke/">Stroke Companion</a></h3>
+          <p class="blurb">Stroke from a blocked or burst artery to the first hours of emergency care, what can be saved, how to prevent another, and the long road of recovery.</p>
+          <ul class="inside">
+          <li>Arterial territories, core and penumbra, causes and TIA</li>
+          <li>BE-FAST, imaging, ASPECTS and an NIH Stroke Scale teaching tool</li>
+          <li>Thrombolysis, thrombectomy, bleeding strokes and the stroke unit</li>
+          <li>AF and blood thinners, carotid disease, rehabilitation and life after stroke</li>
+          </ul>
+          <p class="facts">%CITED:stroke% cited sources · %LANGNAMES:stroke%</p>
+          <div class="actions">
+            <a class="start" href="stroke/" data-slug="stroke">Open the guide<span aria-hidden="true"> →</span></a>
+            <span class="langs">%LANGS:stroke%</span>
+          </div>
+        </div>
+      </li>
+      <li class="book gbs">
+        <a class="cover" href="guillain-barre-syndrome/" tabindex="-1" aria-hidden="true"><svg class="emblem" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--gbs)"/><path d="M5 27H35" stroke="var(--gbs-axon)" stroke-width="3"/><rect x="5.5" y="22.5" width="10" height="9" rx="4.5" fill="var(--gbs-myelin)"/><rect x="24.5" y="22.5" width="10" height="9" rx="4.5" fill="var(--gbs-myelin)"/><circle cx="20" cy="27" r="2.6" fill="var(--gbs-node)"/><path d="M20 7.5V14.5M15 19.5L20 14.5L25 19.5" fill="none" stroke="var(--gbs-myelin)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="page">
+          <h3><a href="guillain-barre-syndrome/">GBS Companion</a></h3>
+          <p class="blurb">Guillain-Barré syndrome from the infection that comes first and the antibodies that attack the nerve, through the climb of weakness and intensive care, to the long way back.</p>
+          <ul class="inside">
+          <li>Molecular mimicry, AIDP, AMAN and Miller Fisher syndrome</li>
+          <li>Signs, Brighton criteria, lumbar puncture and nerve conduction studies</li>
+          <li>Breathing and the 20/30/40 rule, IVIg, plasma exchange and intensive care</li>
+          <li>EGOS and mEGOS, rehabilitation, life after GBS, children and vaccines</li>
+          </ul>
+          <p class="facts">%CITED:guillain-barre-syndrome% cited sources · %LANGNAMES:guillain-barre-syndrome%</p>
+          <div class="actions">
+            <a class="start" href="guillain-barre-syndrome/" data-slug="guillain-barre-syndrome">Open the guide<span aria-hidden="true"> →</span></a>
+            <span class="langs">%LANGS:guillain-barre-syndrome%</span>
+          </div>
+        </div>
+      </li>
+      <li class="book ob">
+        <a class="cover" href="obesity/" tabindex="-1" aria-hidden="true"><svg class="emblem" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--ob)"/><path d="M8 17.5Q20 3 32 17.5" fill="none" stroke="var(--ob-ring)" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="10.3" r="2.6" fill="var(--ob-fat)"/><circle cx="20" cy="25" r="9" fill="var(--ob-fat)" stroke="var(--ob-ring)" stroke-width="1.8"/><ellipse cx="26" cy="28.6" rx="2.6" ry="2" fill="var(--ob)"/></svg></a>
+        <div class="page">
+          <h3><a href="obesity/">Obesity Companion</a></h3>
+          <p class="blurb">Obesity as a chronic disease, from the gut-brain signals that set appetite and the biology that pushes lost weight back, to GLP-1 medicines, metabolic surgery and care without stigma.</p>
+          <ul class="inside">
+          <li>BMI, waist and the new clinical-obesity definition</li>
+          <li>Appetite hormones, fat tissue as an organ and why weight returns</li>
+          <li>Semaglutide, tirzepatide and the trials behind them, side effects and stopping</li>
+          <li>Bariatric surgery, children, pregnancy, nursing and the research frontier</li>
+          </ul>
+          <p class="facts">%CITED:obesity% cited sources · %LANGNAMES:obesity%</p>
+          <div class="actions">
+            <a class="start" href="obesity/" data-slug="obesity">Open the guide<span aria-hidden="true"> →</span></a>
+            <span class="langs">%LANGS:obesity%</span>
       <li class="book copd">
         <a class="cover" href="copd/" tabindex="-1" aria-hidden="true"><svg class="emblem" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--copd)"/><path d="M18 14.5C14 11.5 9.6 14 9.2 20.5C8.9 25.6 10 29.6 13 30.3C15.9 31 18 28.6 18 25Z" fill="var(--copd-lobe)"/><path d="M22 14.5C26 11.5 30.4 14 30.8 20.5C31.1 25.6 30 29.6 27 30.3C24.1 31 22 28.6 22 25Z" fill="var(--copd-lobe)"/><path d="M20 7V17M20 17L16.6 20.4M20 17L23.4 20.4" fill="none" stroke="var(--copd)" stroke-width="1.8" stroke-linecap="round"/><path d="M20 7V15.5" fill="none" stroke="var(--copd-lobe)" stroke-width="2.6" stroke-linecap="round"/><circle cx="14" cy="24.5" r="1.6" fill="var(--copd-dot)"/><circle cx="26" cy="24.5" r="1.6" fill="var(--copd-dot)"/><circle cx="15.6" cy="20" r="1.1" fill="var(--copd-dot)"/></svg></a>
         <div class="page">
@@ -595,7 +652,7 @@ footer a{padding-block:13px} /* a 44px tap target that takes no room in the line
 <footer class="wrap">
   <span>Medical Companions · educational only, not medical advice</span>
   <span>Questions, corrections or ideas: <a href="mailto:hello@medcompanions.org">hello@medcompanions.org</a></span>
-  <span><a href="%SITE%/about/">About</a> · <a href="%SITE%/privacy/">Privacy</a></span>
+  <span><a href="%SITE%/about/">About</a> · <a href="%SITE%/privacy/">Privacy</a> · <a href="%SITE%/most-read/">Most read</a></span>
   <span>Built by <a href="https://quentin.software">Quentin.Code</a></span>
 </footer>
 <script>

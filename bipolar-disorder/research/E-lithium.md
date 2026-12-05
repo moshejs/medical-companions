@@ -76,7 +76,7 @@ Safe-messaging note for builders (not a finding): if you are in crisis or thinki
 ### lithium · Stopping lithium and adherence
 - Suppes 1991 pooled 14 studies (257 people with bipolar I disorder) who stopped lithium after an average of 30 months. More than 50% of new episodes came within 10 weeks of stopping [[Suppes1991]].
 - In those studies, the median time to the end of remission was 5.0 months after stopping. 25% had a manic recurrence by 2.7 months, against 14 months for a depressive recurrence [[Suppes1991]].
-- NICE: "If stopping lithium, reduce the dose gradually over at least 4 weeks, and preferably up to 3 months." It advises close monitoring for early signs of mania and depression during the reduction and for 3 months after stopping [[NICE2014CG185E]].
+- NICE: if lithium is stopped, the dose should be lowered gradually over at least 4 weeks, and preferably over up to 3 months. It advises close monitoring for early signs of mania and depression during the reduction and for 3 months after stopping [[NICE2014CG185E]].
 - When starting lithium, NICE advises telling the person that poor adherence or rapid discontinuation may increase the risk of relapse [[NICE2014CG185E]].
 - A 2008 review found that an abrupt fall in serum level of more than 0.2 mmol/L was associated with a higher relapse risk [[Severus2008]].
 
@@ -103,7 +103,7 @@ Safe-messaging note for builders (not a finding): if you are in crisis or thinki
 - Both labels give ≥1.5 mEq/L as the toxic concentration, "close to the therapeutic range (0.8 to 1.2 mEq/L)" [[FDA-Lithium,FDA-Lithobid]].
 - NICE: aim for 0.6–0.8 mmol/L in people prescribed lithium for the first time [[NICE2014CG185E]].
 - NICE suggests considering 0.8–1.0 mmol/L for a trial of at least 6 months in people who relapsed on lithium before, or who have subthreshold symptoms with functional impairment [[NICE2014CG185E]].
-- CANMAT/ISBD 2018: "The target serum level for lithium in acute treatment is 0.8‐1.2 mEq/L (0.4‐0.8 mEq/L in older adults) while in maintenance treatment, serum levels of 0.6‐1 mEq/L may be sufficient" [[Yatham2018]].
+- CANMAT/ISBD 2018 targets a serum lithium level of 0.8–1.2 mEq/L in acute treatment (0.4–0.8 mEq/L in older adults), and suggests 0.6–1 mEq/L may be enough in maintenance [[Yatham2018]].
 - The ISBD/IGSLI Delphi consensus (2019) for adults: standard level 0.60–0.80 mmol/L, lowered to 0.40–0.60 if response is good but tolerance poor, or raised to 0.80–1.00 if response is insufficient and tolerance good [[Nolen2019]].
 - For older adults, the majority (not a consensus) of that panel endorsed 0.40–0.60 mmol/L usually, with a maximum of 0.70–0.80 at ages 65–79 and 0.70 over age 80 [[Nolen2019]].
 - An earlier review placed the minimum efficacious maintenance level at 0.4 mmol/L, with optimal response at 0.6–0.75 mmol/L. Levels above 0.75 may add control of manic symptoms between episodes [[Severus2008]].
@@ -127,7 +127,7 @@ Safe-messaging note for builders (not a finding): if you are in crisis or thinki
 - A UK national audit (3,373 patients, 38 trusts) found that for patients on lithium for a year or more, NICE standards were met for serum levels in 30%, renal function in 55% and thyroid function in 50% [[Collins2010]].
 
 ### levels · Toxicity: signs, patterns and risk factors
-- Boxed warning: "Lithium toxicity is closely related to serum lithium concentrations, and can occur at doses close to therapeutic concentrations." Facilities for prompt serum measurement should be available before treatment starts [[FDA-Lithium,FDA-Lithobid]].
+- Boxed warning (paraphrased): lithium toxicity tracks the serum lithium level closely and can happen at doses near the therapeutic range. Facilities for prompt serum measurement should be available before treatment starts [[FDA-Lithium,FDA-Lithobid]].
 - The generic label grades neurological toxicity:
   - mild: fine tremor, light-headedness, lack of coordination, weakness
   - moderate: giddiness, apathy, drowsiness, hyperreflexia, muscle twitching, ataxia, blurred vision, tinnitus, slurred speech
@@ -147,7 +147,7 @@ Safe-messaging note for builders (not a finding): if you are in crisis or thinki
   - volume depletion or dehydration
   - significant cardiovascular disease
   - electrolyte changes, especially sodium and potassium [[FDA-Lithium]]
-- Lithium poisoning has three patterns: acute, acute-on-chronic and chronic. Chronic poisoning is the most common and is usually unintentional; intake outstrips elimination, often because the kidneys clear less during volume depletion, nephrogenic diabetes insipidus, intercurrent illness or interacting drugs [[BairdGunning2017]].
+- Lithium poisoning has three patterns: acute, acute-on-chronic and chronic. Chronic poisoning is the commonest and is usually accidental: more lithium goes in than comes out, often because the kidneys clear less of it during volume depletion, nephrogenic diabetes insipidus, intercurrent illness or interacting drugs [[BairdGunning2017]].
 - In 97 poisoning cases at an Australian regional centre, 26 of 28 severe neurotoxicity cases arose from chronic therapeutic use. Chronic poisoning carried a much higher risk of severe neurotoxicity than overdose (OR 136, 95% CI 23–1300) [[Oakley2001]].
 - In that series, independent risk factors for chronic poisoning were nephrogenic diabetes insipidus (adjusted OR 26.96), age over 50 (6.20) and thyroid dysfunction (9.30) [[Oakley2001]].
 - Severe neurotoxicity was linked to a longer hospital stay (12 vs 2 days) and higher peak levels (2.3 vs 1.6 mmol/L) [[Oakley2001]].
@@ -434,6 +434,7 @@ Toxicity and monitoring in practice:
 - [Lahteenvuo2018] Lähteenvuo M, Tanskanen A, Taipale H, Hoti F, Vattulainen P, Vieta E, et al. Real-world Effectiveness of Pharmacologic Treatments for the Prevention of Rehospitalization in a Finnish Nationwide Cohort of Patients With Bipolar Disorder. JAMA Psychiatry. 2018;75(4):347-355. PMID 29490359; PMCID PMC5875349; doi:10.1001/jamapsychiatry.2017.4711. (validated: PubMed)
 - [Miura2014] Miura T, Noma H, Furukawa TA, Mitsuyasu H, Tanaka S, Stockton S, et al. Comparative efficacy and tolerability of pharmacological treatments in the maintenance treatment of bipolar disorder: a systematic review and network meta-analysis. Lancet Psychiatry. 2014;1(5):351-9. PMID 26360999; doi:10.1016/S2215-0366(14)70314-1. (validated: PubMed)
 - [Katz2022] Katz IR, Rogers MP, Lew R, Thwin SS, Doros G, Ahearn E, et al. Lithium Treatment in the Prevention of Repeat Suicide-Related Outcomes in Veterans With Major Depression or Bipolar Disorder: A Randomized Clinical Trial. JAMA Psychiatry. 2022;79(1):24-32. PMID 34787653; PMCID PMC8600458; doi:10.1001/jamapsychiatry.2021.3170. (validated: PubMed)
+- [Yano2026] Yano OL, Perrotte G, Rhee TG, De Thomaz BAS, Penido de Paula V, Magalhaes Santos J, et al. Lithium for Suicide Prevention: Umbrella Review and Meta-Analysis. Am J Psychiatry. 2026 (online ahead of print, 18 Nov 2026):appiajp20260631. PMID 43046292; doi:10.1176/appi.ajp.20260631. Abstract read; full text not accessed. (validated: PubMed)
 - [Smith2017Lithium] Smith KA, Cipriani A. Lithium and suicide in mood disorders: Updated meta-review of the scientific literature. Bipolar Disord. 2017;19(7):575-586. PMID 28895269; doi:10.1111/bdi.12543. (validated: PubMed)
 - [Baldessarini2006] Baldessarini RJ, Tondo L, Davis P, Pompili M, Goodwin FK, Hennen J. Decreased risk of suicides and attempts during long-term lithium treatment: a meta-analytic review. Bipolar Disord. 2006;8(5 Pt 2):625-39. PMID 17042835; doi:10.1111/j.1399-5618.2006.00344.x. (validated: PubMed)
 - [Bowden1994] Bowden CL, Brugger AM, Swann AC, Calabrese JR, Janicak PG, Petty F, et al. Efficacy of divalproex vs lithium and placebo in the treatment of mania. The Depakote Mania Study Group. JAMA. 1994;271(12):918-24. PMID 8120960. (validated: PubMed)
