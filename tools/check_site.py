@@ -156,7 +156,7 @@ needed += [f"/fonts/{f.name}" for f in sorted((ROOT / "fonts").glob("*.woff2"))[
 for a in readers:
     for p in needed:
         if not robots.allowed(rb, a, p): err(f"robots: {a} may not fetch {p}")
-for p in ["/adhd/src/sources.json", "/adhd/research/E-medication.md", "/tools/build.py", "/hub/index.html", "/adhd/README.md", "/site.json"]:
+for p in ["/adhd/src/sources.json", "/adhd/research/E-medication.md", "/tools/build.py", "/hub/index.html", "/adhd/README.md", "/site.json", "/adhd/companion.json", "/adhd/hub-card.html"]:
     if robots.allowed(rb, "Googlebot", p): err(f"robots: internal {p} is not disallowed")
 if f"Sitemap: {SITE}/sitemap.xml" not in rb: err("robots: no Sitemap line for the sitemap")
 

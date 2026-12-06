@@ -1,0 +1,9 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+P src/js/31-lithium.js 1
+P src/js/32-levels.js 1
+P src/js/33-stabilisers.js 1
+P src/js/62-review.js 2
+P src/sections/32-levels.html 1
+P src/sections/34-antipsychotics.html 2
+P src/sections/54-nursing.html 1
+P src/sections/62-review.html 1

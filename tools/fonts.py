@@ -12,8 +12,9 @@ site can use under fonts/: for each face only the unicode-range slices (latin, l
 hebrew, greek, …) that cover a character somewhere in the site's parts, so a page never
 asks for a slice it has no text for. Each file is named by a hash of its contents
 (fonts/<family>-<subset>-<style><weight>.<hash>.woff2), so vercel.json can cache /fonts/
-for a year: a changed font is a new address. fonts/fonts.json records the stylesheet of
-every query (with the local files) and, for each family, a metric-matched fallback.
+for a year: a changed font is a new address. fonts/manifest/ records the stylesheet of
+every query (with the local files) and, for each family, a metric-matched fallback,
+one file each.
 tools/font_licenses.py then copies each family's licence from google/fonts into
 fonts/licenses/ and indexes it in fonts/LICENSES.md, so the licences ship with the fonts.
 
@@ -27,7 +28,7 @@ family in the page's font stacks, limited to the family's unicode ranges. Until 
 font arrives the text is set in that fallback, which takes up the same room, so the swap
 does not move the page.
 
-The build itself needs no network: only a query missing from fonts.json is fetched.
+The build itself needs no network: only a query missing from fonts/manifest/ is fetched.
 Measuring the fallbacks needs fontTools and the fallback fonts installed (macOS has
 them); without them a family gets no fallback and the tool says so.
 """
@@ -37,7 +38,7 @@ import font_licenses
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FONTS = ROOT / "fonts"
-MANIFEST = FONTS / "fonts.json"
+MANIFEST = FONTS / "manifest"  # one file per query and per family: tools/font_licenses.py read_manifest
 CSS_API = "https://fonts.googleapis.com/css2?"
 # a current Chrome, so Google Fonts answers with woff2 split into unicode-range slices
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
@@ -78,7 +79,7 @@ def queries():
     for f in sorted(files):
         found += [norm(q) for q in LINK_RE.findall(f.read_text(encoding="utf-8"))]
     cfg = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
-    used = {l for c in cfg["companions"] for l in c.get("langs", ["en"])}
+    used = {l for f in ROOT.glob("*/companion.json") for l in json.loads(f.read_text(encoding="utf-8")).get("langs", ["en"])}
     for code, info in cfg["languages"].items():
         g = info.get("fonts", {}).get("google")
         if g and code in used: found.append(norm(g))
@@ -88,7 +89,7 @@ def queries():
 def used_chars():
     """Every character in the site's parts: what a page could ever need a glyph for."""
     chars = set()
-    pats = ["*/src/**/*.html", "*/src/**/*.js", "*/src/**/*.json", "*/src/**/*.css", "hub/*.html", "tools/i18n/*.json", "site.json"]
+    pats = ["*/src/**/*.html", "*/src/**/*.js", "*/src/**/*.json", "*/src/**/*.css", "hub/*.html", "*/hub-card.html", "*/companion.json", "tools/i18n/*.json", "site.json"]
     for pat in pats:
         for f in ROOT.glob(pat):
             chars |= {ord(ch) for ch in f.read_text(encoding="utf-8")}
@@ -138,8 +139,7 @@ def slug(s):
 
 
 def load():
-    if MANIFEST.exists(): return json.loads(MANIFEST.read_text(encoding="utf-8"))
-    return {"queries": {}, "fallbacks": {}}
+    return font_licenses.read_manifest(FONTS)
 
 
 def measure(font_path, fallback_path, cat):
@@ -169,8 +169,8 @@ def measure(font_path, fallback_path, cat):
 
 
 def sync(refresh=False):
-    """Fetch every query not yet in fonts.json (all of them with refresh), download the
-    slices the site's characters need, measure each family's fallback, write fonts.json."""
+    """Fetch every query not yet in fonts/manifest/ (all of them with refresh), download the
+    slices the site's characters need, measure each family's fallback, write the manifest."""
     m = load()
     chars = used_chars()
     FONTS.mkdir(exist_ok=True)
@@ -216,7 +216,7 @@ def sync(refresh=False):
         if p.name not in keep: p.unlink(); changed = True
     m["queries"] = {q: m["queries"][q] for q in wanted}
     if changed or not MANIFEST.exists():
-        MANIFEST.write_text(json.dumps(m, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        font_licenses.write_manifest(m, FONTS)
     n = len(keep)
     print(f"fonts: {len(wanted)} stylesheets, {n} woff2 files in fonts/ ({sum((FONTS / k).stat().st_size for k in keep) // 1024} KB)")
     # each family's licence travels with its files (fonts/licenses/, fonts/LICENSES.md)

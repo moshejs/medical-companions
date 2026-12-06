@@ -1,0 +1,24 @@
+{
+  "order": 21,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "GBS Companion"
+  },
+  "published": "2026-11-10",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "gbs",
+    "condition": "Guillain-Barré syndrome",
+    "light": "--gbs:#33296e; --gbs-soft:#e7e4f6; --gbs-myelin:#ffffff; --gbs-axon:#e8d9b5; --gbs-node:#e0a23a;",
+    "dark": "--gbs:#bcb2f7; --gbs-soft:#2a2450; --gbs-myelin:#121019; --gbs-axon:#5a4a33; --gbs-node:#e8ad4a;"
+  }
+}

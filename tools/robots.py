@@ -44,7 +44,7 @@ ANSWER_BOTS = [
     "DuckAssistBot", "MistralAI-User",
 ]
 
-INTERNAL = ["/*/src/", "/*/research/", "/tools/", "/hub/", "/*.md$", "/site.json"]
+INTERNAL = ["/*/src/", "/*/research/", "/tools/", "/hub/", "/*.md$", "/site.json", "/*/companion.json", "/*/hub-card.html"]
 
 
 def render(site):

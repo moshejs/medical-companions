@@ -1,0 +1,14 @@
+{
+ "family": "Alegreya",
+ "fallback": {
+  "local": [
+   "Times New Roman",
+   "Liberation Serif",
+   "Tinos"
+  ],
+  "size": "101.58%",
+  "ascent": "100.02%",
+  "descent": "33.96%",
+  "gap": "0.00%"
+ }
+}

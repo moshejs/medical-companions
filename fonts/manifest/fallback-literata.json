@@ -1,0 +1,14 @@
+{
+ "family": "Literata",
+ "fallback": {
+  "local": [
+   "Times New Roman",
+   "Liberation Serif",
+   "Tinos"
+  ],
+  "size": "119.48%",
+  "ascent": "98.51%",
+  "descent": "25.78%",
+  "gap": "0.00%"
+ }
+}

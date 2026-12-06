@@ -38,7 +38,7 @@ class Fixture(unittest.TestCase):
         self.fonts = self.dir / "fonts"; self.fonts.mkdir()
         files = {"Alpha Sans": ["alpha-sans-latin-400.aaaaaaaaaa.woff2"], "Beta Mono": ["beta-mono-latin-400.bbbbbbbbbb.woff2"]}
         q = {"q": [{"family": fam, "file": f} for fam, fs in files.items() for f in fs]}
-        (self.fonts / "fonts.json").write_text(json.dumps({"queries": q, "fallbacks": {}}))
+        fl.write_manifest({"queries": q, "fallbacks": {}}, self.fonts)
         for fs in files.values():
             for f in fs: (self.fonts / f).write_bytes(b"wOF2")
 
@@ -107,9 +107,9 @@ class Check(Fixture):
         fl.sync(get=fake_get(), fonts_dir=self.fonts)
 
     def test_new_family_without_licence_fails(self):
-        m = json.loads((self.fonts / "fonts.json").read_text())
+        m = fl.read_manifest(self.fonts)
         m["queries"]["q2"] = [{"family": "Gamma", "file": "gamma-latin-400.cccccccccc.woff2"}]
-        (self.fonts / "fonts.json").write_text(json.dumps(m))
+        fl.write_manifest(m, self.fonts)
         (self.fonts / "gamma-latin-400.cccccccccc.woff2").write_bytes(b"wOF2")
         self.assertTrue(any("Gamma: no licence recorded" in p for p in fl.check(self.fonts)))
 
@@ -126,7 +126,7 @@ class Check(Fixture):
         md.write_text("\n".join(l for l in md.read_text().splitlines() if "Beta Mono" not in l) + "\n")
         self.assertTrue(any("LICENSES.md" in p for p in fl.check(self.fonts)))
 
-    def test_font_file_outside_fonts_json_fails(self):
+    def test_font_file_outside_the_manifest_fails(self):
         (self.fonts / "stray-latin-400.dddddddddd.woff2").write_bytes(b"wOF2")
         self.assertTrue(any("stray-latin-400" in p for p in fl.check(self.fonts)))
 
