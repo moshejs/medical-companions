@@ -2,7 +2,33 @@
 
 Animated, cited study and patient-education guides, one disease each, on one site.
 
-Each companion is a folder at the root, served at `/<folder>/`: its `README.md` says what it covers, and its `companion.json` gives its name, languages and reviewers. The hub lists them all; `ls */companion.json` does the same here. (This file has no table of companions on purpose: a list every new companion edits is a merge conflict between any two of them.)
+| Companion | Path | Languages |
+|---|---|---|
+| [Alzheimer's Companion](alzheimers/README.md) | `/alzheimers/` | English, Hebrew (`/alzheimers/he/`) |
+| [FMF Companion](fmf/README.md) (Familial Mediterranean Fever) | `/fmf/` | English, Hebrew (`/fmf/he/`) |
+| [Myasthenia Gravis Companion](myasthenia-gravis/README.md) | `/myasthenia-gravis/` | English |
+| [Gout Companion](gout/README.md) | `/gout/` | English |
+| [ALS Companion](als/README.md) (amyotrophic lateral sclerosis) | `/als/` | English |
+| [Parkinson's Companion](parkinsons-disease/README.md) | `/parkinsons-disease/` | English |
+| [MS Companion](multiple-sclerosis/README.md) (multiple sclerosis) | `/multiple-sclerosis/` | English |
+| [Colorectal Cancer Companion](colorectal-cancer/README.md) (bowel cancer) | `/colorectal-cancer/` | English |
+| [EDS Companion](ehlers-danlos-syndromes/README.md) (Ehlers-Danlos syndromes) | `/ehlers-danlos-syndromes/` | English |
+| [TB Companion](tuberculosis/README.md) (tuberculosis) | `/tuberculosis/` | English |
+| [BPD Companion](borderline-personality-disorder/README.md) (borderline personality disorder) | `/borderline-personality-disorder/` | English |
+| [ADHD Companion](adhd/README.md) (attention deficit hyperactivity disorder) | `/adhd/` | English |
+| [Autism Companion](autism/README.md) (autism spectrum disorder) | `/autism/` | English |
+| [Bipolar Companion](bipolar-disorder/README.md) (bipolar disorder and lithium therapy) | `/bipolar-disorder/` | English |
+| [AUD Companion](alcohol-use-disorder/README.md) (alcohol use disorder and alcohol withdrawal) | `/alcohol-use-disorder/` | English |
+| [Heart Attack Companion](myocardial-infarction/README.md) (myocardial infarction, acute coronary syndromes and recovery) | `/myocardial-infarction/` | English |
+| [Cirrhosis Companion](cirrhosis/README.md) (cirrhosis of the liver and its complications) | `/cirrhosis/` | English |
+| [Sepsis Companion](sepsis-and-shock/README.md) (sepsis, septic shock and the other types of shock) | `/sepsis-and-shock/` | English |
+| [CF Companion](cystic-fibrosis/README.md) (cystic fibrosis and CFTR modulators) | `/cystic-fibrosis/` | English |
+| [Stroke Companion](stroke/README.md) (ischaemic and haemorrhagic stroke, from recognition to recovery) | `/stroke/` | English |
+| [GBS Companion](guillain-barre-syndrome/README.md) (Guillain-Barré syndrome, from the immune attack on nerves to recovery) | `/guillain-barre-syndrome/` | English |
+| [Obesity Companion](obesity/README.md) (obesity, from appetite biology to GLP-1 medicines and metabolic surgery) | `/obesity/` | English |
+| [COPD Companion](copd/README.md) (chronic obstructive pulmonary disease, emphysema and inhaled treatment) | `/copd/` | English |
+
+Each companion is a folder at the root, served at `/<folder>/`; its `companion.json` gives its name, languages and reviewers. The table above is written by hand: a new companion adds its row at the end.
 
 The hub at `/` links to each one and carries the shared method and disclaimer. Every companion links back to it, and its structured data names the site (`isPartOf`).
 
@@ -97,7 +123,7 @@ What the build takes care of, so a change doesn't undo it:
 3. Link the others from its footer. To be linked from another companion's footer, do not edit that footer: add `"footer_links": {"<their slug>": {"en": "on …"}}` to your own `companion.json` and the build adds ", and the <a>Your Companion</a>, on …" to the sentence of their footer that links the hub (their files, and so their "last updated" dates, stay as they are).
 4. Run `tools/build_site.py`, `tools/check_wording.py <slug>`, then `tools/smoke.py <slug>/index.html all`.
 
-Everything a new companion adds is inside its own folder (plus font files under `fonts/`, one manifest file per query), so two companions in review at once do not conflict with each other or with a research update.
+Apart from its row in the table at the top of this file, everything a new companion adds is inside its own folder (plus font files under `fonts/`, one manifest file per query), so two companions in review at once do not conflict with each other or with a research update.
 
 **Wording check.** `tools/check_wording.py` runs first in CI and fails on a new quotation of 12 or more words or a new "quoted as published": guidelines, labels and questionnaires are restated in the guide's own words with the citation kept. `<slug>/wording-known.txt` holds what was already there when the check was added (some of it backlog to restate, some the guide's own dialogue in quotation marks); the list may only shrink (`--update` after restating a passage). It cannot see an unquoted copied sentence.
 
