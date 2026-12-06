@@ -35,6 +35,24 @@ CFG = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 SITE = CFG["site"].rstrip("/")
 
 
+def load_companions(root=ROOT):
+    """Every companion, from its own <slug>/companion.json (the folder is the slug): name, langs,
+    published, reviewers, old, and what the shared pages need from it ("hub": its card's shelf,
+    class, colours and condition; "footer_links": a clause to add to another companion's footer).
+    A companion's entry lives in its own folder so that two new companions never edit the same
+    file. Order: "order" where given (the first companions, in the order they were added), then
+    the date published, then the slug, so a new companion needs no number."""
+    found = []
+    for f in sorted(root.glob("*/companion.json")):
+        c = json.loads(f.read_text(encoding="utf-8"))
+        if c.get("slug", f.parent.name) != f.parent.name: raise SystemExit(f"{f}: slug must be its folder's name")
+        found.append({"slug": f.parent.name, **c})
+    return sorted(found, key=lambda c: (c.get("order", float("inf")), c.get("published", ""), c["slug"]))
+
+
+CFG["companions"] = load_companions()
+
+
 # where readers can write; the domain has a catch-all mailbox
 CONTACT_EMAIL = "hello@medcompanions.org"
 
@@ -115,6 +133,30 @@ def lang_url(slug, code):
 
 def companion(slug):
     return next((c for c in CFG["companions"] if c["slug"] == slug), {})
+
+
+FOOT_SENTENCE = re.compile(r'(<p>[^<]*<a href="%SITE%/">[^<]*</a>.*?)(\.</p>)')
+
+
+def linked_from(foot, slug, code):
+    """FOOT (a 90-foot.html) with what other companions add to SLUG's footer in language CODE:
+    for each companion whose "footer_links" names SLUG with a clause in CODE,
+    ', and the <a>Name</a>, clause', placed before the full stop of the footer's "Part of
+    Medical Companions…" sentence (the first paragraph that links the hub), or at
+    %LINKED_FROM% if the footer has one. A companion links itself from the others this way,
+    from its own folder, instead of editing their footers (which would also change their
+    "last updated" dates). None if there are clauses and no place for them."""
+    out = []
+    for c in CFG["companions"]:
+        clause = (c.get("footer_links") or {}).get(slug, {}).get(code)
+        if clause and c["slug"] != slug:
+            name = c["name"].get(code, c["name"]["en"])
+            out.append(f', and the <a href="%SITE%/{c["slug"]}/">{name}</a>, {clause}')
+    add = "".join(out)
+    if "%LINKED_FROM%" in foot: return foot.replace("%LINKED_FROM%", add)
+    if not add: return foot
+    if not FOOT_SENTENCE.search(foot): return None
+    return FOOT_SENTENCE.sub(lambda m: m.group(1) + add + m.group(2), foot, count=1)
 
 def reviewer(comp, code):
     """The named reviewer of COMP in CODE, or None."""

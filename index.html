@@ -38,7 +38,20 @@
 {"@type":"MedicalWebPage","name":"Colorectal Cancer Companion","url":"https://www.medcompanions.org/colorectal-cancer/","about":{"@type":"MedicalCondition","name":"Colorectal cancer"}},
 {"@type":"MedicalWebPage","name":"EDS Companion","url":"https://www.medcompanions.org/ehlers-danlos-syndromes/","about":{"@type":"MedicalCondition","name":"Ehlers-Danlos syndromes"}},
 {"@type":"MedicalWebPage","name":"TB Companion","url":"https://www.medcompanions.org/tuberculosis/","about":{"@type":"MedicalCondition","name":"Tuberculosis"}},
-{"@type":"MedicalWebPage","name":"BPD Companion","url":"https://www.medcompanions.org/borderline-personality-disorder/","about":{"@type":"MedicalCondition","name":"Borderline personality disorder"}},{"@type":"MedicalWebPage","name":"ADHD Companion","url":"https://www.medcompanions.org/adhd/","about":{"@type":"MedicalCondition","name":"Attention deficit hyperactivity disorder"}},{"@type":"MedicalWebPage","name":"Autism Companion","url":"https://www.medcompanions.org/autism/","about":{"@type":"MedicalCondition","name":"Autism spectrum disorder"}},{"@type":"MedicalWebPage","name":"Bipolar Companion","url":"https://www.medcompanions.org/bipolar-disorder/","about":{"@type":"MedicalCondition","name":"Bipolar disorder"}},{"@type":"MedicalWebPage","name":"AUD Companion","url":"https://www.medcompanions.org/alcohol-use-disorder/","about":{"@type":"MedicalCondition","name":"Alcohol use disorder"}},{"@type":"MedicalWebPage","name":"Heart Attack Companion","url":"https://www.medcompanions.org/myocardial-infarction/","about":{"@type":"MedicalCondition","name":"Myocardial infarction"}},{"@type":"MedicalWebPage","name":"Cirrhosis Companion","url":"https://www.medcompanions.org/cirrhosis/","about":{"@type":"MedicalCondition","name":"Cirrhosis"}},{"@type":"MedicalWebPage","name":"COPD Companion","url":"https://www.medcompanions.org/copd/","about":{"@type":"MedicalCondition","name":"Chronic obstructive pulmonary disease"}}]}]}</script>
+{"@type":"MedicalWebPage","name":"BPD Companion","url":"https://www.medcompanions.org/borderline-personality-disorder/","about":{"@type":"MedicalCondition","name":"Borderline personality disorder"}},
+{"@type":"MedicalWebPage","name":"ADHD Companion","url":"https://www.medcompanions.org/adhd/","about":{"@type":"MedicalCondition","name":"Attention deficit hyperactivity disorder"}},
+{"@type":"MedicalWebPage","name":"Autism Companion","url":"https://www.medcompanions.org/autism/","about":{"@type":"MedicalCondition","name":"Autism spectrum disorder"}},
+{"@type":"MedicalWebPage","name":"Bipolar Companion","url":"https://www.medcompanions.org/bipolar-disorder/","about":{"@type":"MedicalCondition","name":"Bipolar disorder"}},
+{"@type":"MedicalWebPage","name":"AUD Companion","url":"https://www.medcompanions.org/alcohol-use-disorder/","about":{"@type":"MedicalCondition","name":"Alcohol use disorder"}},
+{"@type":"MedicalWebPage","name":"Heart Attack Companion","url":"https://www.medcompanions.org/myocardial-infarction/","about":{"@type":"MedicalCondition","name":"Myocardial infarction"}},
+{"@type":"MedicalWebPage","name":"Cirrhosis Companion","url":"https://www.medcompanions.org/cirrhosis/","about":{"@type":"MedicalCondition","name":"Cirrhosis"}},
+{"@type":"MedicalWebPage","name":"Sepsis Companion","url":"https://www.medcompanions.org/sepsis-and-shock/","about":{"@type":"MedicalCondition","name":"Sepsis"}},
+{"@type":"MedicalWebPage","name":"CF Companion","url":"https://www.medcompanions.org/cystic-fibrosis/","about":{"@type":"MedicalCondition","name":"Cystic fibrosis"}},
+{"@type":"MedicalWebPage","name":"Stroke Companion","url":"https://www.medcompanions.org/stroke/","about":{"@type":"MedicalCondition","name":"Stroke"}},
+{"@type":"MedicalWebPage","name":"GBS Companion","url":"https://www.medcompanions.org/guillain-barre-syndrome/","about":{"@type":"MedicalCondition","name":"Guillain-Barré syndrome"}},
+{"@type":"MedicalWebPage","name":"Obesity Companion","url":"https://www.medcompanions.org/obesity/","about":{"@type":"MedicalCondition","name":"Obesity"}},
+{"@type":"MedicalWebPage","name":"COPD Companion","url":"https://www.medcompanions.org/copd/","about":{"@type":"MedicalCondition","name":"Chronic obstructive pulmonary disease"}}
+]}]}</script>
 <style>
 :root{
   --bg:#f6eee1; --bg-2:#efe3d0; --panel:#fffaf1; --ink:#2b221c; --muted:#6a5a4e; --line:#e3d5c0;
@@ -148,8 +161,7 @@ h1 .soft{display:block;font-style:italic;font-weight:400;color:var(--muted);font
 .book{--c:var(--ink);--soft:var(--bg-2);display:grid;grid-template-columns:116px minmax(0,1fr);gap:22px;padding:18px 22px 20px 18px;background:var(--panel);
   border-radius:20px;box-shadow:0 1px 0 var(--line),0 10px 28px -18px rgba(70,40,15,.35);transition:box-shadow .35s var(--ease),transform .35s var(--ease)}
 .book:hover{transform:translateY(-2px);box-shadow:0 1px 0 var(--line),0 18px 36px -18px rgba(70,40,15,.42)}
-.book.alz{--c:var(--alz);--soft:var(--alz-soft)} .book.fmf{--c:var(--fmf);--soft:var(--fmf-soft)} .book.mg{--c:var(--mg);--soft:var(--mg-soft)}
-.book.str{--c:var(--str);--soft:var(--str-soft)} .book.gout{--c:var(--gout);--soft:var(--gout-soft)} .book.als{--c:var(--als);--soft:var(--als-soft)} .book.pd{--c:var(--pd);--soft:var(--pd-soft)} .book.ms{--c:var(--ms);--soft:var(--ms-soft)} .book.crc{--c:var(--crc);--soft:var(--crc-soft)} .book.eds{--c:var(--eds);--soft:var(--eds-soft)} .book.tb{--c:var(--tb);--soft:var(--tb-soft)} .book.bpd{--c:var(--bpd);--soft:var(--bpd-soft)} .book.adhd{--c:var(--adhd);--soft:var(--adhd-soft)} .book.aut{--c:var(--aut);--soft:var(--aut-soft)} .book.bip{--c:var(--bip);--soft:var(--bip-soft)} .book.aud{--c:var(--aud);--soft:var(--aud-soft)} .book.mi{--c:var(--mi);--soft:var(--mi-soft)} .book.cir{--c:var(--cir);--soft:var(--cir-soft)} .book.sep{--c:var(--sep);--soft:var(--sep-soft)} .book.cf{--c:var(--cf);--soft:var(--cf-soft)} .book.gbs{--c:var(--gbs);--soft:var(--gbs-soft)} .book.ob{--c:var(--ob);--soft:var(--ob-soft)} .book.copd{--c:var(--copd);--soft:var(--copd-soft)}
+.book.alz{--c:var(--alz);--soft:var(--alz-soft)} .book.fmf{--c:var(--fmf);--soft:var(--fmf-soft)} .book.mg{--c:var(--mg);--soft:var(--mg-soft)} .book.gout{--c:var(--gout);--soft:var(--gout-soft)} .book.als{--c:var(--als);--soft:var(--als-soft)} .book.pd{--c:var(--pd);--soft:var(--pd-soft)} .book.ms{--c:var(--ms);--soft:var(--ms-soft)} .book.crc{--c:var(--crc);--soft:var(--crc-soft)} .book.eds{--c:var(--eds);--soft:var(--eds-soft)} .book.tb{--c:var(--tb);--soft:var(--tb-soft)} .book.bpd{--c:var(--bpd);--soft:var(--bpd-soft)} .book.adhd{--c:var(--adhd);--soft:var(--adhd-soft)} .book.aut{--c:var(--aut);--soft:var(--aut-soft)} .book.bip{--c:var(--bip);--soft:var(--bip-soft)} .book.aud{--c:var(--aud);--soft:var(--aud-soft)} .book.mi{--c:var(--mi);--soft:var(--mi-soft)} .book.cir{--c:var(--cir);--soft:var(--cir-soft)} .book.sep{--c:var(--sep);--soft:var(--sep-soft)} .book.cf{--c:var(--cf);--soft:var(--cf-soft)} .book.str{--c:var(--str);--soft:var(--str-soft)} .book.gbs{--c:var(--gbs);--soft:var(--gbs-soft)} .book.ob{--c:var(--ob);--soft:var(--ob-soft)} .book.copd{--c:var(--copd);--soft:var(--copd-soft)}
 .cover{position:relative;display:grid;place-items:center;align-self:start;aspect-ratio:3/4;border-radius:6px 12px 12px 6px;background:var(--soft);overflow:hidden}
 .cover::before{content:"";position:absolute;inset:0 auto 0 0;width:13px;background:var(--c);opacity:.9}
 .cover::after{content:"";position:absolute;right:15px;top:0;bottom:0;width:6px;background:var(--c);opacity:.22}
@@ -636,24 +648,6 @@ footer a{padding-block:13px} /* a 44px tap target that takes no room in the line
     <h2 id="joints">Inflammation and the joints</h2>
     <p>Two guides to inflammatory diseases that share a medicine, colchicine, and the inflammasome it calms.</p>
     <ul class="books">
-      <li class="book gout">
-        <a class="cover" href="gout/" tabindex="-1" aria-hidden="true"><svg class="emblem" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--gout)"/><path d="M11 28L29 12M12 13l16 15M20 8v24" fill="none" stroke="var(--panel)" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="20" r="4" fill="var(--garnet)"/></svg></a>
-        <div class="page">
-          <h3><a href="gout/">Gout Companion</a></h3>
-          <p class="blurb">Gout, the commonest inflammatory arthritis and the one whose cause can be removed, from urate crystals to treat-to-target.</p>
-          <ul class="inside">
-          <li>Urate crystals forming and dissolving as serum urate changes</li>
-          <li>A flare hour by hour: crystal, NLRP3, interleukin-1β</li>
-          <li>Allopurinol and febuxostat titrated to target, with flare prophylaxis</li>
-          <li>The ACR/EULAR 2015 calculator, and the kidney and heart links</li>
-          </ul>
-          <p class="facts">404 cited sources · English</p>
-          <div class="actions">
-            <a class="start" href="gout/" data-slug="gout">Open the guide<span aria-hidden="true"> →</span></a>
-            <span class="langs"><a href="gout/">Read in English</a></span>
-          </div>
-        </div>
-      </li>
       <li class="book fmf">
         <a class="cover" href="fmf/" tabindex="-1" aria-hidden="true"><svg class="emblem" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--fmf)"/><path d="M5 25c5 0 5-6 10-6s5 6 10 6 5-6 10-6" fill="none" stroke="var(--panel)" stroke-width="3" stroke-linecap="round"/><path d="M9 15l5-6 4 9 5-12 4 9h5" fill="none" stroke="var(--terra)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg></a>
         <div class="page">
@@ -669,6 +663,24 @@ footer a{padding-block:13px} /* a 44px tap target that takes no room in the line
           <div class="actions">
             <a class="start" href="fmf/" data-slug="fmf">Open the guide<span aria-hidden="true"> →</span></a>
             <span class="langs"><a href="fmf/">Read in English</a><a href="fmf/he/" hreflang="he" lang="he">לקריאה בעברית</a></span>
+          </div>
+        </div>
+      </li>
+      <li class="book gout">
+        <a class="cover" href="gout/" tabindex="-1" aria-hidden="true"><svg class="emblem" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="var(--gout)"/><path d="M11 28L29 12M12 13l16 15M20 8v24" fill="none" stroke="var(--panel)" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="20" r="4" fill="var(--garnet)"/></svg></a>
+        <div class="page">
+          <h3><a href="gout/">Gout Companion</a></h3>
+          <p class="blurb">Gout, the commonest inflammatory arthritis and the one whose cause can be removed, from urate crystals to treat-to-target.</p>
+          <ul class="inside">
+          <li>Urate crystals forming and dissolving as serum urate changes</li>
+          <li>A flare hour by hour: crystal, NLRP3, interleukin-1β</li>
+          <li>Allopurinol and febuxostat titrated to target, with flare prophylaxis</li>
+          <li>The ACR/EULAR 2015 calculator, and the kidney and heart links</li>
+          </ul>
+          <p class="facts">404 cited sources · English</p>
+          <div class="actions">
+            <a class="start" href="gout/" data-slug="gout">Open the guide<span aria-hidden="true"> →</span></a>
+            <span class="langs"><a href="gout/">Read in English</a></span>
           </div>
         </div>
       </li>

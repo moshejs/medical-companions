@@ -45,6 +45,8 @@ Disallow: /tools/
 Disallow: /hub/
 Disallow: /*.md$
 Disallow: /site.json
+Disallow: /*/companion.json
+Disallow: /*/hub-card.html
 
 # Search engines, link previews and everyone else: the same.
 User-agent: *
@@ -55,5 +57,7 @@ Disallow: /tools/
 Disallow: /hub/
 Disallow: /*.md$
 Disallow: /site.json
+Disallow: /*/companion.json
+Disallow: /*/hub-card.html
 
 Sitemap: https://www.medcompanions.org/sitemap.xml

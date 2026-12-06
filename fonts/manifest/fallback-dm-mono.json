@@ -1,0 +1,14 @@
+{
+ "family": "DM Mono",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "99.98%",
+  "ascent": "99.22%",
+  "descent": "31.01%",
+  "gap": "0.00%"
+ }
+}

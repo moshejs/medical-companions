@@ -1,0 +1,14 @@
+{
+ "family": "Young Serif",
+ "fallback": {
+  "local": [
+   "Times New Roman",
+   "Liberation Serif",
+   "Tinos"
+  ],
+  "size": "126.31%",
+  "ascent": "82.81%",
+  "descent": "28.98%",
+  "gap": "0.00%"
+ }
+}

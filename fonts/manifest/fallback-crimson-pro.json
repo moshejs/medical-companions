@@ -1,0 +1,14 @@
+{
+ "family": "Crimson Pro",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "90.47%",
+  "ascent": "99.09%",
+  "descent": "23.75%",
+  "gap": "0.00%"
+ }
+}
