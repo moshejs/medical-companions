@@ -1,6 +1,6 @@
 /* =============== 6.2 flashcards & mnemonics =============== */
 const RV_PARTN={1:"Part 1 · The condition",2:"Part 2 · Recognising & diagnosing",3:"Part 3 · Medication",4:"Part 4 · Behavioural & psychological care",5:"Part 5 · Living with ADHD",6:"Part 6 · History"};
-/* [part, question, answer]: every answer cited; doses and criteria quoted as published, never as instructions */
+/* [part, question, answer]: every answer cited; doses and criteria stated as published (in our own words, with short attributed quotes only), never as instructions */
 const RV_FC=[
  [1,`About how many children and adolescents worldwide have ADHD?`,`About 5 in 100: the pooled prevalence across 102 studies (171,756 people aged 18 or under) was 5.29% [[Polanczyk2007]].`],
  [1,`Why do prevalence estimates for ADHD differ so much between studies?`,`Mainly method: the diagnostic criteria, who reports the symptoms and whether impairment is required. Geography and year of study did not explain the variation [[Polanczyk2014]].`],
@@ -45,7 +45,7 @@ const RV_FC=[
  [3,`How does CYP2D6 status change atomoxetine?`,`Half-life is 5.2 h in normal metabolisers and 21.6 h in poor metabolisers, with 3.3-fold accumulation [[FDA-Strattera]].`],
  [3,`How fast do stimulants and atomoxetine start working?`,`Stimulants act from the first dose; lisdexamfetamine separated from placebo from week 1 [[Adler2008LDX]]. Atomoxetine may start within 1–2 weeks and keeps improving for months [[Clemow2015]].`],
  [3,`Why must guanfacine ER and clonidine ER be tapered?`,`Abrupt stopping can cause rebound hypertension; the Intuniv label states tapering by no more than 1 mg every 3 to 7 days [[FDA-Intuniv,FDA-ClonidineER]].`],
- [3,`What did the Cortese 2018 network meta-analysis conclude?`,`The evidence "supports methylphenidate in children and adolescents, and amphetamines in adults, as preferred first-choice medications" for short-term treatment [[Cortese2018]].`],
+ [3,`What did the Cortese 2018 network meta-analysis conclude?`,`For short-term treatment, the evidence favours methylphenidate as the first choice in children and adolescents, and amphetamines in adults [[Cortese2018]].`],
  [3,`What does NICE NG87 offer first for adults and for children aged 5 and over?`,`Adults: lisdexamfetamine or methylphenidate. Children 5 and over: methylphenidate [[NICE2018E]].`],
  [3,`Do stimulants cause tics?`,`In 22 RCTs, new or worsening tics occurred as often on stimulants (5.7%) as on placebo (6.5%), RR 0.99 [[Cohen2015Tics]].`],
  [3,`Which stimulant class carries the higher psychosis risk in young people?`,`Amphetamine: 0.21% vs 0.10% on methylphenidate (HR 1.65) in 13–25-year-olds [[Moran2019NEJM]].`],
@@ -81,7 +81,7 @@ const RV_FC=[
  [5,`How often did UK young people on ADHD medication make an optimal transition to adult care?`,`Only 6%; 64% had a referral accepted but 22% attended a first adult appointment [[Eke2020]].`],
  [5,`What do large registers show about ADHD medication in pregnancy and child development?`,`No increase in neurodevelopmental disorders (pooled HR 1.00) [[BangMadsen2025]]; about 60% of Danish women stopped or paused medication around pregnancy [[BangMadsen2024]].`],
  [5,`How does NICE describe the reason for offering parent training?`,`It "does not imply bad parenting"; it meets the "above-average parenting needs" of children with ADHD [[NICE2018H]].`],
- [6,`What is the earliest known description of attention deficits?`,`Melchior Adam Weikard's German medical textbook of 1775 [[Barkley2012Weikard,Faraone2021]].`],
+ [6,`What is the earliest known description of attention deficits?`,`A 1753 Dutch medical book by Cornelius Kloekhof, presented in 2024 as possibly the earliest; before that, Melchior Adam Weikard's German textbook of 1775 was proposed [[vanKernebeek2024,Barkley2012Weikard,Faraone2026]].`],
  [6,`Who described "mental restlessness" in 1798?`,`Sir Alexander Crichton, a Scottish physician. He noted it could be present from birth and generally diminished with age [[Lange2010,Palmer2001]].`],
  [6,`What did George Still describe in 1902?`,`In his Goulstonian Lectures, 20 children with a "defect of moral control" without intellectual impairment: 15 boys and 5 girls [[Still1902,Lange2010]].`],
  [6,`What did Charles Bradley notice in 1937?`,`Benzedrine (an amphetamine) given to children at the Bradley Home improved behaviour and school performance [[Strohl2011,Bradley1937]]. The finding was largely ignored for about 25 years [[Strohl2011]].`],
@@ -102,8 +102,8 @@ const RV_MN=[
  ["6 · 3 · 6, then 120 or 95","memory aid",`NICE as published: height every 6 months, weight every 3 months at age 10 and under, pulse and blood pressure every 6 months and after dose changes; review if resting heart rate stays above 120 or systolic pressure above the 95th percentile [[NICE2018H]].`],
  ["68 · 56 · 34 · 25","memory aid",`MTA "success" rates at 14 months: combined 68%, medication management 56%, behavioural treatment 34%, community care 25% [[Swanson2001MTA]].`]
 ];
-const RV_A1=['careless mistakes','sustaining attention','seems not to listen','does not finish tasks','organising tasks','avoids mental effort','loses things','easily distracted','forgetful'];
-const RV_A2=['fidgets, taps, squirms','leaves seat','runs, climbs / restless','not quiet at play','"on the go"','talks excessively','blurts out answers','trouble waiting turn','interrupts, intrudes'];
+const RV_A1=['detail slips','staying focused','not listening','unfinished tasks','organising','avoids effort','mislays things','distractible','forgets routines'];
+const RV_A2=['fidgeting','leaves seat','runs about / restless','noisy at play','always busy','talks a lot','answers too soon','waiting is hard','cuts in on others'];
 const RV_ON1=[1,1,1,1,1,0,1,1,0],RV_ON2=[1,1,0,0,1,1,1,0,1];
 const RV_STEPS=[
  {from:0,at:.17,k:'18 · symptoms',t:'Nine plus nine',txt:`DSM-5-TR lists 9 inattentive symptoms (Criterion A1) and 9 hyperactive-impulsive symptoms (A2). Each must occur "often", for at least 6 months, beyond what is expected for developmental level [[APA2022DSM]]. This illustrative 9-year-old has 7 inattentive and 6 hyperactive-impulsive symptoms.`,pt:'There are two lists of nine signs: one about attention, one about restlessness and acting without thinking.',hook:'18 symptoms: 9 inattentive (A1) and 9 hyperactive-impulsive (A2) [[APA2022DSM]].'},
@@ -396,7 +396,7 @@ const GL_T=[
  ["ENIGMA-ADHD",`An international MRI consortium; its mega-analysis found small subcortical differences, clearest in children [[Hoogman2017]].`,"brain"],
  ["Executive function",`Goal-directed control such as inhibition, working memory and planning; medium-sized weaknesses in ADHD (0.46–0.69) [[Willcutt2005]].`,"brain"],
  ["Extended release (ER)",`A formulation that releases medicine over many hours; Concerta's effects lasted through 12 hours in trials [[FDA-Concerta]].`,"release"],
- ["External trigeminal nerve stimulation (eTNS)",`Nightly forehead nerve stimulation; Monarch eTNS was authorised by the FDA in 2019 (Early evidence) [[FDA-MonarchETNS,McGough2019]].`,"frontiers"],
+ ["External trigeminal nerve stimulation (eTNS)",`Nightly forehead nerve stimulation; Monarch eTNS was authorised by the FDA in 2019 after a 62-child pilot; a larger UK sham-controlled trial found no effect on ADHD symptoms (Early evidence) [[FDA-MonarchETNS,McGough2019,Conti2026]].`,"frontiers"],
  ["Externalising problems",`Outward-directed difficulties such as disruptive behaviour; more typical of boys and men with ADHD [[Hinshaw2022]].`,"women"],
  ["Familial confounding",`When a shared family or genetic factor explains a link between an exposure and ADHD; sibling designs remove it, as with smoking in pregnancy [[Skoglund2014,Obel2016]].`,"risk"],
  ["Feigned ADHD",`Symptoms faked, for example to obtain stimulants; most self-report scales are insensitive to it [[Musso2014,Wolraich2019]].`,"scales"],
@@ -449,7 +449,7 @@ const GL_T=[
  ["Noradrenaline transporter (NET)",`The noradrenaline reuptake protein; target of atomoxetine and viloxazine and also blocked by methylphenidate (ED50 0.14 mg/kg) [[Hannestad2010,FDA-Strattera]].`,"nonstim"],
  ["Nucleus accumbens",`The ventral striatum, the hub of the reward pathway; DAT and D2/D3 lower in untreated adults with ADHD [[Volkow2009]].`,"dopamine"],
  ["Obstructive sleep apnoea",`Blocked breathing in sleep; more common in children with ADHD and a look-alike to check for [[Cortese2009Sleep,Marcus2013CHAT]].`,"differential"],
- ["Omega-3 fatty acids",`Supplements with a small effect in children, larger with higher EPA doses and modest compared with medication [[Bloch2011]].`,"therapy"],
+ ["Omega-3 fatty acids",`Supplements with a small effect in children in an early meta-analysis, larger with higher EPA doses and modest compared with medication [[Bloch2011]]; a larger 2021 meta-analysis saw no benefit, and the 2026 consensus update says supplements should not be promoted as evidence-based treatments [[Handel2021,Faraone2026]].`,"therapy"],
  ["Organisational skills training (OST)",`Teaching children to manage materials, assignments and time [[Abikoff2013]].`,"parenting"],
  ["OROS",`The osmotic-release system in Concerta, swallowed whole [[FDA-Concerta]].`,"release"],
  ["Overdiagnosis",`Diagnosing a condition where it brings more harm than benefit; evidence suggests extra cases tend toward milder symptoms [[Kazda2021]].`,"outcomes"],

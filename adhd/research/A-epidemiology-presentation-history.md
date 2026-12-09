@@ -41,7 +41,7 @@ Two corrections to the brief:
 
 ### what · Why the estimates differ: method, not place or decade
 - In Polanczyk 2007's metaregression, diagnostic criteria, source of information, the requirement of impairment and geographic origin were all associated with prevalence; geography mattered only between North America and both Africa and the Middle East, and Europe did not differ from North America (Established) [[Polanczyk2007]].
-- The authors concluded that the variability "seems to be explained primarily by the methodological characteristics of studies" [[Polanczyk2007]].
+- The authors concluded that differences in how the studies were done account for most of the variability [[Polanczyk2007]].
 - The 2014 update (154 studies identified, 135 in the multivariate model) found that diagnostic criteria, impairment criterion and information source explained heterogeneity, while geographic location and year of study did not (Established) [[Polanczyk2014]].
 - Over three decades there was "no evidence to suggest an increase" in the number of children in the community meeting criteria when standardised procedures were followed [[Polanczyk2014]].
 - In the 2015 all-disorders meta-analysis, sample representativeness, sample frame and diagnostic interview were significant moderators; location and year of data collection were not; the model explained 88.89% of heterogeneity, and requiring functional impairment lowered estimates [[Polanczyk2015]].
@@ -68,7 +68,7 @@ Two corrections to the brief:
 - 2022 National Survey of Children's Health (n = 45,169; ages 3–17): 11.4% ever diagnosed (7.1 million) and 10.5% with current ADHD (6.5 million) [[Danielson2024]].
 - Among US children with current ADHD in 2022, 58.1% had moderate or severe ADHD and 77.9% had at least one co-occurring disorder [[Danielson2024]].
 - Among US children with current ADHD in 2022, 53.6% received ADHD medication, 44.4% received behavioural treatment in the past year and 30.1% received no ADHD-specific treatment [[Danielson2024]].
-- About 1 million more US children had ever received an ADHD diagnosis in 2022 than in 2016 [[Danielson2024]].
+- In 2022, about 1 million more US children had been diagnosed with ADHD at some point than in 2016 [[Danielson2024]].
 - 2016 NSCH (n = 45,736; ages 2–17): 9.4% ever diagnosed (6.1 million), 8.4% current (89.4% of those ever diagnosed); of current cases 62.0% took medication, 46.7% had behavioural treatment and 23.0% had neither [[Danielson2018]].
 - National Health Interview Survey 2015–2016: diagnosed ADHD in 10.2% (95% CI 9.6–10.8) of children aged 4–17, 14.0% of boys versus 6.3% of girls [[Xu2018]].
 - By race and ethnicity in 2015–2016, diagnosed ADHD was 6.1% in Hispanic, 12.0% in non-Hispanic White and 12.8% in non-Hispanic Black children [[Xu2018]].
@@ -112,7 +112,7 @@ Two corrections to the brief:
 
 ### what · Screening tools as teaching examples
 - The WHO Adult ADHD Self-Report Scale (ASRS) has 18 questions on DSM-IV symptoms; a 6-question screener had sensitivity 68.7%, specificity 99.5% and accuracy 97.9% against blinded clinical diagnosis in a US community sample [[Kessler2005]].
-- A screener is not a diagnosis: ADHD "can only be diagnosed by a licensed clinician" and "cannot be diagnosed by rating scales alone, neuropsychological tests, or methods for imaging the brain" [[Faraone2021]].
+- A screener is not a diagnosis: only a licensed clinician can diagnose ADHD, and rating scales, neuropsychological tests and brain imaging cannot do it on their own [[Faraone2021]].
 
 ### signs · The three presentations and their shares
 - DSM-5 describes three presentations (predominantly inattentive, predominantly hyperactive-impulsive, combined); DSM-5 replaced "subtype" with "presentation" because the symptom pattern can change as people mature [[Posner2020,Epstein2013]].
@@ -140,7 +140,7 @@ Two corrections to the brief:
 - People with ADHD of all ages have medium-sized weaknesses in executive function (effect sizes 0.46–0.69 across 83 studies), strongest for response inhibition, vigilance, working memory and planning; these weaknesses are not present in every person with ADHD (Established) [[Willcutt2005]].
 
 ### signs · Emotional dysregulation
-- Emotional dysregulation is common in ADHD throughout the lifespan and is a major contributor to impairment [[Shaw2014Emotion]].
+- Emotional dysregulation is common in ADHD at every age and adds a great deal to impairment [[Shaw2014Emotion]].
 - Emotional dysregulation is found in about 25–45% of children and 30–70% of adults with ADHD [[Shaw2014Emotion]].
 - In a population study of 5,326 young people, mood lability was found in 38% of children with ADHD, a ten-fold increase over population rates [[Shaw2014Emotion]].
 - Clinic studies of adults with ADHD report impairing emotional dysregulation in 34–70% [[Shaw2014Emotion]].
@@ -150,7 +150,7 @@ Two corrections to the brief:
 
 ### signs · Persistence into adulthood
 - In a meta-analysis of controlled follow-up studies, about 15% of children with ADHD still met full criteria at age 25, but about 65% did when ADHD in partial remission was included [[Faraone2006]].
-- The consensus statement summarises this as "only about one in six youths with ADHD still meet full diagnostic criteria for ADHD at age 25, and about half show signs of residual impairment" [[Faraone2021]].
+- The consensus statement summarises this as: by age 25, roughly 1 in 6 young people with ADHD still meet full criteria, and about half still show some lasting impairment [[Faraone2021]].
 - Posner and colleagues summarise meta-analytic data as 15% persisting with full criteria and 40–60% partial remitters [[Posner2020]].
 - Reported remission rates depend mainly on the definition used: remission was highest for syndromatic remission (fewer than full criteria) and lowest for functional recovery [[Biederman2000Decline]].
 - In the WHO surveys, 57.0% of people with childhood ADHD still had ADHD as adults [[Fayyad2017]].
@@ -177,7 +177,7 @@ Two corrections to the brief:
 - Clinic-referred samples of children show a male-to-female ratio of about 10:1, compared with about 3:1 in community samples [[Biederman2002Gender]].
 - Clinical referral ratios in boys versus girls range from 3:1 to 16:1, compared with about 3:1 in community samples, so many girls with ADHD are likely to remain unidentified and untreated [[Young2020Females]].
 - Parent and teacher ratings in youth give a roughly 2:1 male-to-female ratio [[Faraone2021]].
-- Girls meet diagnostic criteria at just under half the rate of boys, a ratio that becomes much closer to equal by adulthood [[Hinshaw2022]].
+- Girls meet diagnostic criteria at a little under half the rate of boys; by adulthood the rates are much nearer equal [[Hinshaw2022]].
 - In the WHO surveys, adult ADHD was more common in men than women (OR 1.6, 95% CI 1.3–1.9), and this gap reflected the higher childhood rate in males rather than a sex difference in persistence [[Fayyad2017]].
 - In the Missouri community study, the 2.28:1 male:female ratio was lower than clinic ratios, which the authors read as under-diagnosis of females [[Ramtekkar2010]].
 - In Sweden (9.6 million people, 2003–2019), males had higher incidence of diagnosed ADHD before age 14 [[Yang2024Sweden]].
@@ -204,6 +204,7 @@ Two corrections to the brief:
 
 ### history · Early descriptions (1775–1932)
 - 1775: German physician Melchior Adam Weikard described attention deficits ("Mangel der Aufmerksamkeit") in a medical textbook, which Barkley and Peters propose as the earliest known description [[Barkley2012Weikard,Faraone2021]].
+- Update 2026-11-27: a 1753 Dutch medical book by Cornelius Kloekhof has been presented as an early description of attention deficit, "possibly the earliest", which inspired later writers such as Weikard [[vanKernebeek2024]]. The 2026 update of the World Federation consensus records this as its only history update: the first description in a medical text was in 1753 [[Faraone2026]]. The update adds 252 statements from studies published 2021-01-01 to 2025-07-01, approved by 118 authors from 29 countries, and is designed to be used with the 2021 statement, not to replace it [[Faraone2026]].
 - 1798: Scottish physician Sir Alexander Crichton described "mental restlessness", an incapacity to attend "with a necessary degree of constancy to any one object", that could be present from birth and "generally diminished with age" [[Lange2010,Palmer2001]].
 - 1845: Frankfurt physician Heinrich Hoffmann published "Struwwelpeter", whose stories "Fidgety Philip" and "Johnny Look-in-the-air" (added 1847) depict restlessness and inattention; he drew the book in 1844 for his 3-year-old son [[Lange2010,Faraone2021,Thome2004]].
 - 1887–1901: French clinicians including Bourneville described an equivalent of ADHD in medical and educational writing [[Faraone2021,MartinezBadia2015]].
@@ -450,6 +451,8 @@ Two corrections to the brief:
 - [Dalsgaard2020JAMAPsych] Dalsgaard S, Thorsteinsson E, Trabjerg BB, Schullehner J, Plana-Ripoll O, Brikell I, et al. Incidence Rates and Cumulative Incidences of the Full Spectrum of Diagnosed Mental Disorders in Childhood and Adolescence. JAMA Psychiatry. 2020;77(2):155-164. PMID 31746968; PMCID PMC6902162; doi:10.1001/jamapsychiatry.2019.3523. (validated: PubMed)
 - [Yang2024Sweden] Yang Y, Fang F, Arnberg FK, Kuja-Halkola R, D'Onofrio BM, Larsson H, et al. Sex differences in clinically diagnosed psychiatric disorders over the lifespan: a nationwide register-based study in Sweden. Lancet Reg Health Eur. 2024;47:101105. PMID 39726722; PMCID PMC11670697; doi:10.1016/j.lanepe.2024.101105. (validated: PubMed)
 - [Faraone2021] Faraone SV, Banaschewski T, Coghill D, Zheng Y, Biederman J, Bellgrove MA, et al. The World Federation of ADHD International Consensus Statement: 208 Evidence-based conclusions about the disorder. Neurosci Biobehav Rev. 2021;128:789-818. PMID 33549739; PMCID PMC8328933; doi:10.1016/j.neubiorev.2021.01.022. (validated: PubMed)
+- [Faraone2026] Faraone SV, Pritchard AE, Bellgrove MA, Buitelaar JK, Yang L, Rohde LA, et al. The World Federation of ADHD International Consensus Statement: 2026 update. Neurosci Biobehav Rev. 2026;193:107083 (online 2026-11-17, ahead of print). PMID 43044899; doi:10.1016/j.neubiorev.2026.107083. (validated: PubMed)
+- [vanKernebeek2024] van Kernebeek MW, Crunelle CL. The Beginnings of Attention Deficit in a Dutch 18th Century Medical Treatise. J Atten Disord. 2024;28(8):1236-1241. PMID 38500265; doi:10.1177/10870547241238926. (validated: PubMed)
 - [Posner2020] Posner J, Polanczyk GV, Sonuga-Barke E. Attention-deficit hyperactivity disorder. Lancet. 2020;395(10222):450-462. PMID 31982036; PMCID PMC7880081; doi:10.1016/S0140-6736(19)33004-1. (validated: PubMed)
 - [Wolraich2019] Wolraich ML, Hagan JF, Allan C, Chan E, Davison D, Earls M, et al. Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents. Pediatrics. 2019;144(4):e20192528. PMID 31570648; PMCID PMC7067282; doi:10.1542/peds.2019-2528. (validated: PubMed)
 - [Dalsgaard2015] Dalsgaard S, Østergaard SD, Leckman JF, Mortensen PB, Pedersen MG. Mortality in children, adolescents, and adults with attention deficit hyperactivity disorder: a nationwide cohort study. Lancet. 2015;385(9983):2190-6. PMID 25726514; doi:10.1016/S0140-6736(14)61684-6. (validated: PubMed)

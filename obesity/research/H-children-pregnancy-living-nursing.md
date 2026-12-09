@@ -108,7 +108,7 @@ Shared keys checked: Hampl2023AAP (PMID 36622115), Rubino2020Stigma (32127716), 
 - In a 2021 survey of 2032 youth aged 10-17 and 1936 parents, youth preferred terms such as "healthy weight". They disliked "obese", "fat" and "large", which made them feel sad, ashamed and embarrassed [[Puhl2022Terms]].
 
 ### pregnancy · Risks before and during pregnancy (population statistics)
-- Obesity is the most common medical condition in women of reproductive age [[ACOG2021PB230,Catalano2017]].
+- No medical condition is more common than obesity in women of reproductive age [[ACOG2021PB230,Catalano2017]].
 - Obesity reduces fertility and increases the time taken to conceive [[Poston2016]].
 - A review of 22 systematic reviews found these more likely with maternal obesity:
   - gestational diabetes, pre-eclampsia, gestational hypertension and depression
@@ -149,7 +149,7 @@ Shared keys checked: Hampl2023AAP (PMID 36622115), Rubino2020Stigma (32127716), 
 - These ranges predicted outcomes only modestly (AUC 0.55-0.76) [[Voerman2019LifeCycle]].
 
 ### pregnancy · Preconception care, medicines and folic acid
-- Wegovy label: "discontinue WEGOVY in patients at least 2 months before they plan to become pregnant to account for the long half-life of semaglutide" [[FDA-Wegovy]].
+- Wegovy label: stop Wegovy at least 2 months before a planned pregnancy, because semaglutide has a long half-life [[FDA-Wegovy]].
 - Zepbound label:
   - Advise pregnant patients that weight loss is not recommended during pregnancy, and stop Zepbound when a pregnancy is recognised.
   - Zepbound may reduce the efficacy of oral hormonal contraceptives. Advise switching to a non-oral method, or adding a barrier method for 4 weeks after starting and for 4 weeks after each dose escalation [[FDA-Zepbound]].
@@ -167,7 +167,7 @@ Shared keys checked: Hampl2023AAP (PMID 36622115), Rubino2020Stigma (32127716), 
   - stillbirth or neonatal death was 1.7% vs 0.7%, a non-significant difference (OR 2.39; 95% CI 0.98-5.85) [[Johansson2015NEJM]]
 
 ### stigma · What weight stigma is and how common it is
-- The 2020 joint international consensus defines weight stigma as "social devaluation and denigration of individuals because of their excess body weight". The consensus was signed by representatives of ten scientific organisations through a modified Delphi process [[Rubino2020Stigma]].
+- The 2020 joint international consensus defines weight stigma as the social devaluing and belittling of people because they carry excess body weight. The consensus was signed by representatives of ten scientific organisations through a modified Delphi process [[Rubino2020Stigma]].
 - It lists weight-based stereotypes as being seen as lazy, gluttonous, lacking willpower, incompetent, unmotivated, non-compliant, and personally to blame [[Rubino2020Stigma]].
 - The consensus was unanimous that weight stigma causes physical and psychological harm and that people who experience it are less likely to seek and receive adequate care [[Rubino2020Stigma]].
 - The consensus agreed (above 90%) that the common belief that obesity is a choice, reversible by eating less and exercising more, misleads policy and undermines access to treatment [[Rubino2020Stigma]].
@@ -278,7 +278,7 @@ Shared keys checked: Hampl2023AAP (PMID 36622115), Rubino2020Stigma (32127716), 
 - The guideline advises avoiding intramuscular drug administration because of unpredictable pharmacokinetics [[Nightingale2015]].
 
 ### nursing · VTE prophylaxis and enoxaparin (published regimens, not instructions)
-- Lovenox label: "The safety and efficacy of prophylactic doses of Lovenox in obese patients (BMI >30 kg/m2) has not been fully determined and there is no consensus for dose adjustment" [[FDA-Lovenox]].
+- Lovenox label: safety and efficacy of prophylactic Lovenox doses at BMI >30 kg/m2 are not fully established, and no dose adjustment has been agreed [[FDA-Lovenox]].
 - The AAGBI/SOBA weight-banded enoxaparin prophylaxis schedule:
   - under 50 kg: 20 mg once daily
   - 50-100 kg: 40 mg once daily
@@ -493,6 +493,8 @@ Shared keys checked: Hampl2023AAP (PMID 36622115), Rubino2020Stigma (32127716), 
 - [Jebeile2019] Jebeile H, Gow ML, Baur LA, Garnett SP, Paxton SJ, Lister NB. Treatment of obesity, with a dietary component, and eating disorder risk in children and adolescents: A systematic review with meta-analysis. Obes Rev. 2019;20(9):1287-1298. PMID 31131531; PMCID PMC6851692; doi:10.1111/obr.12866. (validated: PubMed)
 - [Weghuber2022STEPTEENS] Weghuber D, Barrett T, Barrientos-Pérez M, Gies I, Hesse D, Jeppesen OK, et al. Once-Weekly Semaglutide in Adolescents with Obesity. N Engl J Med. 2022;387(24):2245-2257. PMID 36322838; PMCID PMC9997064; doi:10.1056/NEJMoa2208601. Week 75, secondary end points and baseline data read in PMC full text. (validated: PubMed)
 - [Kelly2020Liraglutide] Kelly AS, Auerbach P, Barrientos-Perez M, Gies I, Hale PM, Marcus C, et al. A Randomized, Controlled Trial of Liraglutide for Adolescents with Obesity. N Engl J Med. 2020;382(22):2117-2128. PMID 32233338; doi:10.1056/NEJMoa1916038. (validated: PubMed)
+- [Kelly2026SURMOUNTADOLESCENTS] Kelly AS, Pamidipati KC, Rachmiel M, Srivastava G, Hsia DS, Fox CK, et al. Tirzepatide in Adolescents With Obesity: The SURMOUNT-ADOLESCENTS Randomized Clinical Trial. JAMA. 2026 (online ahead of print, 15 Nov 2026):e2623420. PMID 43035096; PMCID PMC13771823; doi:10.1001/jama.2026.23420. Abstract read; full text not accessed. (validated: PubMed)
+- [Jastreboff2026STEPYOUNG] Jastreboff AM, Harder-Lauridsen NM, Van Name M, Körner A, Kelly AS, Weghuber D, et al. Semaglutide for the Treatment of Obesity in Children 6 to <12 Years of Age. N Engl J Med. 2026 (online ahead of print, 16 Nov 2026). PMID 43037562; doi:10.1056/NEJMoa2604058. Abstract read; full text not accessed. (validated: PubMed)
 - [Kelly2022PHENTPM] Kelly AS, Bensignor MO, Hsia DS, Shoemaker AH, Shih W, Peterson C, et al. Phentermine/Topiramate for the Treatment of Adolescent Obesity. NEJM Evid. 2022;1(6):EVIDoa2200014. PMID 36968652; PMCID PMC10035585; doi:10.1056/evidoa2200014. (validated: PubMed)
 - [Inge2016TeenLABS] Inge TH, Courcoulas AP, Jenkins TM, Michalsky MP, Helmrath MA, Brandt ML, et al. Weight Loss and Health Status 3 Years after Bariatric Surgery in Adolescents. N Engl J Med. 2016;374(2):113-23. PMID 26544725; PMCID PMC4810437; doi:10.1056/NEJMoa1506699. (validated: PubMed)
 - [Inge2019TeenLABS] Inge TH, Courcoulas AP, Jenkins TM, Michalsky MP, Brandt ML, Xanthakos SA, et al. Five-Year Outcomes of Gastric Bypass in Adolescents as Compared with Adults. N Engl J Med. 2019;380(22):2136-2145. PMID 31116917; PMCID PMC7345847; doi:10.1056/NEJMoa1813909. (validated: PubMed)
@@ -562,6 +564,8 @@ Shared keys checked: Hampl2023AAP (PMID 36622115), Rubino2020Stigma (32127716), 
 - [Hamilton2003] Hamilton EC, Sims TL, Hamilton TT, Mullican MA, Jones DB, Provost DA. Clinical predictors of leak after laparoscopic Roux-en-Y gastric bypass for morbid obesity. Surg Endosc. 2003;17(5):679-84. PMID 12618940; doi:10.1007/s00464-002-8819-5. (validated: PubMed)
 - [Mechanick2019] Mechanick JI, Apovian C, Brethauer S, Garvey WT, Joffe AM, Kim J, et al. Clinical practice guidelines for the perioperative nutrition, metabolic, and nonsurgical support of patients undergoing bariatric procedures - 2019 update: cosponsored by AACE/ACE, TOS, ASMBS, OMA, and ASA - executive summary. Endocr Pract. 2019;25(12):1346-1359. PMID 31682518; doi:10.4158/GL-2019-0406. (validated: PubMed)
 - [Vallis2013] Vallis M, Piccinini-Vallis H, Sharma AM, Freedhoff Y. Clinical review: modified 5 As: minimal intervention for obesity counseling in primary care. Can Fam Physician. 2013;59(1):27-31. PMID 23341653; PMCID PMC3555649. (validated: PubMed)
+- [GarciaCasal2026WHO] Garcia-Casal MN, Pardo-Hernandez H, Peña-Rosas JP, Grummer-Strawn L, Branca F, De-Regil LM. Bending the Curve Early in Life: WHO Guidelines for the Integrated Management of Obesity in Children and Adolescents. Obes Rev. 2026 (online ahead of print, 24 Nov 2026):e70248. PMID 43074614; doi:10.1111/obr.70248. Abstract read; full text and the WHO guideline documents not accessed. (validated: PubMed)
+- [ACOG2026GLP1] American College of Obstetricians and Gynecologists. Use of Glucagon-Like Peptide-1 Receptor Agonists in Pregnancy and Lactation. ACOG Practice Advisory, October 2026. https://www.acog.org/clinical/guidance/practice-advisory/2026/10/use-of-glucagon-like-peptide-1-receptor-agonists-in-pregnancy-and-lactation Recommendations and text read on the ACOG page 2026-11-27. (validated: ACOG website)
 
 ## Provenance
 - Validation:

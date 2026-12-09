@@ -41,6 +41,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "ACOG2026GLP1",
+  "text": "American College of Obstetricians and Gynecologists. Use of Glucagon-Like Peptide-1 Receptor Agonists in Pregnancy and Lactation. ACOG Practice Advisory, October 2026. https://www.acog.org/clinical/guidance/practice-advisory/2026/10/use-of-glucagon-like-peptide-1-receptor-agonists-in-pregnancy-and-lactation Recommendations and text read on the ACOG page 2026-11-27.",
+  "link": "https://www.acog.org/clinical/guidance/practice-advisory/2026/10/use-of-glucagon-like-peptide-1-receptor-agonists-in-pregnancy-and-lactation",
+  "areas": [
+   "H"
+  ],
+  "unverified": false,
+  "validated": "ACOG website"
+ },
+ {
   "key": "Acosta2021Phenotype",
   "text": "Acosta A, Camilleri M, Abu Dayyeh B, Calderon G, Gonzalez D, McRae A, et al. Selection of Antiobesity Medications Based on Phenotypes Enhances Weight Loss: A Pragmatic Trial in an Obesity Clinic. Obesity (Silver Spring). 2021;29(4):662-671. PMID 33759389; PMCID PMC8168710; doi:10.1002/oby.23120.",
   "link": "https://doi.org/10.1002/oby.23120",
@@ -1575,6 +1585,16 @@
   "validated": "openFDA"
  },
  {
+  "key": "FDA2026NAION",
+  "text": "US Food and Drug Administration. FDA Requires Safety Labeling Changes for Glucagon-Like Peptide-1 Receptor Agonists (GLP-1 RAs) Due to Potential Increased Risk of Rare But Serious Eye Condition. FDA Drug Safety Communication, 2026-11-09. https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential Data summary and recommendations read on the FDA page 2026-11-20.",
+  "link": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential",
+  "areas": [
+   "F"
+  ],
+  "unverified": false,
+  "validated": "FDA"
+ },
+ {
   "key": "Felson1992",
   "text": "Felson DT, Zhang Y, Anthony JM, Naimark A, Anderson JJ. Weight loss reduces the risk for symptomatic knee osteoarthritis in women. The Framingham Study. Ann Intern Med. 1992;116(7):535-9. PMID 1543306; doi:10.7326/0003-4819-116-7-535.",
   "link": "https://doi.org/10.7326/0003-4819-116-7-535",
@@ -1811,6 +1831,16 @@
   "link": "https://doi.org/10.1001/jama.2026.8142",
   "areas": [
    "I"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "GarciaCasal2026WHO",
+  "text": "Garcia-Casal MN, Pardo-Hernandez H, Peña-Rosas JP, Grummer-Strawn L, Branca F, De-Regil LM. Bending the Curve Early in Life: WHO Guidelines for the Integrated Management of Obesity in Children and Adolescents. Obes Rev. 2026 (online ahead of print, 24 Nov 2026):e70248. PMID 43074614; doi:10.1111/obr.70248. Abstract read; full text and the WHO guideline documents not accessed.",
+  "link": "https://doi.org/10.1111/obr.70248",
+  "areas": [
+   "H"
   ],
   "unverified": false,
   "validated": "PubMed"
@@ -2628,6 +2658,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Jastreboff2026STEPYOUNG",
+  "text": "Jastreboff AM, Harder-Lauridsen NM, Van Name M, Körner A, Kelly AS, Weghuber D, et al. Semaglutide for the Treatment of Obesity in Children 6 to <12 Years of Age. N Engl J Med. 2026 (online ahead of print, 16 Nov 2026). PMID 43037562; doi:10.1056/NEJMoa2604058. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.1056/nejmoa2604058",
+  "areas": [
+   "H"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Jastreboff2026TRIUMPH1",
   "text": "Jastreboff AM, Kaplan LM, Davies MJ, Wilding JPH, Ahmad NN, Murray M, et al. Retatrutide, a Triple Hormone Receptor Agonist, for Treatment of Obesity. N Engl J Med. 2026;395(18):1781-1793. PMID 42814954; doi:10.1056/NEJMoa2604169.",
   "link": "https://doi.org/10.1056/nejmoa2604169",
@@ -2823,6 +2863,16 @@
   "key": "Kelly2024JAMA",
   "text": "Kelly AS, Armstrong SC, Michalsky MP, Fox CK. Obesity in Adolescents: A Review. JAMA. 2024;332(9):738-748. PMID 39102244; doi:10.1001/jama.2024.11809.",
   "link": "https://doi.org/10.1001/jama.2024.11809",
+  "areas": [
+   "H"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Kelly2026SURMOUNTADOLESCENTS",
+  "text": "Kelly AS, Pamidipati KC, Rachmiel M, Srivastava G, Hsia DS, Fox CK, et al. Tirzepatide in Adolescents With Obesity: The SURMOUNT-ADOLESCENTS Randomized Clinical Trial. JAMA. 2026 (online ahead of print, 15 Nov 2026):e2623420. PMID 43035096; PMCID PMC13771823; doi:10.1001/jama.2026.23420. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.1001/jama.2026.23420",
   "areas": [
    "H"
   ],
@@ -3813,6 +3863,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Mosenzon2026COURAGE",
+  "text": "Mosenzon O, Rosenstock J, Raya JG, Grimsby JS, Calle RA, Cannon K, et al. Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial. Lancet. 2026 (online ahead of print, 11 Nov 2026). PMID 43014326; doi:10.1016/S0140-6736(26)01953-7. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.1016/s0140-6736(26)01953-7",
+  "areas": [
+   "I"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Mozaffarian2011",
   "text": "Mozaffarian D, Hao T, Rimm EB, Willett WC, Hu FB. Changes in diet and lifestyle and long-term weight gain in women and men. N Engl J Med. 2011;364(25):2392-404. PMID 21696306; PMCID PMC3151731; doi:10.1056/NEJMoa1014296.",
   "link": "https://doi.org/10.1056/nejmoa1014296",
@@ -3926,6 +3986,16 @@
  {
   "key": "NCT04822181",
   "text": "Novo Nordisk A/S. The Effect of Semaglutide in Subjects With Non-cirrhotic Non-alcoholic Steatohepatitis (ESSENCE). ClinicalTrials.gov NCT04822181; active, not recruiting; n=1205; part 2 primary outcome cirrhosis-free survival; primary completion 2029-04-25.",
+  "link": "",
+  "areas": [
+   "I"
+  ],
+  "unverified": false,
+  "validated": "ClinicalTrials.gov"
+ },
+ {
+  "key": "NCT05093634",
+  "text": "Rhythm Pharmaceuticals, Inc. A Phase 3, Randomized, Double-Blind, Placebo-Controlled Trial: Multiple Independent Sub-studies of Setmelanotide in Patients With POMC/PCSK1, LEPR, NCOA1(SRC1), or SH2B1 Gene Variants in the Melanocortin-4 Receptor Pathway (EMANATE). ClinicalTrials.gov NCT05093634; completed; n=296; primary completion 2025-12-19; results first posted 2026-11-12 (checked 2026-11-13).",
   "link": "",
   "areas": [
    "I"
@@ -4333,6 +4403,16 @@
   "link": "https://doi.org/10.1111/obr.12266",
   "areas": [
    "H"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Pierce2026MMWR",
+  "text": "Pierce SL, Balasuriya L, Kompaniyets L, Goodman AB. Use of Glucagon-Like Peptide-1 Medications and Modified Medication Use Among Adults - United States, 2025. MMWR Morb Mortal Wkly Rep. 2026;75(44):645-651. PMID 43019237; doi:10.15585/mmwr.mm7544a1. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.15585/mmwr.mm7544a1",
+  "areas": [
+   "I"
   ],
   "unverified": false,
   "validated": "PubMed"

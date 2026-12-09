@@ -9,20 +9,23 @@ Fails (exit 1) on:
 - an internal link or asset that points at nothing, or a link to #id that the target page lacks
 - a page without the shared icons and manifest (/favicon.ico, an icon, apple-touch-icon,
   site.webmanifest), or a missing /.well-known/security.txt
+- a font family in fonts/ without its licence file and its row in fonts/LICENSES.md
+  (tools/font_licenses.py)
 - a robots.txt that does not say what tools/robots.py says (blocked crawlers kept out of
   everything, answer engines and search engines let in), or that blocks a sitemap URL,
   share-card.png, app.js or a font for an agent that should index or preview the page
 - ads (tools/ads.py): a page without the AdSense verification tag, an ads.txt that is not
   Google's line for the publisher id, any ad markup while NEXT_PUBLIC_ADSENSE_SLOT is unset,
   and, while it is set, a page whose slot count is not exactly one on an indexable module
-  page (zero on the quiz, flashcards, glossary, sources, noindex and site pages), a slot
-  inside a section or outside its place before the footer, or a slot without its loader
+  page (zero on the quiz, flashcards, glossary, sources, noindex and site pages: hub,
+  About, Privacy, Most read, 404), a slot inside a section or outside its place before
+  the footer, or a slot without its loader
 
 Usage: check_site.py [-v]
 """
 import html.parser, json, pathlib, re, sys, urllib.parse, xml.etree.ElementTree as ET
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import ads, robots
+import ads, font_licenses, robots
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))["site"].rstrip("/")
@@ -159,11 +162,14 @@ needed += [f"/fonts/{f.name}" for f in sorted((ROOT / "fonts").glob("*.woff2"))[
 for a in readers:
     for p in needed:
         if not robots.allowed(rb, a, p): err(f"robots: {a} may not fetch {p}")
-for p in ["/adhd/src/sources.json", "/adhd/research/E-medication.md", "/tools/build.py", "/hub/index.html", "/adhd/README.md", "/site.json"]:
+for p in ["/adhd/src/sources.json", "/adhd/research/E-medication.md", "/tools/build.py", "/hub/index.html", "/adhd/README.md", "/site.json", "/adhd/companion.json", "/adhd/hub-card.html"]:
     if robots.allowed(rb, "Googlebot", p): err(f"robots: internal {p} is not disallowed")
 if f"Sitemap: {SITE}/sitemap.xml" not in rb: err("robots: no Sitemap line for the sitemap")
 
-# 4. ads: the verification tag and ads.txt always; slots only where tools/ads.py allows them
+# 4. fonts: every family ships with its licence and has its row in fonts/LICENSES.md
+for p in font_licenses.check(): err(f"font licences: {p}")
+
+# 5. ads: the verification tag and ads.txt always; slots only where tools/ads.py allows them
 txt = ROOT / "ads.txt"
 if ads.ads_txt() and (not txt.exists() or txt.read_text(encoding="utf-8") != ads.ads_txt()):
     err(f"ads.txt: expected {ads.ads_txt().strip()!r}")

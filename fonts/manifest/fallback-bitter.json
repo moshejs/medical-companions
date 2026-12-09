@@ -1,0 +1,14 @@
+{
+ "family": "Bitter",
+ "fallback": {
+  "local": [
+   "Times New Roman",
+   "Liberation Serif",
+   "Tinos"
+  ],
+  "size": "117.69%",
+  "ascent": "79.45%",
+  "descent": "22.52%",
+  "gap": "0.00%"
+ }
+}

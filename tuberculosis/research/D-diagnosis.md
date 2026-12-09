@@ -126,7 +126,7 @@ Shared keys checked: Lewinsohn2017 (PMID 27932390), Boehme2010 (20825313), WHO-M
 
 ### tests · Antigen-based skin tests (TBSTs)
 - TBSTs (Cy-Tb, C-Tb, Diaskintest, C-TST) inject the M. tuberculosis-specific antigens ESAT-6 and CFP-10 into the skin, so BCG does not affect them [[Krutikov2022,Hamada2021]].
-- WHO recommends that "Mycobacterium tuberculosis antigen-based skin tests (TBSTs) may be used to test for TB infection" (conditional; very low certainty of evidence) [[WHO-Mod3-2022TBI,WHO-Mod1-2024]].
+- WHO recommends that TBSTs may be used to test for TB infection (conditional; very low certainty of evidence) [[WHO-Mod3-2022TBI,WHO-Mod1-2024]].
 - In a meta-analysis, C-Tb had a sensitivity of 74.5% versus 71.7% for IGRA, and specificity of 97.9% versus 93.3% for TST at 15 mm. Diaskintest agreed with IGRA in 87.2% of a mixed cohort [[Krutikov2022]].
 - In Spanish contact tracing, C-Tb positivity rose with exposure, from 3% in negative controls to 16% in occasional and 43% in close contacts. It agreed with QFT in 94% of 834 participants aged 5 or older [[Ruhwald2017]].
 - A 2021 landscape found 20 tests for TB infection (15 in vitro, 5 skin tests). Most use ESAT-6 and CFP-10, and some use lateral-flow formats suited to decentralised testing [[Hamada2021]].
@@ -460,6 +460,7 @@ Shared keys checked: Lewinsohn2017 (PMID 27932390), Boehme2010 (20825313), WHO-M
 - [Chen2011FQ] Chen TC, Lu PL, Lin CY, Lin WR, Chen YH. Fluoroquinolones are associated with delayed treatment and resistance in tuberculosis: a systematic review and meta-analysis. Int J Infect Dis. 2011;15(3):e211-6. PMID 21195001; doi:10.1016/j.ijid.2010.11.008. (validated: PubMed)
 - [FDA-QFTPlus] US Food and Drug Administration. Premarket approval P010033/S031: QuantiFERON-TB Gold Plus (Qiagen), decision date 7 June 2017, "approval for a design change to the device TB Antigen blood collection tubes". openFDA device PMA endpoint. (validated: openFDA)
 - [WHO-GTR2025] World Health Organization. Global tuberculosis report 2025. Geneva: World Health Organization; 2025. ISBN 9789240116924 (electronic version). WHO IRIS hdl:10665/383364. 2024 data; web chapters read on who.int. (validated: WHO IRIS)
+- [WHO-GTR2026] World Health Organization. Global tuberculosis report 2026. Geneva: World Health Organization; 2026 (released 12 Nov 2026). ISBN 978-92-4-012648-0 (electronic version). https://www.who.int/publications/i/item/9789240126480. 2025 data; core report PDF and web sections read on who.int. (validated: WHO publication record)
 
 ## Provenance
 - Every journal source was checked against its PubMed esummary record (authors, title, journal, year, volume, pages, PMID, PMCID, DOI), and the source lines were generated from those records. Numbers were read from PubMed abstracts (efetch). Lewinsohn2017 figures (smear, NAAT, culture, turnaround, ADA, pediatric yields, TST and IGRA performance, recommendations) were read from the full text on academic.oup.com.

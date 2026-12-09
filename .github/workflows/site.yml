@@ -45,6 +45,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Wording
+        # seconds, so it runs before the build: no new long quotation or "quoted as published"
+        run: python3 tools/check_wording.py
+
       - name: Chrome
         run: |
           # Ubuntu's AppArmor blocks Chrome's sandbox for unprivileged users on runners
@@ -60,16 +64,18 @@ jobs:
         run: |
           python3 tools/test_ads.py
           python3 tools/check_site.py
+          python3 tools/check_crosslinks.py
+          python3 tools/test_most_read.py
+          python3 tools/test_font_licenses.py
 
       - name: Smoke tests
         run: |
           # every companion's first page in every language, four at a time
           python3 - > "$RUNNER_TEMP/firsts" <<'EOF'
           import json, pathlib
-          cfg = json.load(open("site.json"))
-          for c in cfg["companions"]:
-              for lang in c["langs"]:
-                  p = pathlib.Path(c["slug"]) / ("" if lang == "en" else lang) / "index.html"
+          for f in sorted(pathlib.Path(".").glob("*/companion.json")):
+              for lang in json.loads(f.read_text())["langs"]:
+                  p = f.parent / ("" if lang == "en" else lang) / "index.html"
                   if p.exists(): print(p)
           EOF
           mkdir -p "$RUNNER_TEMP/smoke"

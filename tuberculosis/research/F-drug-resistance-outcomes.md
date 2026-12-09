@@ -35,8 +35,8 @@ Shared keys checked and used: WHO-GTR2025, WHO-Mod4-2025 (PMID 40163610), Conrad
 
 ### resistance · WHO definitions (2021 update)
 - MDR-TB: resistant to both rifampicin and isoniazid. RR-TB: resistant to rifampicin, with or without isoniazid resistance. The two are reported together as MDR/RR-TB [[WHO-Mod4-2025]].
-- Pre-XDR-TB: rifampicin-resistant (possibly also isoniazid-resistant) and resistant to at least one fluoroquinolone (levofloxacin or moxifloxacin) [[WHO-Mod4-2025,Viney2021]].
-- XDR-TB: rifampicin-resistant, resistant to at least one fluoroquinolone, and resistant to at least one other Group A drug (bedaquiline or linezolid) [[WHO-Mod4-2025,Viney2021]].
+- Pre-XDR-TB (summary): MDR/RR-TB whose strain also resists a fluoroquinolone (levofloxacin or moxifloxacin) [[WHO-Mod4-2025,Viney2021]].
+- XDR-TB (summary): pre-XDR-TB whose strain also resists bedaquiline or linezolid, the other Group A drugs [[WHO-Mod4-2025,Viney2021]].
 - The 2021 XDR definition replaced the older one, which was based on fluoroquinolone plus second-line injectable resistance. Trials enrolling before 2021 (Nix-TB, ZeNix) used the old definition [[Viney2021,Conradie2022]].
 - Hr-TB: isoniazid-resistant, rifampicin-susceptible TB [[WHO-Mod4-2025]].
 - WHO Group A medicines are levofloxacin or moxifloxacin, bedaquiline and linezolid. Group B is clofazimine and cycloserine/terizidone. Group C includes ethambutol, delamanid, pyrazinamide, imipenem–cilastatin, meropenem and amikacin [[WHO-Mod4-2025]].
@@ -49,7 +49,7 @@ Shared keys checked and used: WHO-GTR2025, WHO-Mod4-2025 (PMID 40163610), Conrad
 - Four countries accounted for over half of incident MDR/RR-TB in 2024: India 32%, China 7.1%, the Philippines 7.1% and the Russian Federation 6.7% [[WHO-GTR2025]].
 - An estimated 18% (95% UI 15–20%) of MDR/RR-TB cases in 2024 were pre-XDR-TB [[WHO-GTR2025]].
 - There were an estimated 1.5 million incident cases of isoniazid-resistant TB in 2024 (95% UI 0.59–2.4 million), counting both rifampicin-susceptible and rifampicin-resistant forms [[WHO-GTR2025]].
-- About a quarter of deaths caused by antimicrobial resistance are due to rifampicin-resistant TB [[Dean2022]].
+- Rifampicin-resistant TB accounts for roughly one in four deaths from antimicrobial resistance [[Dean2022]].
 - In 2024, 164 545 people were enrolled on MDR/RR-TB treatment, down from 179 491 in 2022 and 177 017 in 2023 [[WHO-GTR2025]].
 - Enrolment set against the 390 000 estimated incident cases gives roughly 42% treatment coverage in 2024 (calculated here from the two WHO figures) [[WHO-GTR2025]].
 - In 2024, ten countries accounted for 74% of the global gap between incident MDR/RR-TB and people enrolled on treatment. India alone accounted for 33% [[WHO-GTR2025]].
@@ -444,6 +444,8 @@ Shared keys checked and used: WHO-GTR2025, WHO-Mod4-2025 (PMID 40163610), Conrad
 
 ## Sources
 - [WHO-GTR2025] World Health Organization. Global tuberculosis report 2025. Geneva: World Health Organization; 2025. ISBN 9789240116924 (electronic version). WHO IRIS hdl:10665/383364. 2024 data; web chapters read on who.int. (validated: WHO IRIS)
+- [WHO-GTR2026] World Health Organization. Global tuberculosis report 2026. Geneva: World Health Organization; 2026 (released 12 Nov 2026). ISBN 978-92-4-012648-0 (electronic version). https://www.who.int/publications/i/item/9789240126480. 2025 data; core report PDF and web sections read on who.int. (validated: WHO publication record)
+- [DominguezRodriguez2026] Domínguez-Rodríguez S, Tagarro A, Moraleda C, Buck WC, Mujuru H, Chabala C, et al. Empirical tuberculosis treatment in infants living with HIV hospitalised with severe pneumonia in Africa (EMPIRICAL): a multicentre, randomised, open-label, 2 × 2 factorial, controlled superiority trial. Lancet. 2026;408(10568):2109-2124. PMID 43020097; doi:10.1016/S0140-6736(26)01418-2. (validated: PubMed)
 - [WHO-Mod4-2025] World Health Organization. WHO consolidated guidelines on tuberculosis: Module 4: Treatment and care. Geneva: World Health Organization; 2025. WHO Guidelines Approved by the Guidelines Review Committee. ISBN 978-92-4-010724-3. PMID 40163610; NCBI Bookshelf NBK613092. Text read from WHO IRIS handle 10665/380799. (validated: PubMed)
 - [WHO-Mod5-2022] World Health Organization. WHO consolidated guidelines on tuberculosis: Module 5: Management of tuberculosis in children and adolescents. Geneva: World Health Organization; 2022. PMID 35404556; NCBI Bookshelf NBK579387. Text read from WHO IRIS handles 10665/352522 (guidelines) and 10665/352523 (operational handbook). (validated: PubMed)
 - [Saukkonen2025] Saukkonen JJ, Duarte R, Munsiff SS, Winston CA, Mammen MJ, Abubakar I, et al. Updates on the Treatment of Drug-Susceptible and Drug-Resistant Tuberculosis: An Official ATS/CDC/ERS/IDSA Clinical Practice Guideline. Am J Respir Crit Care Med. 2025;211(1):15-33. PMID 40693952; PMCID PMC11755361; doi:10.1164/rccm.202410-2096ST. (validated: PubMed)

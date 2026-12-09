@@ -555,6 +555,16 @@
   "validated": "Europe PMC"
  },
  {
+  "key": "Benson2026",
+  "text": "Benson AB, Venook AP, Adam M, Ambelil M, Bray A, Chang GJ, et al. NCCN Guidelines® Insights: Colon Cancer, Version 3.2026. J Natl Compr Canc Netw. 2026;24(11):e260051. PMID 43019762; doi:10.6004/jnccn.2026.0051.",
+  "link": "https://doi.org/10.6004/jnccn.2026.0051",
+  "areas": [
+   "F"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "BerringtondeGonzalez2011",
   "text": "Berrington de González A, Kim KP, Knudsen AB, Lansdorp-Vogelaar I, Rutter CM, Smith-Bindman R, et al. Radiation-related cancer risks from CT colonography screening: a risk-benefit analysis. AJR Am J Roentgenol. 2011;196(4):816-23. PMID 21427330; PMCID PMC3470483; doi:10.2214/AJR.10.4907.",
   "link": "https://doi.org/10.2214/ajr.10.4907",
@@ -841,6 +851,16 @@
   "key": "Burn2020",
   "text": "Burn J, Sheth H, Elliott F, Reed L, Macrae F, Mecklin JP, et al. Cancer prevention with aspirin in hereditary colorectal cancer (Lynch syndrome), 10-year follow-up and registry-based 20-year data in the CAPP2 study: a double-blind, randomised, placebo-controlled trial. Lancet. 2020;395(10240):1855-1863. PMID 32534647; PMCID PMC7294238; doi:10.1016/S0140-6736(20)30366-4.",
   "link": "https://doi.org/10.1016/s0140-6736(20)30366-4",
+  "areas": [
+   "B"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Burn2026",
+  "text": "Burn J, Borthwick GM, Elliott F, Macrae F, Ong KR, Kraus AC, et al. Aspirin for cancer prevention in individuals with Lynch syndrome: first results from the CaPP3 multicentre, randomised, double-blind, non-inferiority trial. Lancet Gastroenterol Hepatol. 2026;11(9):760-774. PMID 42425127; doi:10.1016/S2468-1253(26)00114-7.",
+  "link": "https://doi.org/10.1016/s2468-1253(26)00114-7",
   "areas": [
    "B"
   ],
@@ -2744,6 +2764,16 @@
   "link": "https://doi.org/10.1073/pnas.0712345105",
   "areas": [
    "C"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Jover2026",
+  "text": "Jover R, Bretthauer M, Cubiella J, Barry SJE, Macios A, Barnett L, et al.; EPoS Study Group. Colonoscopy Intervals and Colorectal Cancer Incidence after Adenoma Removal. N Engl J Med. 2026;395(11):1051-1061. PMID 42748427; doi:10.1056/NEJMoa2603816.",
+  "link": "https://doi.org/10.1056/nejmoa2603816",
+  "areas": [
+   "D"
   ],
   "unverified": false,
   "validated": "PubMed"

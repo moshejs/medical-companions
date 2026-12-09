@@ -1138,6 +1138,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Dominiak2026",
+  "text": "Dominiak M, Antosik AZ, Gędek A, Krawczyk-Syguda A, Biedrzycki S, Kuczyńska J, et al. Adjunctive Low-Dose Acetylsalicylic Acid in Bipolar Disorder: A Multicentre, Randomised, Double-Blind, Placebo-Controlled Phase II Trial (ASPIRIN BD). J Clin Med. 2026;15(21):8349. PMID 43030493; PMCID PMC13763717; doi:10.3390/jcm15218349.",
+  "link": "https://doi.org/10.3390/jcm15218349",
+  "areas": [
+   "H"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "DOnofrio2014",
   "text": "D'Onofrio BM, Rickert ME, Frans E, Kuja-Halkola R, Almqvist C, Sjölander A, et al. Paternal age at childbearing and offspring psychiatric and academic morbidity. JAMA Psychiatry. 2014;71(4):432-8. PMID 24577047; PMCID PMC3976758; doi:10.1001/jamapsychiatry.2013.4525.",
   "link": "https://doi.org/10.1001/jamapsychiatry.2013.4525",
@@ -5371,6 +5381,16 @@
   "key": "Wilting2007",
   "text": "Wilting I, Fase S, Martens EP, Heerdink ER, Nolen WA, Egberts AC. The impact of environmental temperature on lithium serum levels. Bipolar Disord. 2007;9(6):603-8. PMID 17845275; doi:10.1111/j.1399-5618.2007.00438.x.",
   "link": "https://doi.org/10.1111/j.1399-5618.2007.00438.x",
+  "areas": [
+   "E"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Yano2026",
+  "text": "Yano OL, Perrotte G, Rhee TG, De Thomaz BAS, Penido de Paula V, Magalhaes Santos J, et al. Lithium for Suicide Prevention: Umbrella Review and Meta-Analysis. Am J Psychiatry. 2026 (online ahead of print, 18 Nov 2026):appiajp20260631. PMID 43046292; doi:10.1176/appi.ajp.20260631. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.1176/appi.ajp.20260631",
   "areas": [
    "E"
   ],

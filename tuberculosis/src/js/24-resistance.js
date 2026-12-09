@@ -63,9 +63,9 @@ const RS_STEPS={
    pt:`Feeling better comes early. The last germs take months to clear, so the full course matters.`,
    hook:`Early bactericidal activity: isoniazid. Sterilising activity: rifampicin [[Jindani2003]].`},
   {from:.6,at:.7,k:'End of treatment',t:'Cleared, with no resistance selected',
-   txt:`The cavity is empty and no mutant had the chance to take over. Treatment success for drug-susceptible TB was 88% in the 2023 cohort worldwide, a population figure that includes people lost to follow-up and deaths [[WHO-GTR2025]]. For the regimens themselves, see <a href="#regimen" data-go="regimen">Treating TB disease</a>.`,
+   txt:`The cavity is empty and no mutant had the chance to take over. Treatment success for drug-susceptible TB was 90% in the 2024 cohort worldwide, a population figure that includes people lost to follow-up and deaths [[WHO-GTR2026]]. For the regimens themselves, see <a href="#regimen" data-go="regimen">Treating TB disease</a>.`,
    pt:`Taking all the medicines together, for the whole course, is what keeps resistance from appearing.`,
-   hook:`Drug-susceptible TB treatment success: 88% (2023 cohort) [[WHO-GTR2025]].`},
+   hook:`Drug-susceptible TB treatment success: 90% (2024 cohort) [[WHO-GTR2026]].`},
   RS_S4],
  interrupt:[RS_S0,
   {from:.15,at:.27,k:'Treatment starts, then stops',t:'Stopping early leaves survivors',
@@ -77,9 +77,9 @@ const RS_STEPS={
    pt:`The illness can come back, sometimes harder to treat than before.`,
    hook:`Interrupted treatment risks relapse and selects mutants among the survivors.`},
   {from:.6,at:.7,k:'Restarting',t:'Testing before treating again',
-   txt:`When TB returns, drug-susceptibility testing comes first. Among previously treated people, 16% had MDR/RR-TB in 2024, against 3.2% of people never treated before [[WHO-GTR2025]]. In 2024, 83% of people with bacteriologically confirmed TB were tested for rifampicin resistance [[WHO-GTR2025]].`,
+   txt:`When TB returns, drug-susceptibility testing comes first. Among previously treated people, 15% had MDR/RR-TB in 2025, against 3.1% of people never treated before [[WHO-GTR2026]]. In 2025, 85% of people with bacteriologically confirmed TB were tested for rifampicin resistance [[WHO-GTR2026]].`,
    pt:`Before starting medicines again, the clinic checks which ones still work.`,
-   hook:`Previous TB treatment is a red flag for resistance: MDR/RR-TB in 16% of previously treated vs 3.2% of new patients (2024) [[WHO-GTR2025]].`},
+   hook:`Previous TB treatment is a red flag for resistance: MDR/RR-TB in 15% of previously treated vs 3.1% of new patients (2025) [[WHO-GTR2026]].`},
   RS_S4]};
 
 inits.resistance=()=>{
@@ -173,8 +173,8 @@ inits.resistance=()=>{
   const CAT=[{id:'none',n:'Rifampicin-susceptible',d:'no resistance, or Hr-TB'},{id:'rr',n:'RR-TB / MDR-TB',d:'rifampicin (± isoniazid)'},{id:'pre',n:'pre-XDR-TB',d:'+ a fluoroquinolone'},{id:'xdr',n:'XDR-TB',d:'+ bedaquiline or linezolid'}];
   function classify(){const v=k=>$('#rsC'+k).checked,R=v('R'),H=v('H'),F=v('F'),B=v('B'),Lz=v('L');
     let lvl=0,name,txt,cls='maybe';
-    if(R){if(F&&(B||Lz)){lvl=3;name='XDR-TB';cls='no';txt=`Rifampicin-resistant, resistant to at least one fluoroquinolone (levofloxacin or moxifloxacin), and to at least one other Group A drug (bedaquiline or linezolid) [[WHO-Mod4-2025,Viney2021]]. Treatment is individualised by specialists; WHO keeps longer regimens (18–20 months for most people) as a last resort [[WHO-Mod4-2025]].`}
-      else if(F){lvl=2;name='pre-XDR-TB';cls='no';txt=`Rifampicin-resistant (possibly also isoniazid-resistant) and resistant to at least one fluoroquinolone [[WHO-Mod4-2025,Viney2021]]. An estimated 18% of MDR/RR-TB in 2024 was pre-XDR [[WHO-GTR2025]]. When fluoroquinolone resistance is documented, WHO 2026 suggests BPaL for non-severe and BPaLC, with clofazimine, for severe pulmonary pre-XDR-TB [[WHO-Mod4-2026]].`}
+    if(R){if(F&&(B||Lz)){lvl=3;name='XDR-TB';cls='no';txt=`The strain resists rifampicin, a fluoroquinolone (levofloxacin or moxifloxacin) and also bedaquiline or linezolid, the remaining Group A drugs [[WHO-Mod4-2025,Viney2021]]. Treatment is individualised by specialists; WHO keeps longer regimens (18–20 months for most people) as a last resort [[WHO-Mod4-2025]].`}
+      else if(F){lvl=2;name='pre-XDR-TB';cls='no';txt=`The strain resists rifampicin, sometimes isoniazid as well, and a fluoroquinolone [[WHO-Mod4-2025,Viney2021]]. An estimated 18% of MDR/RR-TB in 2024 was pre-XDR [[WHO-GTR2025]]. When fluoroquinolone resistance is documented, WHO 2026 suggests BPaL for non-severe and BPaLC, with clofazimine, for severe pulmonary pre-XDR-TB [[WHO-Mod4-2026]].`}
       else{lvl=1;name=H?'MDR-TB':'RR-TB';cls='maybe';txt=(H?`Resistant to both rifampicin and isoniazid. `:`Resistant to rifampicin, with or without isoniazid resistance. `)+`MDR-TB and RR-TB are reported together as MDR/RR-TB [[WHO-Mod4-2025]]. For fluoroquinolone-susceptible MDR/RR-TB, WHO suggests the 6-month BPaLM regimen [[WHO-Mod4-2025]].`+((B||Lz)?` Resistance to bedaquiline or linezolid without a fluoroquinolone does not move it up a category: XDR needs both.`:'')}}
     else if(H){lvl=0;name='Hr-TB';cls='maybe';txt=`Isoniazid-resistant, rifampicin-susceptible TB [[WHO-Mod4-2025]]. WHO recommends rifampicin, ethambutol, pyrazinamide and levofloxacin for 6 months [[WHO-Mod4-2025]].`+((F||B||Lz)?` The other ticks do not create a named WHO category: pre-XDR and XDR both start from rifampicin resistance.`:'')}
     else if(F||B||Lz){lvl=0;name='Not a named category';cls='maybe';txt=`Without rifampicin resistance, resistance to a fluoroquinolone, bedaquiline or linezolid is not pre-XDR or XDR: both definitions start from rifampicin resistance [[WHO-Mod4-2025,Viney2021]]. Treatment choices still depend on the full drug-susceptibility result.`}

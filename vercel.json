@@ -17,6 +17,46 @@
       "source": "/hub/(.*)",
       "destination": "/",
       "statusCode": 301
+    },
+    {
+      "source": "/types",
+      "destination": "/bipolar-disorder/types/",
+      "statusCode": 301
+    },
+    {
+      "source": "/types/",
+      "destination": "/bipolar-disorder/types/",
+      "statusCode": 301
+    },
+    {
+      "source": "/episodes",
+      "destination": "/bipolar-disorder/episodes/",
+      "statusCode": 301
+    },
+    {
+      "source": "/episodes/",
+      "destination": "/bipolar-disorder/episodes/",
+      "statusCode": 301
+    },
+    {
+      "source": "/screening",
+      "destination": "/bipolar-disorder/screening/",
+      "statusCode": 301
+    },
+    {
+      "source": "/screening/",
+      "destination": "/bipolar-disorder/screening/",
+      "statusCode": 301
+    },
+    {
+      "source": "/differential",
+      "destination": "/bipolar-disorder/differential/",
+      "statusCode": 301
+    },
+    {
+      "source": "/differential/",
+      "destination": "/bipolar-disorder/differential/",
+      "statusCode": 301
     }
   ],
   "headers": [

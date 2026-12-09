@@ -15,8 +15,8 @@ Where a slot goes (tools/build.py, eligible()): a companion page that may be ind
 after the module's own section and before the footer, so it is never inside a module,
 never between a quiz question and its answer, and never inside a clinical explanation.
 Not on the review modules (quiz, flashcards, glossary, sources), not on a noindex page
-(an unreviewed translation), not on the hub, About, Privacy or 404 pages, and not in the
-one-page artifact build. The companion's first page carries it below its unit list and
+(an unreviewed translation), not on the hub, About, Privacy, Most read or 404 pages, and
+not in the one-page artifact build. The companion's first page carries it below its unit list and
 cards, well below the first screen.
 
 The slot is a box with its height reserved (no layout shift as an ad arrives), labelled
