@@ -7260,7 +7260,7 @@
  },
  {
   "key": "NCT03812653",
-  "text": "Sleep for Stroke Management and Recovery Trial (Sleep SMART). ClinicalTrials.gov NCT03812653; active, not recruiting; status verified 2026-01; no results posted.",
+  "text": "Sleep for Stroke Management and Recovery Trial (Sleep SMART). ClinicalTrials.gov NCT03812653; status Completed (verified 2026-12; primary completion 2026-07-08); no results posted; record last updated 2026-12-10.",
   "link": "",
   "areas": [
    "G"
@@ -10830,6 +10830,16 @@
   "link": "https://doi.org/10.3389/fneur.2018.00290",
   "areas": [
    "D"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Wu2026PIPERS",
+  "text": "Wu L, Liu D, Yang P, Shi H, Ye Z, Liu H, et al. PCSK9 Inhibitors and Reduced Early Stroke Recurrence in Patients With sICAS: The PIPERS Randomized Clinical Trial. JAMA Neurol. 2026 (online ahead of print 2026-12-07). PMID 43147541; PMCID PMC13845813; doi:10.1001/jamaneurol.2026.4436. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.1001/jamaneurol.2026.4436",
+  "areas": [
+   "G"
   ],
   "unverified": false,
   "validated": "PubMed"

@@ -96,7 +96,7 @@ inits.history=()=>{
   const Y17=[['classical','','cEDS','COL5A1/2'],['hypermobility','','hEDS','no gene known','h'],['vascular','','vEDS','COL3A1'],['kyphoscoliosis','','kEDS','PLOD1, FKBP14'],['arthrochalasia','','aEDS','COL1A1/2'],['dermatosparaxis','','dEDS','ADAMTS2'],
     ['not a 1997','type','clEDS','TNXB','n'],['not a 1997','type','cvEDS','COL1A2','n'],['not a 1997','type','spEDS','3 genes','n'],['not a 1997','type','mcEDS','CHST14, DSE','n'],['not a 1997','type','mEDS','COL12A1','n'],['not a 1997','type','pEDS','C1R, C1S','n'],['not a 1997','type','BCS','ZNF469, PRDM5','n']];
   const LISTS={berlin:{L:BERLIN,h:'BERLIN 1986/88 · 11 TYPES'},vf:{L:VF,h:'VILLEFRANCHE 1997/98 · 6 TYPES'},y17:{L:Y17,h:'2017 INTERNATIONAL CLASSIFICATION · 13 TYPES'},
-    y20:{L:Y17.concat([['after 2017','','clEDS2','AEBP1','d']]),h:'2020 PRIMER · 14 TYPES'},rev:{L:Y17,h:'2017 · STILL THE PUBLISHED STANDARD'}};
+    y20:{L:Y17.concat([['after 2017','','clEDS2','AEBP1','d']]),h:'2020 PRIMER · 14 TYPES'},rev:{L:Y17,h:'2017 TYPES · REVISED DECEMBER 2026'}};
 
   function chips(key,x,y,w,h,lp){const D=LISTS[key],L=D.L,n=L.length,cols=n<=6?3:4,gap=6,cw=(w-gap*(cols-1))/cols,rows=Math.ceil(n/cols),ch=Math.min(44,(h-22-gap*(rows-1))/rows);
     let g=`<text x="${f1(x)}" y="${f1(y+11)}" class="t-sm" style="fill:var(--accent);font-weight:600">${D.h}</text>`;

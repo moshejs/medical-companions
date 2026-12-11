@@ -272,7 +272,7 @@ Scope: the placebo-controlled pivotal trials, open-label extensions (OLEs), phar
   - FDA: 29 April 2025, AChR+ or MuSK+ patients aged 12 and older (the first FcRn blocker labelled for adolescents).
   - EU: 28 November 2025, same population, as add-on therapy.
   - Japan: a January 2025 filing was reported, but no approval was found (unverified).
-- **Inebilizumab:** FDA December 2025 (see above). **Gefurulimab:** CHMP positive opinion September 2026; FDA approval 13 November 2026. **Cemdisiran:** under FDA review with a November 2026 target. **Israel MoH:** no citable registration found for any agent. [AmgenUplizna2025; EMAKlygefa2026; FDAKlygefa2026; NeurologyLiveCemdisiran2026]
+- **Inebilizumab:** FDA December 2025 (see above). **Gefurulimab:** CHMP positive opinion September 2026; FDA approval 13 November 2026. **Cemdisiran:** FDA approval 18 November 2026 (Livsayis); no EMA decision found as of 11 December 2026. **Israel MoH:** no citable registration found for any agent. [AmgenUplizna2025; EMAKlygefa2026; FDAKlygefa2026; NeurologyLiveCemdisiran2026; FDALivsayis2026]
 
 ### Comparative evidence (network and indirect comparisons) – disagreements
 - **Saccà 2023 (pairwise and network meta-analysis):** [Sacca2023]

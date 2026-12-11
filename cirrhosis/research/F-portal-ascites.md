@@ -415,6 +415,7 @@ Access notes:
 - [FDA-Terlivaz] Mallinckrodt. TERLIVAZ (terlipressin) for injection prescribing information, effective 2026-06-19, set id 3a35b86c-f451-4fac-8499-43019e4da354. Boxed warning, indication, dosage and contraindications read from the openFDA label record. (validated: openFDA)
 - [FDA-Samsca] Otsuka America Pharmaceutical. SAMSCA (tolvaptan) tablets prescribing information, NDA022275, effective 2026-05-07, set id 5526617c-c7b9-4556-886d-729bbabbc566. (validated: openFDA)
 - [FDA-Aldactone] Pfizer. ALDACTONE (spironolactone) tablets prescribing information, NDA012151, effective 2025-11-28, set id 0fed2822-3a03-4b64-9857-c682fcd462bc. (validated: openFDA)
+- [Han2026Albumin] Han SK, Yoon JH, Lee JS, Chung SW, Chang Y, Song DS, et al. The Effect of Albumin in Decompensated Cirrhosis Depends on the Indication: A Systematic Review and Meta-Analysis. Clin Gastroenterol Hepatol. 2026 (online ahead of print 2026-11-23). PMID 43072528; doi:10.1016/j.cgh.2026.10.037. (validated: PubMed)
 
 ## Provenance
 - All 64 journal sources were confirmed with one batched PubMed E-utilities esummary call: authors, title, journal, year, volume, pages, PMID, PMCID and DOI were taken from the record. Abstracts were read through Europe PMC (resultType=core) for every source a number is drawn from.
