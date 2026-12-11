@@ -14,12 +14,18 @@ Fails (exit 1) on:
 - a robots.txt that does not say what tools/robots.py says (blocked crawlers kept out of
   everything, answer engines and search engines let in), or that blocks a sitemap URL,
   share-card.png, app.js or a font for an agent that should index or preview the page
+- ads (tools/ads.py): a page without the AdSense verification tag, an ads.txt that is not
+  Google's line for the publisher id, any ad markup while NEXT_PUBLIC_ADSENSE_SLOT is unset,
+  and, while it is set, a page whose slot count is not exactly one on an indexable module
+  page (zero on the quiz, flashcards, glossary, sources, noindex and site pages: hub,
+  About, Privacy, Most read, 404), a slot inside a section or outside its place before
+  the footer, or a slot without its loader
 
 Usage: check_site.py [-v]
 """
 import html.parser, json, pathlib, re, sys, urllib.parse, xml.etree.ElementTree as ET
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import font_licenses, robots
+import ads, font_licenses, robots
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))["site"].rstrip("/")
@@ -162,6 +168,35 @@ if f"Sitemap: {SITE}/sitemap.xml" not in rb: err("robots: no Sitemap line for th
 
 # 4. fonts: every family ships with its licence and has its row in fonts/LICENSES.md
 for p in font_licenses.check(): err(f"font licences: {p}")
+
+# 5. ads: the verification tag and ads.txt always; slots only where tools/ads.py allows them
+txt = ROOT / "ads.txt"
+if ads.ads_txt() and (not txt.exists() or txt.read_text(encoding="utf-8") != ads.ads_txt()):
+    err(f"ads.txt: expected {ads.ads_txt().strip()!r}")
+slotted = 0
+for f in pages:
+    rel, text = f.relative_to(ROOT), f.read_text(encoding="utf-8")
+    if text.count(ads.verify()) != 1: err(f"{rel}: no AdSense verification meta tag (or more than one)")
+    if "<!--ads:" in text: err(f"{rel}: an <!--ads:on/off--> marker was left in the page")
+    n = text.count('<div class="adslot" data-ad>')
+    if not ads.enabled():
+        if n or "adsbygoogle" in text or "googlesyndication" in text: err(f"{rel}: ad markup while NEXT_PUBLIC_ADSENSE_SLOT is unset")
+        continue
+    mid = re.search(r'<body data-page="([a-z0-9]+)"', text)
+    want = 1 if mid and ads.eligible(mid.group(1), not parse(f).noindex) else 0
+    if n != want: err(f"{rel}: {n} ad slots, expected {want}"); continue
+    if text.count(ads.script_src(ads.client())) != n: err(f"{rel}: {n} ad slots but not as many loaders")
+    if not n: continue
+    slotted += 1
+    at = text.index('<div class="adslot" data-ad>')
+    before = text[text.index("<body"):at]  # the body only: the styles mention <noscript> in comments
+    if len(re.findall(r"<section\b", before)) != before.count("</section>") or len(re.findall(r"<noscript\b", before)) != before.count("</noscript>"):
+        err(f"{rel}: the ad slot is inside a section or noscript")
+    if not re.match(r'<div class="adslot" data-ad>.*?</div></div>\n<script>.*?</script>\n<footer class="sitefoot">', text[at:], re.S):
+        err(f"{rel}: the ad slot is not right before the footer")
+if ads.enabled() and not slotted: err("ads: NEXT_PUBLIC_ADSENSE_SLOT is set but no page carries a slot")
+privacy = (ROOT / "privacy" / "index.html").read_text(encoding="utf-8")
+if ads.enabled() != ('id="ads"' in privacy): err("privacy: the Advertising section must show exactly while ads are on")
 
 print(f"check_site: {len(pages)} pages, {sum(len(parse(f).ld) for f in pages)} JSON-LD blocks, {len(locs)} sitemap URLs")
 if errors:

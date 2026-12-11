@@ -78,9 +78,14 @@ review.line). Fonts are self-hosted (tools/fonts.py): each Google Fonts styleshe
 link becomes inline @font-face rules for the files in /fonts/, the body and h1 faces are
 preloaded, and a metric-matched local fallback shows until they arrive, so the swap does
 not move the page.
+
+Ads (tools/ads.py): every page but the --single copy carries the AdSense verification meta
+tag. While NEXT_PUBLIC_ADSENSE_SLOT is set, each indexable module page except the review
+modules (quiz, flashcards, glossary, sources) gets one labelled ad slot after its section,
+before the footer, and the inline script that loads AdSense for readers the gate allows.
 """
 import datetime, hashlib, html as H, json, re, subprocess, sys, pathlib
-import fonts, i18n
+import ads, fonts, i18n
 
 ROOT, CFG, SITE = i18n.ROOT, i18n.CFG, i18n.SITE
 
@@ -204,7 +209,8 @@ src_js = "const SOURCES=" + json.dumps(sources, ensure_ascii=False) + ";\n"
 # where the script starts, so the page build can move it out to app.js
 html = "".join(parts) + "<!--JS-->" + js[0] + src_js + "".join(js[1:])
 html = html.replace("%SITE%", SITE)
-html = html.replace("</head>", i18n.ANALYTICS + "</head>", 1)
+# AdSense site verification (tools/ads.py): a meta tag on every page, not the ad script
+html = html.replace("</head>", i18n.ANALYTICS + ("" if SINGLE else ads.verify()) + "</head>", 1)
 if not SINGLE: html = i18n.head_icons(html)  # a single-file copy has no site root to link to
 # the author is the named human editor (site.json "editor"), not the companion's name
 if CFG.get("editor"): html = re.sub(r'<meta name="author" content="[^"]*">', lambda _: f'<meta name="author" content="{H.escape(CFG["editor"]["name"], quote=True)}">', html)
@@ -486,6 +492,16 @@ def page_body(mid):
     b = re.sub(r'href="#(' + "|".join(mod_ids) + r')"', modlink, b)
     return b
 
+# one display ad below the module, before the footer, on indexable content pages only, while
+# an ad unit id is set (tools/ads.py says where and why); read before the pages are written,
+# so a translation without its own ad.label is not complete (and so not indexed)
+AD_LABEL = STR.get("ad.label") if ads.enabled() else None
+FOOT_TAG = '<footer class="sitefoot">'
+def with_ad(mid, head, body):
+    if not AD_LABEL or not ads.eligible(mid, indexable(LANG, mid)): return head, body
+    if body.count(FOOT_TAG) != 1: sys.exit(f"90-foot.html must open with exactly one {FOOT_TAG} (the ad slot goes before it)")
+    return head.replace("</head>", ads.CSS + "</head>", 1), body.replace(FOOT_TAG, ads.slot_html(AD_LABEL) + FOOT_TAG, 1)
+
 app_name = "app.js"
 ver = hashlib.sha1(app_js.encode("utf-8")).hexdigest()[:10]
 BASE.mkdir(parents=True, exist_ok=True)
@@ -500,8 +516,8 @@ for mid, t in MODS:
     if len(desc) > 160: print(f"warning: {mid}: description is {len(desc)} characters; search results cut it near 160", file=sys.stderr)
     up = "" if mid == "home" else "../"
     body_tag = f'<body data-page="{mid}"' + (f' data-root="{up}"' if up else "") + ">"
-    page = (page_head(mid, t, title, desc, url) + body_tag + page_body(mid)
-            + f'<script src="{up}{app_name}?v={ver}"></script>\n</body>\n</html>\n')
+    p_head, p_body = with_ad(mid, page_head(mid, t, title, desc, url), page_body(mid))
+    page = p_head + body_tag + p_body + f'<script src="{up}{app_name}?v={ver}"></script>\n</body>\n</html>\n'
     out = OUT if mid == "home" else BASE / mid / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding="utf-8")

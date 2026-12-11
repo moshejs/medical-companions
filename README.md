@@ -156,7 +156,7 @@ Any other page is still built, so it can be read and reviewed at its address, bu
 
 ## Hosting
 
-The repository holds sources only: built pages (`index.html`, `app.js`, `sitemap.xml`, `llms.txt`, `robots.txt`, `404.html`) are listed in `.gitignore` and never committed. Build locally to look at your work; CI builds what is deployed.
+The repository holds sources only: built pages (`index.html`, `app.js`, `sitemap.xml`, `llms.txt`, `robots.txt`, `ads.txt`, `404.html`) are listed in `.gitignore` and never committed. Build locally to look at your work; CI builds what is deployed.
 
 `.github/workflows/site.yml` runs on every pull request and every push to `main`: it builds the whole site (with the Chrome prerender), runs `tools/check_site.py` and the smoke tests for every companion and language, and only if all pass pushes the built tree to a deploy branch:
 
@@ -170,6 +170,31 @@ Vercel's production branch is `site`. `vercel.json`'s `ignoreCommand` skips any 
 ### Old addresses
 
 `tools/build_site.py` writes `redirects/<old repository>/` (not committed). `old` in a companion's `companion.json` is optional: a companion that never had another address has none, and gets no redirects. Copying a folder's contents over the old repository's site sends visitors, including any `#module` link, and search engines to the new address. GitHub Pages cannot send a real 301, so each page uses a canonical link and an immediate meta refresh, which Google treats as a permanent move.
+
+## Ads
+
+Free readers see Google AdSense; any paid version will be ad-free. `tools/ads.py` holds the rules, and nothing ad-related loads until an ad unit id is set.
+
+| Build-time setting | What it does |
+|---|---|
+| `NEXT_PUBLIC_ADSENSE_CLIENT` | the publisher id; defaults to `ca-pub-6321241627304137`. On its own it only verifies the site: every page carries `<meta name="google-adsense-account" content="ca-pub-6321241627304137">` and `/ads.txt` serves `google.com, pub-6321241627304137, DIRECT, f08c47fec0942fa0` |
+| `NEXT_PUBLIC_ADSENSE_SLOT` | the display ad unit id (digits). Unset or malformed: no slot, no loader, no request to Google. Set: slots on the pages below |
+
+CI builds the site, so the slot is a GitHub repository variable (Settings → Secrets and variables → Actions → Variables → `NEXT_PUBLIC_ADSENSE_SLOT`), passed to the build by `.github/workflows/site.yml`; a Vercel environment variable would do nothing. Rerun the workflow on `main` after setting it.
+
+- **Where a slot goes.** One display unit on each indexable companion page, after the module's section and before the footer: below the content, set off by a rule, space and the label "Advertisement" (`ad.label` in `tools/i18n/<lang>.json`). Never inside a module, so never between a question and its answer or inside a clinical explanation. None on the quiz, flashcards, glossary or sources pages, on a noindex page (an unreviewed translation), on the hub, About, Privacy, Most read or 404 pages, or in the one-page artifact build. On a companion's first page it sits below the unit list and cards, several screens down. The box reserves 280px so an ad arriving does not move the page; an unfilled slot collapses.
+- **The loader.** A small inline script beside each slot adds the AdSense script client-side, once per page, after one gate, `adsAllowed()` in `tools/ads.py` `LOADER`. There is no paid tier or account today, so it always allows; a paid or ad-free check goes in that one function, and a reader it refuses gets no slot and no request to Google. The loader skips `file:` pages, so `tools/smoke.py` and `tools/prerender.py` stay offline.
+- **Privacy and About.** `hub/privacy.html` and `hub/about.html` hold both versions between `<!--ads:on-->` and `<!--ads:off-->` markers, and the build keeps the one that is true of the site as built: the Advertising section (with Google's opt-out links) and the "free readers see one ad" wording appear only while the slot is set. Update the date in the `ads:on` "Last updated" line if the policy text changes before ads go live. There is no terms page.
+- **Content-Security-Policy.** `vercel.json` allows Google's ad hosts (`tools/ads.py` `CSP_HOSTS`, including `fundingchoicesmessages.google.com` for the consent message) in `script-src`, `connect-src` and `frame-src`, and any `https:` image.
+- **Checks.** `python3 tools/test_ads.py` tests the rules; `tools/check_site.py` checks the built pages (the tag on every page, `ads.txt`, a slot exactly where one belongs and nowhere while the slot is unset). CI runs both.
+
+What to do in the AdSense console:
+
+1. Add the site `medcompanions.org` and verify it with the **meta tag** method (already on every page; `/ads.txt` is live too). AdSense asks for a privacy policy: https://www.medcompanions.org/privacy/.
+2. Before turning ads on, under **Privacy & messaging**, publish the **European regulations (GDPR)** message for the EEA, the UK and Switzerland: the site has no consent banner of its own, and the Privacy page's Advertising section says Google asks for consent there.
+3. Once the site is approved, create one responsive **display ad unit** and set its id as `NEXT_PUBLIC_ADSENSE_SLOT` (above).
+4. Leave **Auto ads off**: the site places its own unit. Auto ads would put more wherever Google chooses, including inside the guides.
+5. Under **Blocking controls**, consider blocking sensitive categories that sit badly next to medical education (for example drugs and supplements, and get-rich-quick), and review the ad review center now and then.
 
 ## Licence
 
