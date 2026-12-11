@@ -3638,6 +3638,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Morrison2026RAPID",
+  "text": "Morrison AP, Pyle M, Heap C, Loftus L, Glen C, Freeman D, et al. Brief and remotely delivered psychosocial interventions for people with serious mental health problems and a recent suicidal crisis in the UK (RAPID trial): an adaptive, multi-arm, multi-stage, randomised controlled trial. Lancet Psychiatry. 2026 (online first, 2 Dec 2026). PMID 43126172; doi:10.1016/S2215-0366(26)00335-4.",
+  "link": "https://doi.org/10.1016/s2215-0366(26)00335-4",
+  "areas": [
+   "F"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Moukhtarian2021",
   "text": "Moukhtarian TR, Reinhard I, Moran P, Ryckaert C, Skirrow C, Ebner-Priemer U, et al. Comparable emotional dynamics in women with ADHD and borderline personality disorder. Borderline Personal Disord Emot Dysregul. 2021;8(1):6. PMID 33579385; PMCID PMC7879647; doi:10.1186/s40479-021-00144-y.",
   "link": "https://doi.org/10.1186/s40479-021-00144-y",
@@ -3854,7 +3864,7 @@
  },
  {
   "key": "NCT07833761",
-  "text": "University of Minnesota (sponsor). ADEPT: Augmenting DBT Effectiveness With Psilocybin-Assisted Therapy. ClinicalTrials.gov NCT07833761. Status not yet recruiting (checked 2026-10-25); start 2026-12-01; completion 2030-12-31 (estimated); enrolment 18 (estimated); phase PHASE1.",
+  "text": "University of Minnesota (sponsor). ADEPT: Augmenting DBT Effectiveness With Psilocybin-Assisted Therapy. ClinicalTrials.gov NCT07833761. Status not yet recruiting (checked 2026-12-11); start 2027-02-01 (estimated); completion 2030-12-31 (estimated); enrolment 18 (estimated); phase PHASE1.",
   "link": "",
   "areas": [
    "G"
