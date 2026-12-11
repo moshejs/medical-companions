@@ -15,7 +15,7 @@ S. recompiles each companion's src/sources.json from its research passes
    language in the companion's "langs" whose first page may be indexed),
    its share-card.png from hub/share-card.html when either that or site.json changed,
    and 404.html from hub/404.html
-3. writes sitemap.xml and robots.txt (the crawler policy in tools/robots.py). The sitemap lists every built page that may be
+3. writes sitemap.xml, robots.txt (the crawler policy in tools/robots.py) and ads.txt (tools/ads.py). The sitemap lists every built page that may be
    indexed (not noindex), each with the hreflang pairs from its own head. A translation
    is noindex until it is complete and its reviewer is named in its companion.json (tools/build.py),
    so unreviewed pages never reach the sitemap
@@ -30,7 +30,7 @@ S. recompiles each companion's src/sources.json from its research passes
 Change "site" in site.json to move the site to another address, then run this again.
 """
 import datetime, html, json, pathlib, re, subprocess, sys
-import fonts, i18n, robots
+import ads, fonts, i18n, robots
 
 ROOT, CFG, SITE = i18n.ROOT, i18n.CFG, i18n.SITE
 TODAY = datetime.date.today().isoformat()
@@ -135,14 +135,14 @@ hub = re.sub(r"%LANGNAMES:([a-z0-9-]+)%", lambda m: " · ".join(i18n.lang(l)["na
 leftover = re.findall(r"%(?:SITE|CITED:[^%]*|LANGS:[^%]*|LANGNAMES:[^%]*|CARDS:[^%]*|VARS:[^%]*|PARTS|BOOKS|LINKED_FROM)%", hub)
 if leftover: sys.exit(f"hub has unfilled placeholders: {leftover}")
 hub = fonts.page_fonts(hub, preload=[(fonts.first_family(hub, "body"), 400), (fonts.first_family(hub, "display"), fonts.h1_weight(hub))])  # as tools/build.py
-hub = i18n.head_icons(hub.replace("</head>", i18n.ANALYTICS + "</head>", 1))
+hub = i18n.head_icons(hub.replace("</head>", i18n.ANALYTICS + ads.verify() + "</head>", 1))
 (ROOT / "index.html").write_text(hub, encoding="utf-8")
 print("wrote index.html (hub)")
 card, card_src = ROOT / "share-card.png", ROOT / "hub" / "share-card.html"
 if not card.exists() or card.stat().st_mtime < max(card_src.stat().st_mtime, (ROOT / "site.json").stat().st_mtime):  # site.json: the address on the card
     subprocess.run([sys.executable, str(ROOT / "tools" / "share_card.py"), str(card_src), str(card)], check=True)
 (ROOT / "404.html").write_text(i18n.head_icons((ROOT / "hub" / "404.html").read_text(encoding="utf-8").replace("%SITE%", SITE)
-                              .replace("</head>", i18n.ANALYTICS + "</head>", 1)), encoding="utf-8")
+                              .replace("</head>", i18n.ANALYTICS + ads.verify() + "</head>", 1)), encoding="utf-8")
 
 # 2b. the site's own pages, about/, privacy/ and most-read/: hub/_page-head.html wraps hub/<name>.html
 # (most-read/'s body is written by tools/most_read.py, which fetches its figures; the build stays offline)
@@ -158,7 +158,8 @@ SITE_PAGES = {
               "Who runs Medical Companions, how AI researches and writes each cited guide, "
               "what is not yet clinically reviewed, and how to read the labels.", "AboutPage"),
     "privacy": ("Privacy · Medical Companions",
-                "No accounts or ads. What Medical Companions keeps on your device, what it measures with "
+                ("No accounts. The ads free readers see, what" if ads.enabled() else "No accounts or ads. What")
+                + " Medical Companions keeps on your device, what it measures with "
                 "Vercel and Google Analytics, which cookies are set, and which services see your visit.", "WebPage"),
     "most-read": ("Health topics people read most on Wikipedia · Medical Companions",
                   f"{len(json.loads((ROOT / 'hub' / 'most-read.json').read_text(encoding='utf-8'))['articles'])} health topics ranked by English Wikipedia views over 12 months, with the method, "
@@ -176,11 +177,11 @@ for name, (title, desc, kind) in SITE_PAGES.items():
     for k, v in {"%TITLE%": html.escape(title), "%DESC%": html.escape(desc), "%PATH%": name, "%LD%": ld,
                  **{f"%CUR_{n}%": ' aria-current="page"' if n == name else "" for n in SITE_PAGES}}.items():
         h = h.replace(k, v)
-    body = (ROOT / "hub" / f"{name}.html").read_text(encoding="utf-8")
+    body = ads.choose((ROOT / "hub" / f"{name}.html").read_text(encoding="utf-8"))  # <!--ads:on/off--> blocks
     foot = ('</main>\n<footer><span>Medical Companions · educational only, not medical advice</span>'
             '<span><a href="%SITE%/about/">About</a> · <a href="%SITE%/privacy/">Privacy</a> · <a href="%SITE%/most-read/">Most read</a></span>'
             '<span>Built by <a href="https://quentin.software">Quentin.Code</a></span></footer>\n</div>\n</body>\n</html>\n')
-    out = i18n.head_icons((h + body + foot).replace("%SITE%", SITE).replace("</head>", i18n.ANALYTICS + "</head>", 1))
+    out = i18n.head_icons((h + body + foot).replace("%SITE%", SITE).replace("</head>", i18n.ANALYTICS + ads.verify() + "</head>", 1))
     (ROOT / name).mkdir(exist_ok=True)
     (ROOT / name / "index.html").write_text(out, encoding="utf-8")
     print(f"wrote {name}/index.html")
@@ -231,6 +232,10 @@ def _llms():
     return "\n".join(out) + "\n"
 (ROOT / "llms.txt").write_text(_llms(), encoding="utf-8")
 (ROOT / "robots.txt").write_text(robots.render(SITE), encoding="utf-8")  # the policy: tools/robots.py
+# ads.txt (IAB): Google may sell this site's ad space (tools/ads.py); live before any ad shows
+if ads.ads_txt(): (ROOT / "ads.txt").write_text(ads.ads_txt(), encoding="utf-8")
+else: (ROOT / "ads.txt").unlink(missing_ok=True)
+print("ads: " + (f"on, ad unit {ads.slot()}" if ads.enabled() else "dormant (no NEXT_PUBLIC_ADSENSE_SLOT): verification meta and ads.txt only"))
 print(f"wrote sitemap.xml ({len(rows)} pages) and robots.txt")
 
 # 4. redirects from the old addresses. GitHub Pages cannot send a real 301, so each
