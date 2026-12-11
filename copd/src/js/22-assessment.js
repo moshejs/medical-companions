@@ -66,7 +66,7 @@ const AS_TXT={
   abeSub:(n,g)=>`With FEV1 at this level (GOLD ${n}), the combined subgroup is <b>${n}${g}</b>, one of the 12 subgroups 1A–4E [[Cheng2023]].`,
   abeSubNote:'The combined label assumes spirometry has already confirmed COPD (post-bronchodilator ratio below 0.70).',
   abeBad:'Enter whole numbers of 0 or more for the exacerbation counts.',
-  abe26:'GOLD 2026 changed the tool again (exacerbations assessed separately from symptoms, per the ERICA analysis); its exact thresholds were not verified, so they are not applied [[Adesoye2026]].',
+  abe26:'GOLD has changed the tool since 2023. In the GOLD 2027 report, one or more moderate or severe exacerbations in the previous year means group E; with none, symptoms decide between A and B [[GOLD2027]]. This tool still shows the 2023 rules.',
   /* eosinophils */
   eosV:v=>`${v} cells/µL`,
   eosBand:{lo:'Below 100 cells/µL: GOLD 2023 says adding an ICS has little or no effect [[Agusti2023]].',

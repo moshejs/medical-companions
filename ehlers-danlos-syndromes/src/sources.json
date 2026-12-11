@@ -1247,6 +1247,16 @@
   "validated": "Europe PMC"
  },
  {
+  "key": "Demirdas2026",
+  "text": "Demirdas S, Byers PH, van Dijk F, Malfait F. COL1A2-Related (Cardiac-Valvular) Ehlers-Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-07). PMID 43149503; doi:10.1002/ajmg.c.70036.",
+  "link": "https://doi.org/10.1002/ajmg.c.70036",
+  "areas": [
+   "B"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Demmler2019",
   "text": "Demmler JC, Atkinson MD, Reinhold EJ, Choy E, Lyons RA, Brophy ST. Diagnosed prevalence of Ehlers-Danlos syndrome and hypermobility spectrum disorder in Wales, UK: a national electronic cohort study and case-control comparison. BMJ Open. 2019;9(11):e031365. PMID 31685485; PMCID PMC6858200; doi:10.1136/bmjopen-2019-031365.",
   "link": "https://doi.org/10.1136/bmjopen-2019-031365",
@@ -2513,6 +2523,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "KapfererSeebacher2026",
+  "text": "Kapferer-Seebacher I, van Dijk FS, Byers PH, Zschocke J. C1R- or C1S-Related Periodontal Ehlers-Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-07). PMID 43149512; doi:10.1002/ajmg.c.70043.",
+  "link": "https://doi.org/10.1002/ajmg.c.70043",
+  "areas": [
+   "B"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "KapfererSeebacherGR-pEDS",
   "text": "Kapferer-Seebacher I, van Dijk FS, Zschocke J. Periodontal Ehlers-Danlos Syndrome. In: Adam MP, et al., editors. GeneReviews®. Seattle (WA): University of Washington, Seattle; 1993-. NBK572429; last revision 2021-07-29. PMID 34324282.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/34324282/",
@@ -3094,6 +3114,16 @@
   "link": "https://doi.org/10.1002/ajmg.c.70042",
   "areas": [
    "A"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Malfait2026AEBP1",
+  "text": "Malfait F, van Dijk F, Demirdas S, Ghali N, Syx D. AEBP1-Related Ehlers-Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-09). PMID 43161579; doi:10.1002/ajmg.c.70030.",
+  "link": "https://doi.org/10.1002/ajmg.c.70030",
+  "areas": [
+   "B"
   ],
   "unverified": false,
   "validated": "PubMed"

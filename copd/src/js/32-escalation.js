@@ -82,7 +82,7 @@ const ESC_Q={
  exDual:{nx:'Escalate to LABA + LAMA + ICS',k:'yes',q:`Exacerbations on LABA + LAMA: GOLD recommends escalating to LABA + LAMA + ICS when blood eosinophils are ≥100 cells/μl [[Agusti2023]].`},
  exAdd:{nx:'Roflumilast or a macrolide may be considered',k:'maybe',q:`Exacerbations despite triple therapy, or with eosinophils &lt;100 cells/µL: adding roflumilast (especially with chronic bronchitis and an FEV1 &lt; 50% predicted) or a macrolide (especially in people who do not currently smoke) may be considered [[Agusti2023]].`}
 };
-const ESC_BIO=`Since GOLD 2023 was written, the FDA approved dupilumab (2024-09-27) and mepolizumab (2025-05-22) as add-on maintenance treatment for adults with inadequately controlled COPD and an eosinophilic phenotype [[FDA-Dupixent,FDA-Nucala]]. Later GOLD reports are not quoted in this guide.`;
+const ESC_BIO=`Since GOLD 2023 was written, the FDA approved dupilumab (2024-09-27) and mepolizumab (2025-05-22) as add-on maintenance treatment for adults with inadequately controlled COPD and an eosinophilic phenotype [[FDA-Dupixent,FDA-Nucala]]. The GOLD 2027 report adds a biologic step to its follow-up flow: for people on triple therapy who still have two moderate or one severe exacerbation and have blood eosinophils of 300 cells/µL or more, it suggests considering dupilumab (if they have chronic bronchitis) or mepolizumab [[GOLD2027]].`;
 function escRule(tr,tx,eo){if(tx==='lics')return ESC_Q.lics;
   if(tr==='dysp')return tx==='mono'?ESC_Q.dyspMono:tx==='dual'?ESC_Q.dyspDual:ESC_Q.dyspTri;
   if(tx==='mono')return eo==='hi'?ESC_Q.exMonoHi:ESC_Q.exMono;

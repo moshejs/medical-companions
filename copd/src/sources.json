@@ -1658,6 +1658,17 @@
   "validated": "PubMed"
  },
  {
+  "key": "GOLD2027",
+  "text": "Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease (2027 Report). GOLD; 2026 (report file version 1.1, dated 20 November 2026 in its file name). https://goldcopd.org/2027-gold-report-and-pocket-guide/. Not indexed in PubMed; report PDF read on goldcopd.org (combined initial assessment, imaging, Figures 3.8 and 3.9, initial and follow-up pharmacological management).",
+  "link": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+  "areas": [
+   "C",
+   "D"
+  ],
+  "unverified": false,
+  "validated": "goldcopd.org"
+ },
+ {
   "key": "Gonzalez2018",
   "text": "González G, Ash SY, Vegas-Sánchez-Ferrero G, Onieva Onieva J, Rahaghi FN, Ross JC, et al. Disease Staging and Prognosis in Smokers Using Deep Learning in Chest Computed Tomography. Am J Respir Crit Care Med. 2018;197(2):193-203. PMID 28892454; PMCID PMC5768902; doi:10.1164/rccm.201705-0860OC.",
   "link": "https://doi.org/10.1164/rccm.201705-0860oc",

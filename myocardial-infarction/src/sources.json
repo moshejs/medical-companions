@@ -220,6 +220,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Beatty2026",
+  "text": "Beatty AL, Golbus JR, Beckie TM, Brown TM, Keteyian SJ, Khadanga S, et al. Virtual, Remote, and Hybrid Cardiac Rehabilitation: A Scientific Statement From the American Heart Association. Circulation. 2026 (online ahead of print 2026-11-30). PMID 43109217; doi:10.1161/CIR.0000000000001494. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.1161/cir.0000000000001494",
+  "areas": [
+   "H"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Bellamy2007",
   "text": "Bellamy L, Casas JP, Hingorani AD, Williams DJ. Pre-eclampsia and risk of cardiovascular disease and cancer in later life: systematic review and meta-analysis. BMJ. 2007;335(7627):974. PMID 17975258; PMCID PMC2072042; doi:10.1136/bmj.39335.385301.BE.",
   "link": "https://doi.org/10.1136/bmj.39335.385301.be",
@@ -2356,6 +2366,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Khera2026ACC",
+  "text": "Khera A, Johnson HM, Shaw LJ, Menon V, Sharma G, Alexander KP, et al. 2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 2026 (online ahead of print 2026-12-10). PMID 43165698; doi:10.1161/CIR.0000000000001498. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.1161/cir.0000000000001498",
+  "areas": [
+   "B"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Killip1967CCU",
   "text": "Killip T 3rd, Kimball JT. Treatment of myocardial infarction in a coronary care unit. A two year experience with 250 patients. Am J Cardiol. 1967;20(4):457-64. PMID 6059183; doi:10.1016/0002-9149(67)90023-9.",
   "link": "https://doi.org/10.1016/0002-9149(67)90023-9",
@@ -3112,6 +3132,16 @@
   "link": "https://doi.org/10.1161/jaha.121.022866",
   "areas": [
    "C"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Mills2026UDMI5",
+  "text": "Mills NL, Newby LK, Zaman S, Almahmeed WA, Bucciarelli-Ducci C, Colvin MM, et al. Fifth Universal Definition of Myocardial Infarction (2026). Eur Heart J. 2026;47(40):5911-5958. PMID 42661425; doi:10.1093/eurheartj/ehag101. Co-published in J Am Coll Cardiol 2026;88(11):1314-1368 (PMID 42663357), Circulation (PMID 42661421) and Glob Heart 2026;21(1):64 (PMID 42666939; PMCID PMC13523810; doi:10.5334/gh.1578). Read in full from the open-access Global Heart version; a correction to the Eur Heart J version (PMID 42905436) was not read.",
+  "link": "https://doi.org/10.1093/eurheartj/ehag101",
+  "areas": [
+   "A"
   ],
   "unverified": false,
   "validated": "PubMed"

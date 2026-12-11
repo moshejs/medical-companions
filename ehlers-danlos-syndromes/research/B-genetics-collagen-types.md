@@ -213,12 +213,14 @@ Access notes:
   - variants were found in 17 families: C1R in 15 and C1S in 2
   - the variants caused the proteins to be retained inside the cell, with mild ER enlargement
 - Since the 1970s, 148 people with pEDS have been reported [[KapfererSeebacherGR-pEDS]].
+- Update 2026-12-11: the 2026 type review counts almost 200 individuals with a molecularly confirmed diagnosis in the literature and says the true prevalence is not known [[KapfererSeebacher2026]].
 - A generalised lack of attached gingiva is pathognomonic. In children of affected parents, it was present in all 12 who carried the familial variant and in none of the 7 who did not. Only 2 of the 12 affected children met the full clinical criteria [[KapfererSeebacher2021]].
 - Periodontitis starts young, and on average all teeth are lost by about age 20 [[vanDijk2024]].
 
 ### types · Cardiac-valvular EDS (cvEDS)
 - cvEDS is autosomal recessive. Biallelic COL1A2 variants trigger nonsense-mediated mRNA decay, so no proα2(I) chains are made. Surprisingly, this causes heart valve disease without bone involvement [[Schwarze2004]].
 - Five molecularly confirmed patients had been reported when two sisters were added in 2019. The disease first affects the mitral valve [[Guarnieri2019]].
+- Update 2026-12-11: the 2026 type review counts 8 molecularly defined individuals from 7 families and estimates the frequency at fewer than 1 in 1,000,000 [[Demirdas2026]].
 
 ### types · Classical-like EDS type 1 (TNXB)
 - Tenascin-X was absent from the serum of 5 of 151 people with EDS and present in all controls. All five had hypermobile joints, hyperelastic skin and easy bruising without atrophic scars, and all had TNXB variants consistent with recessive inheritance [[Schalkwijk2001]].
@@ -232,6 +234,7 @@ Access notes:
 
 ### types · Classical-like EDS type 2 (AEBP1), added after 2017
 - AEBP1-related EDS was described in 2018 in four individuals from three families with biallelic variants. Features were joint laxity, hyperextensible skin, poor wound healing and osteoporosis [[Blackburn2018]].
+- Update 2026-12-11: the 2026 type review, which names the condition AEBP1-related EDS, counts 16 genetically confirmed individuals from 14 families [[Malfait2026AEBP1]].
 - Across 11 reported individuals [[Angwin2023]]:
   - hypermobility: 11/11
   - skin hyperextensibility: 11/11
@@ -422,6 +425,9 @@ Access notes:
 - reported_individuals | mEDS | 25 | people (16 families) | [[vanDijk2024]]
 - reported_individuals | cvEDS | 7 | people | [[Guarnieri2019]]
 - reported_individuals | AEBP1-clEDS | 11 | people | [[Angwin2023]]
+- reported_individuals | pEDS (2026 review) | almost 200 | people, molecularly confirmed | [[KapfererSeebacher2026]]
+- reported_individuals | cvEDS (2026 review) | 8 | people (7 families) | [[Demirdas2026]]
+- reported_individuals | AEBP1-related EDS (2026 review) | 16 | people (14 families) | [[Malfait2026AEBP1]]
 - AEBP1_features | hypermobility | 100 | % (11/11) | [[Angwin2023]]
 - AEBP1_features | atrophic_scarring | 82 | % (9/11) | [[Angwin2023]]
 - AEBP1_features | hair_loss | 55 | % (6/11) | [[Angwin2023]]
@@ -545,6 +551,9 @@ Access notes:
 - [DietzGR-Marfan] Dietz H. FBN1-Related Marfan Syndrome. In: Adam MP, et al., editors. GeneReviews®. Seattle (WA): University of Washington, Seattle; 1993-. NBK1335; last revision 2022-02-17. PMID 20301510. (validated: PubMed)
 - [HakimGR-hEDS] Hakim A. Hypermobile Ehlers-Danlos Syndrome. In: Adam MP, et al., editors. GeneReviews®. Seattle (WA): University of Washington, Seattle; 1993-. NBK1279; last revision 2024-02-22. PMID 20301456. (validated: PubMed)
 - [Yang2022] Yang F, Yang RJ, Li Q, Zhang J, Meng YX, Liu XJ, et al. Whole-exome sequencing facilitates the differential diagnosis of Ehlers-Danlos syndrome (EDS). Mol Genet Genomic Med. 2022;10(3):e1885. PMID 35119775; PMCID PMC8922958; doi:10.1002/mgg3.1885. (validated: PubMed)
+- [Demirdas2026] Demirdas S, Byers PH, van Dijk F, Malfait F. COL1A2-Related (Cardiac-Valvular) Ehlers-Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-07). PMID 43149503; doi:10.1002/ajmg.c.70036. (validated: PubMed)
+- [Malfait2026AEBP1] Malfait F, van Dijk F, Demirdas S, Ghali N, Syx D. AEBP1-Related Ehlers-Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-09). PMID 43161579; doi:10.1002/ajmg.c.70030. (validated: PubMed)
+- [KapfererSeebacher2026] Kapferer-Seebacher I, van Dijk FS, Byers PH, Zschocke J. C1R- or C1S-Related Periodontal Ehlers-Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-07). PMID 43149512; doi:10.1002/ajmg.c.70043. (validated: PubMed)
 
 ## Provenance
 - Every source above was checked against its PubMed record through the E-utilities esummary endpoint on 2026-10-25: authors, title, journal, year, volume/issue/pages, PMID, PMCID and DOI in each line come from that record. Searches were run through Europe PMC (because PubMed's shared rate limit was being hit by parallel passes), and every PMID was then confirmed in PubMed.

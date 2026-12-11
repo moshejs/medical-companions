@@ -3639,6 +3639,16 @@
   ]
  },
  {
+  "key": "Morrison2026RAPID",
+  "text": "Morrison AP, Pyle M, Heap C, Loftus L, Glen C, Freeman D, et al. Brief and remotely delivered psychosocial interventions for people with serious mental health problems and a recent suicidal crisis in the UK (RAPID trial): an adaptive, multi-arm, multi-stage, randomised controlled trial. Lancet Psychiatry. 2026 (online first, 2 Dec 2026). PMID 43126172; doi:10.1016/S2215-0366(26)00335-4.",
+  "link": "https://doi.org/10.1016/s2215-0366(26)00335-4",
+  "areas": [
+   "G"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Morriss2016PARADES",
   "text": "Morriss R, Lobban F, Riste L, Davies L, Holland F, Long R, et al. Clinical effectiveness and acceptability of structured group psychoeducation versus optimised unstructured peer support for patients with remitted bipolar disorder (PARADES): a pragmatic, multicentre, observer-blind, randomised controlled superiority trial. Lancet Psychiatry. 2016;3(11):1029-1038. PMID 27688021; doi:10.1016/S2215-0366(16)30302-9.",
   "link": "https://doi.org/10.1016/s2215-0366(16)30302-9",
@@ -4942,6 +4952,16 @@
   "link": "https://doi.org/10.1176/appi.ajp.2013.12121500",
   "areas": [
    "B"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Tennant2026",
+  "text": "Tennant M, Douglas K, Barrett E, Frampton C, Balanzá-Martínez V, Del Mar Bonnin C, et al. The Domain-Specific Effects of Lithium on Cognition in Bipolar Disorder: A Meta-Analysis by the ISBD Targeting Cognition Task Force. Bipolar Disord. 2026;28(8):e70206. PMID 43109152; PMCID PMC13817585; doi:10.1111/bdi.70206.",
+  "link": "https://doi.org/10.1111/bdi.70206",
+  "areas": [
+   "E"
   ],
   "unverified": false,
   "validated": "PubMed"
