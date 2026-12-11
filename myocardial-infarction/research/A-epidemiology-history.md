@@ -162,6 +162,13 @@ Access notes:
   - chronic myocardial injury: 14.79%
   - no myocardial injury: 69.58% [[Chuang2021Injury]]
 
+### what · The Fifth Universal Definition (2026)
+- A Fifth Universal Definition was published in August 2026 by a joint ESC/ACC/AHA/WHF task force. The clinical diagnosis still requires evidence of acute myocardial injury plus symptoms or other evidence of acute myocardial ischaemia, imaging evidence of an acute coronary pathology, or new loss of viable myocardium or a new regional wall motion abnormality in an ischaemic pattern [[Mills2026UDMI5]].
+- Acute myocardial injury is a rise and/or fall in cardiac troponin with at least one value above the sex-specific 99th-percentile upper reference limit [[Mills2026UDMI5]].
+- The numbered classification (types 1, 2, 3, 4a to 4c and 5) is replaced by three clinical types. Primary MI covers all acute coronary pathologies: atherothrombosis, spontaneous coronary artery dissection, coronary embolism, vasospasm, and restenosis, stent thrombosis or graft failure more than 30 days after a procedure. Secondary MI is oxygen supply–demand imbalance due to another acute condition, confirmed by obstructive coronary artery disease without acute coronary pathology and/or a new or presumed new regional wall motion abnormality or absence of viable myocardium. Procedure-related MI is a coronary complication within 30 days of a percutaneous or surgical cardiac procedure; its diagnosis does not rely on cardiac biomarker thresholds and uses the same criteria for all cardiac procedures [[Mills2026UDMI5]].
+- The term type 3 MI is removed. MINOCA is redefined as myocardial injury with non-obstructive coronary arteries, a working rather than final diagnosis [[Mills2026UDMI5]].
+- The site's modules (what, ECG, troponin, differential, history, review) still teach the 2018 numbered types; only the definition card in the what module names the 2026 edition (see U-2026-12-11.md).
+
 ### what · How common is type 2 MI?
 - In a Danish cohort of consecutive hospital patients tested for troponin (553 MIs, 2010–2011), 72% of MIs were type 1 and 26% type 2 [[Saaby2013Type2]].
   - 45% of type 2 patients had no significant coronary disease, against 12% of type 1 patients.
@@ -429,6 +436,7 @@ Access notes:
 - What comes after reperfusion? Braunwald proposes a "Phase 4" of protection against reperfusion injury and regenerative therapy (Hypothesis) [[Braunwald2012History]]. Pass F covers the research status.
 
 ## Sources
+- [Mills2026UDMI5] Mills NL, Newby LK, Zaman S, Almahmeed WA, Bucciarelli-Ducci C, Colvin MM, et al. Fifth Universal Definition of Myocardial Infarction (2026). Eur Heart J. 2026;47(40):5911-5958. PMID 42661425; doi:10.1093/eurheartj/ehag101. Co-published in J Am Coll Cardiol 2026;88(11):1314-1368 (PMID 42663357), Circulation (PMID 42661421) and Glob Heart 2026;21(1):64 (PMID 42666939; PMCID PMC13523810; doi:10.5334/gh.1578). Read in full from the open-access Global Heart version; a correction to the Eur Heart J version (PMID 42905436) was not read. (validated: PubMed)
 - [Thygesen2018UDMI4] Thygesen K, Alpert JS, Jaffe AS, Chaitman BR, Bax JJ, Morrow DA, et al. Fourth Universal Definition of Myocardial Infarction (2018). Circulation. 2018;138(20):e618-e651. PMID 30571511; doi:10.1161/CIR.0000000000000617. Co-published in J Am Coll Cardiol 2018;72(18):2231-2264 (PMID 30153967) and Eur Heart J 2019;40(3):237-269 (PMID 30165617). (validated: PubMed)
 - [Domienik2021UDMI4] Domienik-Karłowicz J, Kupczyńska K, Michalski B, Kapłon-Cieślicka A, Darocha S, Dobrowolski P, et al. Fourth universal definition of myocardial infarction. Selected messages from the European Society of Cardiology document and lessons learned from the new guidelines on ST-segment elevation myocardial infarction and non-ST-segment elevation-acute coronary syndrome. Cardiol J. 2021;28(2):195-201. PMID 33843035; PMCID PMC8078947; doi:10.5603/CJ.a2021.0036. (validated: PubMed)
 - [Alpert2000Redefined] Alpert JS, Thygesen K, Antman E, Bassand JP. Myocardial infarction redefined--a consensus document of The Joint European Society of Cardiology/American College of Cardiology Committee for the redefinition of myocardial infarction. J Am Coll Cardiol. 2000;36(3):959-69. PMID 10987628; doi:10.1016/s0735-1097(00)00804-4. (validated: PubMed)
