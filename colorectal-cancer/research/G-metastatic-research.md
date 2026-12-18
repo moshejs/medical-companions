@@ -124,7 +124,7 @@ Access notes:
 - DESTINY-CRC01: trastuzumab deruxtecan gave a 45.3% response rate in HER2-positive refractory mCRC (53 patients). Two of five interstitial lung disease or pneumonitis cases were fatal [[Siena2021]].
 - DESTINY-CRC02: at 5.4 mg/kg, response rate was 37.8% (31/82), and drug-related ILD or pneumonitis occurred in 8% (all grade 1–2). The authors chose 5.4 mg/kg as the optimal dose [[Raghav2024]].
 - Enhertu US label: tumour-agnostic accelerated approval for unresectable or metastatic HER2-positive (IHC 3+) solid tumours after prior systemic treatment. Boxed warning covers interstitial lung disease and embryo-fetal toxicity [[FDA-Enhertu]].
-- MOUNTAINEER-03 (NCT05253651) is a recruiting phase 3 trial of first-line tucatinib plus trastuzumab plus mFOLFOX6, estimated n=400 [[NCT05253651]].
+- MOUNTAINEER-03 (NCT05253651) is a phase 3 trial of first-line tucatinib plus trastuzumab plus mFOLFOX6; it has finished enrolling (active, not recruiting; 325 enrolled) and has no results posted [[NCT05253651]].
 
 ### biomarkers · KRAS G12C
 - In a US cohort of 1347 colorectal carcinomas, KRAS G12C (c.34G>T) occurred in 3.2% and other KRAS mutations in 35%. KRAS G12C was linked to higher CRC-specific mortality than KRAS wild-type (HR 1.82) [[Ugai2024]].
@@ -435,7 +435,7 @@ Access notes:
 - [FDA-Vitrakvi] Bayer HealthCare. VITRAKVI (larotrectinib) prescribing information, NDA210861/NDA211710, effective 2026-05-22, set id 0c8ca614-58b2-4aa4-83d3-0387a8f782fd. (validated: openFDA)
 - [FDA-Enhertu] Daiichi Sankyo. ENHERTU (fam-trastuzumab deruxtecan-nxki) prescribing information, BLA761139, effective 2026-05-15, set id 7e67e73e-ddf4-4e4d-8b50-09d7514910b6. (validated: openFDA)
 - [FDA-DrugsAtFDA] US Food and Drug Administration. Drugs@FDA submission records via openFDA drugsfda endpoint: Braftovi NDA210496 SUPPL-17 efficacy (priority) 2024-12-20; Fruzaqla NDA217564 ORIG 2023-11-08; Krazati NDA216340 SUPPL-5 efficacy 2024-06-21; Tukysa NDA213411 SUPPL-4 efficacy 2023-01-19; Lumakras NDA214665 SUPPL-9 efficacy 2025-01-16; Opdivo BLA125554 SUPPL-132 and Yervoy BLA125377 SUPPL-135 efficacy (priority) 2025-04-08; Keytruda BLA125514 efficacy supplements June 2020 incl. 2020-06-29 (accessed 2026-10-25). (validated: openFDA)
-- [NCT05253651] MOUNTAINEER-03: Tucatinib with trastuzumab and mFOLFOX6 versus standard of care in first-line HER2+ metastatic colorectal cancer. Phase 3, recruiting, estimated enrollment 400. ClinicalTrials.gov NCT05253651 (accessed 2026-10-25). (validated: ClinicalTrials.gov)
+- [NCT05253651] MOUNTAINEER-03: Tucatinib with trastuzumab and mFOLFOX6 versus standard of care in first-line HER2+ metastatic colorectal cancer. Phase 3, active, not recruiting, enrollment 325 (actual). ClinicalTrials.gov NCT05253651 (accessed 2026-12-18). (validated: ClinicalTrials.gov)
 - [NCT02804815] Add-Aspirin: aspirin after primary therapy in common non-metastatic solid tumours. Phase 3, active not recruiting, estimated enrollment 11,000. ClinicalTrials.gov NCT02804815 (accessed 2026-10-25). (validated: ClinicalTrials.gov)
 - [NCT05174169] CIRCULATE-US: Colon adjuvant chemotherapy based on evaluation of residual disease. Phase 2/3, recruiting, estimated enrollment 1912. ClinicalTrials.gov NCT05174169 (accessed 2026-10-25). (validated: ClinicalTrials.gov)
 - [NCT05379985] Study of RMC-6236 in patients with advanced solid tumors harboring specific mutations in RAS. Phase 1/2, recruiting, estimated enrollment 754. ClinicalTrials.gov NCT05379985 (accessed 2026-10-25). (validated: ClinicalTrials.gov)
