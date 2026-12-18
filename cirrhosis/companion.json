@@ -1,0 +1,24 @@
+{
+  "order": 17,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "Cirrhosis Companion"
+  },
+  "published": "2026-11-04",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "cir",
+    "condition": "Cirrhosis",
+    "light": "--cir:#0b5670; --cir-soft:#d8e8ed; --cir-lobe:#f4ead9; --cir-node:#b98a2e;",
+    "dark": "--cir:#6cc3dc; --cir-soft:#0f303b; --cir-lobe:#0c1a20; --cir-node:#e0b35a;"
+  }
+}

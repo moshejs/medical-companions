@@ -1,0 +1,24 @@
+{
+  "order": 10,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "TB Companion"
+  },
+  "published": "2026-10-30",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "tb",
+    "condition": "Tuberculosis",
+    "light": "--tb:#a4441f; --tb-soft:#f7e2d8; --lung:#fde9df; --bac:#b0186a;",
+    "dark": "--tb:#f0956a; --tb-soft:#40241a; --lung:#fde9df; --bac:#e24a9e;"
+  }
+}

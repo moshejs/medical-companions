@@ -1,0 +1,35 @@
+{
+  "order": 1,
+  "langs": [
+    "en",
+    "he"
+  ],
+  "name": {
+    "en": "Alzheimer's Companion",
+    "he": "מלווה אלצהיימר"
+  },
+  "old": "https://moshejs.github.io/alzheimers-companion",
+  "published": "2026-10-18",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    },
+    "he": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "indexed_without_review": [
+    "he"
+  ],
+  "hub": {
+    "shelf": "brain",
+    "class": "alz",
+    "condition": "Alzheimer's disease",
+    "light": "--alz:#2f6b4f; --alz-soft:#dcebe2; --amber:#905a0c; --rose:#ad3861;",
+    "dark": "--alz:#6cc59a; --alz-soft:#1d3329; --amber:#e7b04a; --rose:#f07fa6;"
+  }
+}

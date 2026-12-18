@@ -1,0 +1,14 @@
+{
+ "family": "Frank Ruhl Libre",
+ "fallback": {
+  "local": [
+   "Times New Roman",
+   "Liberation Serif",
+   "Tinos"
+  ],
+  "size": "108.97%",
+  "ascent": "87.82%",
+  "descent": "30.65%",
+  "gap": "0.00%"
+ }
+}

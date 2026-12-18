@@ -1,0 +1,14 @@
+{
+ "family": "Courier Prime",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "99.92%",
+  "ascent": "78.19%",
+  "descent": "34.21%",
+  "gap": "0.00%"
+ }
+}

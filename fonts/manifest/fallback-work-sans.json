@@ -1,0 +1,14 @@
+{
+ "family": "Work Sans",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "113.13%",
+  "ascent": "82.20%",
+  "descent": "21.48%",
+  "gap": "0.00%"
+ }
+}

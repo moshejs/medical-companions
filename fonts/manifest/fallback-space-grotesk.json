@@ -1,0 +1,14 @@
+{
+ "family": "Space Grotesk",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "111.34%",
+  "ascent": "88.38%",
+  "descent": "26.23%",
+  "gap": "0.00%"
+ }
+}

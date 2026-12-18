@@ -1,0 +1,14 @@
+{
+ "family": "Plus Jakarta Sans",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "106.04%",
+  "ascent": "97.89%",
+  "descent": "20.94%",
+  "gap": "0.00%"
+ }
+}

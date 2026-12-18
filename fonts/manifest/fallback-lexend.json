@@ -1,0 +1,14 @@
+{
+ "family": "Lexend",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "110.82%",
+  "ascent": "90.24%",
+  "descent": "22.56%",
+  "gap": "0.00%"
+ }
+}

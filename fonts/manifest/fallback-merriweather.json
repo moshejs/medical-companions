@@ -1,0 +1,14 @@
+{
+ "family": "Merriweather",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "107.33%",
+  "ascent": "91.68%",
+  "descent": "25.43%",
+  "gap": "0.00%"
+ }
+}

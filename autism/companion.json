@@ -1,0 +1,24 @@
+{
+  "order": 13,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "Autism Companion"
+  },
+  "published": "2026-11-02",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "aut",
+    "condition": "Autism spectrum disorder",
+    "light": "--aut:#2e4257; --aut-soft:#dfe6ee; --aut-line:#e9b949;",
+    "dark": "--aut:#a9c1db; --aut-soft:#1f2b38; --aut-line:#8a5b00;"
+  }
+}

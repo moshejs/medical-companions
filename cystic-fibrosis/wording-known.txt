@@ -1,0 +1,7 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q Two people with CF can share a bay if both are well
+Q Woe to the child who tastes salty from a kiss on the brow
+P src/sections/33-monitoring.html 1
+P src/sections/43-clearance.html 1
+P src/sections/53-pregnancy.html 1
+P src/sections/62-review.html 1

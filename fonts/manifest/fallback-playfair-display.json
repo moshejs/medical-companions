@@ -1,0 +1,14 @@
+{
+ "family": "Playfair Display",
+ "fallback": {
+  "local": [
+   "Times New Roman",
+   "Liberation Serif",
+   "Tinos"
+  ],
+  "size": "112.63%",
+  "ascent": "96.07%",
+  "descent": "22.29%",
+  "gap": "0.00%"
+ }
+}

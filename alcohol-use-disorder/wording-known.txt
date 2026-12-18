@@ -1,0 +1,8 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+P src/js/33-detox.js 4
+P src/js/55-nursing.js 1
+P src/js/62-review.js 1
+P src/sections/34-wernicke.html 1
+P src/sections/41-medicines.html 1
+P src/sections/54-pregnancy.html 1
+P src/sections/62-review.html 1
