@@ -509,6 +509,15 @@
   "unverified": false
  },
  {
+  "key": "Breiner2026",
+  "text": "Breiner A, Matic A, Talarico R, Katzberg HD, Bourque PR, Pringle E, et al. Pregnancy, Peripartum, and Neonatal Outcomes in Women With Myasthenia Gravis. JAMA Netw Open. 2026;9(12):e2648078. PMID 43159086. doi:10.1001/jamanetworkopen.2026.48078. PMC13853348. (validated: PubMed) (full text read)",
+  "link": "https://doi.org/10.1001/jamanetworkopen.2026.48078",
+  "areas": [
+   "H"
+  ],
+  "unverified": false
+ },
+ {
   "key": "BreyerPfaff1985",
   "text": "Breyer-Pfaff U, Maier U, Brinkmann AM, Schumm F. Pyridostigmine kinetics in healthy subjects and patients with myasthenia gravis. Clin Pharmacol Ther. 1985;37(5):495-501. PMID 3987173. doi:10.1038/clpt.1985.78. (validated: PubMed)",
   "link": "https://doi.org/10.1038/clpt.1985.78",
@@ -1856,6 +1865,15 @@
   "link": "https://doi.org/10.1196/annals.1405.027",
   "areas": [
    "B"
+  ],
+  "unverified": false
+ },
+ {
+  "key": "Gold2026",
+  "text": "Gold R, Jensen LT, Fugger L. CAR T-cell trials paused after three deaths. Lancet Neurol. 2026;25(12):1065-1066. PMID 43051180. doi:10.1016/S1474-4422(26)00392-3. (validated: PubMed) (correspondence; full text read)",
+  "link": "https://doi.org/10.1016/s1474-4422(26)00392-3",
+  "areas": [
+   "I"
   ],
   "unverified": false
  },
