@@ -202,10 +202,12 @@ Access notes:
   - the characteristic craniofacial, skeletal, skin and eye features were present in over 90%
   - median age at the first dislocation, and at the first large subcutaneous haematoma, was 6 years
   - nine patients had died, at a median age of 12 years
+- Update 2026-12-18: the 2026 type reviews count 72 reported patients from 53 families with CHST14-related mcEDS, with an estimated prevalence of 1 in 2,000,000 based on recurrent variants in Japan [[Kosho2026CHST14]], and 15 reported patients from nine families with DSE-related mcEDS [[Kosho2026DSE]].
 
 ### types · Myopathic EDS (mEDS)
 - mEDS is caused by COL12A1 variants. Both a recessive loss-of-function variant and a de novo dominant variant were found in the first families [[Zou2014COL12A1]].
 - Twenty-five individuals from 16 families had been reported by 2024, with recessive inheritance in two families. Congenital hypotonia improves with age [[vanDijk2024]].
+- Update 2026-12-18: the 2026 review, written after the revised classification excluded this condition from EDS, counts approximately 51 affected individuals from 36 families, with both dominant and recessive inheritance, and classes COL12A1-related disorders as extracellular matrix-associated muscular dystrophies [[Malfait2026COL12A1]].
 
 ### types · Periodontal EDS (pEDS)
 - pEDS is autosomal dominant and caused by heterozygous gain-of-function variants in C1R or C1S, which encode subunits of the first complement component [[KapfererSeebacherGR-pEDS]].
@@ -428,6 +430,9 @@ Access notes:
 - reported_individuals | pEDS (2026 review) | almost 200 | people, molecularly confirmed | [[KapfererSeebacher2026]]
 - reported_individuals | cvEDS (2026 review) | 8 | people (7 families) | [[Demirdas2026]]
 - reported_individuals | AEBP1-related EDS (2026 review) | 16 | people (14 families) | [[Malfait2026AEBP1]]
+- reported_individuals | mcEDS-CHST14 (2026 review) | 72 | people (53 families) | [[Kosho2026CHST14]]
+- reported_individuals | mcEDS-DSE (2026 review) | 15 | people (9 families) | [[Kosho2026DSE]]
+- reported_individuals | COL12A1-related disorders (2026 review) | 51 | people, approximate (36 families) | [[Malfait2026COL12A1]]
 - AEBP1_features | hypermobility | 100 | % (11/11) | [[Angwin2023]]
 - AEBP1_features | atrophic_scarring | 82 | % (9/11) | [[Angwin2023]]
 - AEBP1_features | hair_loss | 55 | % (6/11) | [[Angwin2023]]
@@ -554,6 +559,9 @@ Access notes:
 - [Demirdas2026] Demirdas S, Byers PH, van Dijk F, Malfait F. COL1A2-Related (Cardiac-Valvular) Ehlers-Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-07). PMID 43149503; doi:10.1002/ajmg.c.70036. (validated: PubMed)
 - [Malfait2026AEBP1] Malfait F, van Dijk F, Demirdas S, Ghali N, Syx D. AEBP1-Related Ehlers-Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-09). PMID 43161579; doi:10.1002/ajmg.c.70030. (validated: PubMed)
 - [KapfererSeebacher2026] Kapferer-Seebacher I, van Dijk FS, Byers PH, Zschocke J. C1R- or C1S-Related Periodontal Ehlers-Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-07). PMID 43149512; doi:10.1002/ajmg.c.70043. (validated: PubMed)
+- [Kosho2026CHST14] Kosho T, Yamaguchi T, Bui C, Mendoza-Londono R, Malfait F. CHST14-Related Musculocontractural Ehlers-Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-10). PMID 43167537; doi:10.1002/ajmg.c.70053. (validated: PubMed)
+- [Kosho2026DSE] Kosho T, Yamaguchi T, Bui C, Mendoza-Londono R, Malfait F. DSE-Related Musculocontractural Ehlers Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-10). PMID 43167550; doi:10.1002/ajmg.c.70051. (validated: PubMed)
+- [Malfait2026COL12A1] Malfait F, van Dijk F, Syx D. COL12A1-Related Disorders. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-10). PMID 43167539; doi:10.1002/ajmg.c.70038. (validated: PubMed)
 
 ## Provenance
 - Every source above was checked against its PubMed record through the E-utilities esummary endpoint on 2026-10-25: authors, title, journal, year, volume/issue/pages, PMID, PMCID and DOI in each line come from that record. Searches were run through Europe PMC (because PubMed's shared rate limit was being hit by parallel passes), and every PMID was then confirmed in PubMed.
