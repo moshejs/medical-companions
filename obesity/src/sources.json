@@ -533,7 +533,7 @@
  },
  {
   "key": "Bozkurt2026SYNCHRONIZECVOT",
-  "text": "Bozkurt B, le Roux CW, Wharton S, Butt JH, Startseva E, Sumin M, et al. Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial. Lancet. 2026 (online ahead of print). PMID 43003106; doi:10.1016/S0140-6736(26)02140-9.",
+  "text": "Bozkurt B, le Roux CW, Wharton S, Butt JH, Startseva E, Sumin M, et al. Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial. Lancet. 2026;408(10572):2525-2539. PMID 43003106; doi:10.1016/S0140-6736(26)02140-9. Erratum in: Lancet. 2026;408(10572):2524 (PMID 43166515; the placebo-group hypoglycaemia count, corrected to 55 [3.0%]).",
   "link": "https://doi.org/10.1016/s0140-6736(26)02140-9",
   "areas": [
    "I"
@@ -1561,7 +1561,7 @@
  },
  {
   "key": "FDA-Zepbound",
-  "text": "Eli Lilly and Company. ZEPBOUND (tirzepatide) injection. US prescribing information. openFDA drug label set_id 487cd7e7-434c-4925-99fa-aa80b1cc776b, effective 2026-08-28; NDA217806. Sections 1, 2, 5, 6, 7, 8, 12 and boxed warning read.",
+  "text": "Eli Lilly and Company. ZEPBOUND (tirzepatide) injection. US prescribing information. openFDA drug label set_id 487cd7e7-434c-4925-99fa-aa80b1cc776b, effective 2026-12-09 (version 43); NDA217806. Sections 1, 2, 5, 6, 7, 8, 12 and boxed warning read; section 5.9 (non-arteritic anterior ischaemic optic neuropathy) added 11/2026 and revised 12/2026, the only change in text since the 2026-08-28 version.",
   "link": "",
   "areas": [
    "A",
@@ -1583,6 +1583,16 @@
   ],
   "unverified": false,
   "validated": "openFDA"
+ },
+ {
+  "key": "FDA2026FoundayoSupp",
+  "text": "US Food and Drug Administration. Supplement approval letter, NDA 220934/S-002 and S-008, FOUNDAYO (orforglipron) tablets, Eli Lilly and Company, 2026-12-11 (Reference ID 5919859), with the approved prescribing information. S-002 adds an indication to improve glycaemic control in adults with type 2 diabetes; S-008 adds the non-arteritic anterior ischaemic optic neuropathy warning (section 5.9). https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s002lbl.pdf Letter read in full; label highlights, sections 1, 2.1, 5.9 and 12.3 read 2026-12-18.",
+  "link": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s002lbl.pdf",
+  "areas": [
+   "F"
+  ],
+  "unverified": false,
+  "validated": "Drugs@FDA"
  },
  {
   "key": "FDA2026NAION",
@@ -3864,7 +3874,7 @@
  },
  {
   "key": "Mosenzon2026COURAGE",
-  "text": "Mosenzon O, Rosenstock J, Raya JG, Grimsby JS, Calle RA, Cannon K, et al. Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial. Lancet. 2026 (online ahead of print, 11 Nov 2026). PMID 43014326; doi:10.1016/S0140-6736(26)01953-7. Abstract read; full text not accessed.",
+  "text": "Mosenzon O, Rosenstock J, Raya JG, Grimsby JS, Calle RA, Cannon K, et al. Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial. Lancet. 2026;408(10573):2658-2674. PMID 43014326; doi:10.1016/S0140-6736(26)01953-7. Abstract read; full text not accessed.",
   "link": "https://doi.org/10.1016/s0140-6736(26)01953-7",
   "areas": [
    "I"
@@ -6120,7 +6130,7 @@
  },
  {
   "key": "Wharton2026SYNCHRONIZE2",
-  "text": "Wharton S, le Roux CW, Startseva E, Kloer IM, Alhussein A, Hussain SA, et al. Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes. N Engl J Med. 2026 (online ahead of print). PMID 42820639; doi:10.1056/NEJMoa2607219.",
+  "text": "Wharton S, le Roux CW, Startseva E, Kloer IM, Alhussein A, Hussain SA, et al. Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes. N Engl J Med. 2026;395(22):2225-2239. PMID 42820639; doi:10.1056/NEJMoa2607219.",
   "link": "https://doi.org/10.1056/nejmoa2607219",
   "areas": [
    "I"

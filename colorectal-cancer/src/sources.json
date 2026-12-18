@@ -808,6 +808,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Bugajski2026ESGE",
+  "text": "Bugajski M, Murino A, Denis B, Rimondi A, Bustamante-Balén M, Iacucci M, et al. Performance measures for colonoscopy: a European Society of Gastrointestinal Endoscopy (ESGE) Quality Improvement Initiative - Update 2026. Endoscopy. 2026 (online ahead of print 2026-12-11). PMID 43172656; doi:10.1055/a-3007-8875.",
+  "link": "https://doi.org/10.1055/a-3007-8875",
+  "areas": [
+   "D"
+  ],
+  "unverified": false,
+  "validated": "PubMed, Crossref"
+ },
+ {
   "key": "Buisman2022",
   "text": "Buisman FE, Filipe WF, Galjart B, Grünhagen DJ, Homs MYV, Moelker A, et al. Adjuvant intra-arterial chemotherapy for patients with resected colorectal liver metastases: a systematic review and meta-analysis. HPB (Oxford). 2022;24(3):299-308. PMID 34895829; doi:10.1016/j.hpb.2021.10.014.",
   "link": "https://doi.org/10.1016/j.hpb.2021.10.014",
@@ -4050,7 +4060,7 @@
  },
  {
   "key": "NCT05253651",
-  "text": "MOUNTAINEER-03: Tucatinib with trastuzumab and mFOLFOX6 versus standard of care in first-line HER2+ metastatic colorectal cancer. Phase 3, recruiting, estimated enrollment 400. ClinicalTrials.gov NCT05253651 (accessed 2026-10-25).",
+  "text": "MOUNTAINEER-03: Tucatinib with trastuzumab and mFOLFOX6 versus standard of care in first-line HER2+ metastatic colorectal cancer. Phase 3, active, not recruiting, enrollment 325 (actual). ClinicalTrials.gov NCT05253651 (accessed 2026-12-18).",
   "link": "",
   "areas": [
    "G"

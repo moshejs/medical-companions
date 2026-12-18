@@ -3275,7 +3275,7 @@
  },
  {
   "key": "NCT05856331",
-  "text": "Sanofi. Study of SAR447537 (INBRX-101) Compared to Plasma-derived A1PI Therapy in Adults With AATD Emphysema (ELEVAATE). ClinicalTrials.gov NCT05856331; phase 2; completed 2025-08-06; enrollment 99 actual.",
+  "text": "Sanofi. Study of SAR447537 (INBRX-101) Compared to Plasma-derived A1PI Therapy in Adults With AATD Emphysema (ELEVAATE). ClinicalTrials.gov NCT05856331; phase 2; completed 2025-08-06; enrollment 98 actual; results first posted 2026-12-11.",
   "link": "",
   "areas": [
    "H"
@@ -3480,6 +3480,16 @@
   "link": "https://doi.org/10.1016/s0140-6736(01)07097-0",
   "areas": [
    "E"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Oba2026",
+  "text": "Oba Y, Pathak M, Chandy K, Maduke T, Fakhouri EW, Dias S. Inhaled corticosteroid/long-acting β₂-agonist (ICS/LABA) versus long-acting β₂-agonist/long-acting muscarinic antagonist (LABA/LAMA) and monotherapies for chronic obstructive pulmonary disease (COPD): a systematic review and network meta-analysis. Cochrane Database Syst Rev. 2026;12(12):CD015997. PMID 43203273; PMCID PMC13879729; doi:10.1002/14651858.CD015997.pub2.",
+  "link": "https://doi.org/10.1002/14651858.cd015997.pub2",
+  "areas": [
+   "D"
   ],
   "unverified": false,
   "validated": "PubMed"
