@@ -2957,6 +2957,15 @@
   "unverified": false
  },
  {
+  "key": "Maragakis2026",
+  "text": "Maragakis NJ, Estol CJ, Mandrioli J, Zhang Y, Van Den Berg LH. Efficacy and safety of pegcetacoplan, a complement C3 inhibitor, in adults with amyotrophic lateral sclerosis (MERIDIAN): a randomised, double-blind, placebo-controlled phase 2 clinical trial. Amyotroph Lateral Scler Frontotemporal Degener. 2026 (online ahead of print 14 Dec 2026):1-10. PMID 43183117. doi:10.1080/21678421.2026.2769753. One author is an employee of Apellis, a subsidiary of Biogen. Validated: PubMed|Crossref, 2026-12-18 (abstract only; added by research update U-2026-12-18).",
+  "link": "https://doi.org/10.1080/21678421.2026.2769753",
+  "areas": [
+   "I"
+  ],
+  "unverified": false
+ },
+ {
   "key": "Marin2011",
   "text": "Marin B, Desport JC, Kajeu P, Jesus P, Nicolaud B, Nicol M, et al. Alteration of nutritional status at diagnosis is a prognostic factor for survival of amyotrophic lateral sclerosis patients. J Neurol Neurosurg Psychiatry. 2011;82(6):628-634. PMID 21097551. doi:10.1136/jnnp.2010.211474. (Abstract read)",
   "link": "https://doi.org/10.1136/jnnp.2010.211474",
@@ -3423,6 +3432,15 @@
   "key": "NCT04494256",
   "text": "ClinicalTrials.gov NCT04494256. A Study to Assess the Safety, Tolerability, and Effect on Disease Progression of BIIB105 in Participants With Amyotrophic Lateral Sclerosis (ALS) and Participants With the ALS Ataxin-2 (ATXN2) Genetic Mutation (ALSpire). Status terminated, last update posted 2025-10-09 (record read 20 Oct 2026).",
   "link": "https://clinicaltrials.gov/study/NCT04494256",
+  "areas": [
+   "I"
+  ],
+  "unverified": false
+ },
+ {
+  "key": "NCT04579666",
+  "text": "ClinicalTrials.gov NCT04579666. MERIDIAN: A Study to Evaluate the Efficacy and Safety of Pegcetacoplan in Adults With Amyotrophic Lateral Sclerosis (ALS). Status terminated, last update posted 2025-04-24, results posted 2025-04-24 (record read 18 Dec 2026).",
+  "link": "https://clinicaltrials.gov/study/NCT04579666",
   "areas": [
    "I"
   ],
