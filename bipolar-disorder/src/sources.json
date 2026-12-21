@@ -964,6 +964,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Cotrik2026",
+  "text": "Cotrik E, da Silva AG. Lithium Therapeutic Drug Monitoring during GLP-1-Based Therapy: An Annotation to the 2026 AGNP TDM Guidelines. Pharmacopsychiatry. 2026 (online ahead of print, 8 Dec 2026). PMID 43154175; doi:10.1055/a-3015-8143. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.1055/a-3015-8143",
+  "areas": [
+   "E"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Craddock2013",
   "text": "Craddock N, Sklar P. Genetics of bipolar disorder. Lancet. 2013;381(9878):1654-62. PMID 23663951; doi:10.1016/S0140-6736(13)60855-7.",
   "link": "https://doi.org/10.1016/s0140-6736(13)60855-7",
@@ -1237,6 +1247,16 @@
   ],
   "unverified": false,
   "validated": "PubMed"
+ },
+ {
+  "key": "EMA-PRAC2026Lithium",
+  "text": "European Medicines Agency, Pharmacovigilance Risk Assessment Committee. PRAC recommendations on signals adopted at the 26-29 October 2026 PRAC meeting: lithium and GLP-1 agonists, drug interaction leading to increased lithium levels (EPITT 20275). EMA/PRAC/237906/2026, 23 November 2026. Signal opened at the 8-11 June 2026 meeting (EMA/PRAC/124080/2026, 6 July 2026; minutes EMA/PRAC/186037/2026, 31 August 2026). https://www.ema.europa.eu/en/documents/prac-recommendation/prac-recommendations-signals-adopted-26-29-october-2026-prac-meeting_en.pdf (the three documents read)",
+  "link": "https://www.ema.europa.eu/en/documents/prac-recommendation/prac-recommendations-signals-adopted-26-29-october-2026-prac-meeting_en.pdf",
+  "areas": [
+   "E"
+  ],
+  "unverified": false,
+  "validated": "EMA"
  },
  {
   "key": "Even2010",

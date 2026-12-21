@@ -1710,6 +1710,16 @@
   "validated": "PubMed; NCT01767701 validated: ClinicalTrials.gov"
  },
  {
+  "key": "Gold2026",
+  "text": "Gold R, Jensen LT, Fugger L. CAR T-cell trials paused after three deaths. Lancet Neurol. 2026;25(12):1065-1066. PMID 43051180. doi:10.1016/S1474-4422(26)00392-3. (correspondence; full text read)",
+  "link": "https://doi.org/10.1016/s1474-4422(26)00392-3",
+  "areas": [
+   "G"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Gombolay2025",
   "text": "Gombolay G, Johnson L, King R, Hebert M, Banwell B, Chitnis T, Helme A. Worldwide epidemiology of paediatric multiple sclerosis: data from the Multiple Sclerosis International Federation Atlas of MS, third edition. J Neurol Neurosurg Psychiatry. 2025;96(8):814-820. PMID 39848676. doi:10.1136/jnnp-2024-335175.",
   "link": "https://doi.org/10.1136/jnnp-2024-335175",
@@ -3518,6 +3528,16 @@
   "link": "",
   "areas": [
    "E"
+  ],
+  "unverified": false,
+  "validated": "ClinicalTrials.gov"
+ },
+ {
+  "key": "NCT04458051",
+  "text": "Sanofi. Primary Progressive Multiple Sclerosis (PPMS) Study of Bruton's Tyrosine Kinase (BTK) Inhibitor Tolebrutinib (SAR442168) (PERSEUS). ClinicalTrials.gov NCT04458051; phase 3; completed (primary completion 2025-11-14); enrolment 767; results first posted 2026-12-17 (accessed 2026-12-18).",
+  "link": "",
+  "areas": [
+   "G"
   ],
   "unverified": false,
   "validated": "ClinicalTrials.gov"

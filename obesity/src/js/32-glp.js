@@ -67,11 +67,11 @@ const GL_DOSE=[
    'Because it slows stomach emptying, Zepbound can reduce the effect of oral hormonal contraceptives; the label advises a non-oral method, or adding a barrier method for 4 weeks after starting and after each dose increase. [[FDA-Zepbound]]',
    'In SURMOUNT-1, 5, 10 and 15 mg gave −15.0%, −19.5% and −20.9% vs −3.1% on placebo at 72 weeks (trial averages). [[Jastreboff2022SURMOUNT1]]']},
  {id:'fou',n:'Foundayo',drug:'orforglipron',form:'tab',unit:'mg once daily',xmax:28,
-  steps:[{a:0,b:GL_D30,v:.8},{a:GL_D30,b:2*GL_D30,v:2.5},{a:2*GL_D30,b:28,v:5.5},{a:3*GL_D30,b:28,v:9,o:1},{a:4*GL_D30,b:28,v:14.5,o:1},{a:5*GL_D30,b:28,v:17.2,o:1,m:'maximum'}],
+  steps:[{a:0,b:GL_D30,v:.8},{a:GL_D30,b:28,v:2.5},{a:2*GL_D30,b:28,v:5.5,o:1},{a:3*GL_D30,b:28,v:9,o:1},{a:4*GL_D30,b:28,v:14.5,o:1},{a:5*GL_D30,b:28,v:17.2,o:1,m:'maximum'}],
   k:'Foundayo (orforglipron)',t:'Steps of at least 30 days',
-  li:['The label states 0.8 mg once daily, then 2.5 mg and 5.5 mg, each after at least 30 days, with optional steps to 9, 14.5 and 17.2 mg (the maximum). It can be taken with or without food. [[FDA-Foundayo]]',
+  li:['The label states 0.8 mg once daily, then 2.5 mg after at least 30 days. From there the dose may be raised one level at a time (5.5, 9, 14.5 and 17.2 mg, the maximum), each after at least 30 days, depending on response and tolerability; until December 2026 the label made 5.5 mg a fixed step. It can be taken with or without food. [[FDA-Foundayo,FDA2026FoundayoSupp]]',
    'The trials used an investigational formulation; the label lists the trial arms as "equivalent dosages" of 5.5, 9 and 17.2 mg, so the 36 mg trial arm corresponds to 17.2 mg on the label. [[FDA-Foundayo]]',
-   'Approved by the FDA on 1 April 2026 for adults with obesity, or overweight with at least one weight-related condition. [[FDA-Foundayo]]',
+   'Approved by the FDA on 1 April 2026 for adults with obesity, or overweight with at least one weight-related condition. [[FDA-Foundayo]] On 11 December 2026 the FDA added a second use: improving blood glucose control in adults with type 2 diabetes. [[FDA2026FoundayoSupp]]',
    'In ATTAIN-1, the 36 mg trial dose gave −11.2% vs −2.1% on placebo at 72 weeks (trial averages). [[Wharton2025ATTAIN1]]']}
 ];
 

@@ -408,7 +408,7 @@ Access notes:
 - [FDA-Moxifloxacin] Moxifloxacin hydrochloride tablets. US prescribing information (A-S Medication Solutions). openFDA drug label set_id 02c29e8e-8346-4e28-b7fc-2f4cb61ad37d; effective 2024-09-18. (validated: openFDA)
 - [FDA-Sirturo] SIRTURO (bedaquiline) tablets. US prescribing information (Janssen Products, LP). openFDA drug label set_id 1534c9ae-4948-4cf4-9f66-222a99db6d0e; effective 2025-10-17. (validated: openFDA)
 - [FDA-Pretomanid] Pretomanid tablets. US prescribing information (Viatris Specialty LLC). openFDA drug label set_id f1906fc9-cb3c-4e13-8a4a-da76100c1bf3; effective 2024-11-15. (validated: openFDA)
-- [FDA-Zyvox] ZYVOX (linezolid). US prescribing information (Pharmacia & Upjohn Company LLC). openFDA drug label set_id 3e5e9975-6f36-42e4-ab46-0e75dda83592; effective 2026-07-09. (validated: openFDA)
+- [FDA-Zyvox] ZYVOX (linezolid). US prescribing information (Pharmacia & Upjohn Company LLC). openFDA drug label set_id 3e5e9975-6f36-42e4-ab46-0e75dda83592; effective 2026-11-25. (validated: openFDA)
 
 ## Provenance
 - Validation: all 59 journal sources were checked against PubMed esummary records (authors, title, journal, year, volume, pages, PMID, PMCID, DOI), and abstracts were read through Europe PMC or PubMed efetch. Both WHO guidelines were confirmed as Europe PMC/NCBI Bookshelf records and read in full from the WHO IRIS PDFs. All 9 US labels were retrieved from the openFDA drug label endpoint on 2026-10-25, and the set_ids and effective dates are given.
