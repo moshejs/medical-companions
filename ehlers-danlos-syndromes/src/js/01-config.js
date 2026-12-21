@@ -11,6 +11,7 @@ const MODS=[
  {id:'criteria',t:'The 2017 hEDS criteria',g:2,n:'2.2',d:'Criteria 1, 2 and 3 as a teaching checklist'},
  {id:'hsd',t:'hEDS or HSD?',g:2,n:'2.3',d:'Hypermobility spectrum disorders and how they differ from hEDS'},
  {id:'differential',t:'Look-alikes & red flags',g:2,n:'2.4',d:'Marfan, Loeys-Dietz and other conditions to tell apart'},
+ {id:'hedsreview',t:'Is hEDS still EDS?',g:2,n:'2.5',d:'The December 2026 proposal, its removal, and what is in print'},
  {id:'joints',t:'Joints & dislocations',g:3,n:'3.1',d:'Lax ligaments, unstable joints, subluxations and proprioception'},
  {id:'pain',t:'Pain & fatigue',g:3,n:'3.2',d:'Why pain is so common, how it changes, and fatigue'},
  {id:'skin',t:'Skin, scars & bruising',g:3,n:'3.3',d:'Stretchy, fragile skin and classical EDS'},
