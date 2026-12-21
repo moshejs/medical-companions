@@ -9,6 +9,14 @@
 #m-hedsreview .hr-line time{display:block;font:600 12px var(--mono);color:var(--dx)}
 #m-hedsreview .hr-line b{display:block;margin:3px 0}
 #m-hedsreview .hr-line p{margin:0}
+@media (max-width:640px){
+  #m-hedsreview .tbl table,#m-hedsreview .tbl tbody,#m-hedsreview .tbl tr,#m-hedsreview .tbl th,#m-hedsreview .tbl td{display:block;width:auto;min-width:0}
+  #m-hedsreview .tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #m-hedsreview .tbl tr{padding:8px 0;border-bottom:1px solid var(--line)}
+  #m-hedsreview .tbl tr:last-child{border-bottom:0}
+  #m-hedsreview .tbl tbody th,#m-hedsreview .tbl td{border:0;padding:4px 14px}
+  #m-hedsreview .tbl td:last-child{font-weight:600}
+}
 #m-hedsreview .card>.tag{align-self:flex-start}
 </style>
 <section class="mod" id="m-hedsreview" data-mod="hedsreview" hidden>

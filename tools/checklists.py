@@ -7,7 +7,8 @@ what it does, the criteria year, and its sources as {key: link text}, where a ke
 companion's src/sources.json, so the link is always the one the companion itself uses. "note" is a
 caution shown under the tool, with "note_source" (a source key) or "note_page" and "note_link".
 tools/build_site.py renders it at build time and stops on any problem check() finds.
-"checked" is the day the sources were last looked up; change it only after doing that.
+"checked" is the day every PMID in the list was last looked up in PubMed (title, and no retraction or
+expression of concern); change it only after doing that.
 """
 import datetime, html, json, pathlib, re
 
@@ -80,8 +81,8 @@ def render(data, names):
         out.append("</ul>")
     out.append(f"""
 <h2>What is not listed</h2>
-<p>The guides hold other interactive pages that do not apply a published set of criteria or a score: animations, charts that show how often a screening test is wrong, and pages that explain medicine doses or monitoring. Those stay inside each guide.</p>
+<p>The guides hold many other interactive pages: animations, charts that show how often a screening test is wrong, explainers for a single test result, and pages on medicine doses or monitoring. Those stay inside each guide.</p>
 <p>Several scales are copyrighted. Their pages show topics and points only and link to the official form.</p>
-<p class="updated">Sources last checked against their published records on <time datetime="{data["checked"]}">{day.day} {day:%B %Y}</time>.</p>
+<p class="updated">The journal articles linked here were checked against their PubMed records on <time datetime="{data["checked"]}">{day.day} {day:%B %Y}</time>. Books and reports outside PubMed were not checked again that day.</p>
 """)
     return "\n".join(out)

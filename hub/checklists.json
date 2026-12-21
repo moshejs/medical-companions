@@ -145,6 +145,18 @@
      }
     },
     {
+     "page": "als/breathing",
+     "name": "Breathing support triggers in ALS",
+     "does": "Enter breathing tests and symptoms to see which guidelines' published triggers for discussing a ventilator they meet.",
+     "year": "2009, 2016 and 2020",
+     "sources": {
+      "Miller2009AAN": "Miller and colleagues, 2009",
+      "NICE2016": "National Institute for Health and Care Excellence, 2016",
+      "Shoesmith2020": "Shoesmith and colleagues, 2020"
+     },
+     "note": "The tool compares six documents. The three linked here are the main national guidelines; the page cites the rest."
+    },
+    {
      "page": "myasthenia-gravis/classes",
      "name": "MG-ADL score",
      "does": "Score eight daily activities, from 0 to 24, beside the MGFA classes I to V.",
@@ -190,6 +202,15 @@
      "year": "1989",
      "sources": {
       "Brott1989": "Brott and colleagues, 1989"
+     }
+    },
+    {
+     "page": "stroke/imaging",
+     "name": "ASPECTS",
+     "does": "Mark the brain regions with early changes and take points off a starting score of 10.",
+     "year": "2000",
+     "sources": {
+      "Barber2000": "Barber and colleagues, 2000"
      }
     },
     {
@@ -286,6 +307,24 @@
      "year": "2012",
      "sources": {
       "Steer2012": "Steer and colleagues, 2012"
+     }
+    },
+    {
+     "page": "copd/oxygen",
+     "name": "Home oxygen thresholds in COPD",
+     "does": "Move an oxygen level to see which published eligibility band it falls in.",
+     "year": "2020",
+     "sources": {
+      "Jacobs2020": "Jacobs and colleagues, 2020"
+     }
+    },
+    {
+     "page": "cystic-fibrosis/transplant",
+     "name": "Lung transplant referral thresholds in cystic fibrosis",
+     "does": "Set lung function and other findings to see which published referral statements they match.",
+     "year": "2019",
+     "sources": {
+      "Ramos2019Referral": "Ramos and colleagues, 2019"
      }
     },
     {
@@ -431,6 +470,34 @@
      }
     },
     {
+     "page": "cirrhosis/ascites",
+     "name": "Kidney injury stages in cirrhosis",
+     "does": "Enter two creatinine values to see how the published stages are built.",
+     "year": "2018",
+     "sources": {
+      "EASL2018Decomp": "European Association for the Study of the Liver, 2018"
+     }
+    },
+    {
+     "page": "cirrhosis/encephalopathy",
+     "name": "Animal naming test",
+     "does": "Count the animals named in one minute. The tool uses the raw count, without the published adjustment for age and education.",
+     "year": "2017",
+     "sources": {
+      "Campagna2017ANT": "Campagna and colleagues, 2017"
+     }
+    },
+    {
+     "page": "cirrhosis/nutrition",
+     "name": "Liver Frailty Index bands",
+     "does": "Move a slider to see where a value falls: robust, prefrail or frail.",
+     "year": "2017; bands, 2021",
+     "sources": {
+      "Lai2017LFI": "Lai and colleagues, 2017",
+      "Lai2021AASLD": "Lai and colleagues, 2021"
+     }
+    },
+    {
      "page": "cirrhosis/portal",
      "name": "Baveno VII endoscopy rule",
      "does": "Set liver stiffness and platelets to see which side of the rule they fall on.",
@@ -456,6 +523,16 @@
      "sources": {
       "Carithers1989": "Carithers and colleagues, 1989",
       "Louvet2007Lille": "Louvet and colleagues, 2007"
+     }
+    },
+    {
+     "page": "colorectal-cancer/risk",
+     "name": "Family history and colorectal cancer risk",
+     "does": "Pick a family pattern to see average risks from pooled studies.",
+     "year": "2006 and 2019",
+     "sources": {
+      "Butterworth2006": "Butterworth and colleagues, 2006",
+      "Roos2019": "Roos and colleagues, 2019"
      }
     },
     {
