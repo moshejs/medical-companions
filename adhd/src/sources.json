@@ -1446,6 +1446,16 @@
   "validated": "openFDA"
  },
  {
+  "key": "FDA-Arayhu",
+  "text": "US Food and Drug Administration, Drugs@FDA. Arayhu (atomoxetine) oral solution, sponsor listed as Rosemont Pharms. NDA221259; original submission (Type 3, new dosage form) status \"AP\", status date 2026-12-04; label document dated 2026-12-08, https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221259Orig1s000lbl.pdf Highlights and sections 2.2, 2.3 and 16 read 2026-12-18. openFDA drugsfda record.",
+  "link": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221259Orig1s000lbl.pdf",
+  "areas": [
+   "E"
+  ],
+  "unverified": false,
+  "validated": "openFDA"
+ },
+ {
   "key": "FDA-Azstarys",
   "text": "Commave Sub, LLC. AZSTARYS (serdexmethylphenidate and dexmethylphenidate capsules) prescribing information, NDA212994, effective 2026-05-11, set id 00b5e716-5564-4bbd-acaf-df2bc45a5663.",
   "link": "",
@@ -3312,7 +3322,7 @@
  },
  {
   "key": "NCT05428033",
-  "text": "Otsuka Pharmaceutical Development & Commercialization, Inc. A Trial of Centanafadine Efficacy and Safety in Children With Attention-deficit/Hyperactivity Disorder (ADHD). Phase 3; completed 2025-03; enrollment 574. ClinicalTrials.gov NCT05428033.",
+  "text": "Otsuka Pharmaceutical Development & Commercialization, Inc. A Trial of Centanafadine Efficacy and Safety in Children With Attention-deficit/Hyperactivity Disorder (ADHD). Phase 3; completed 2025-03; enrollment 574; results first posted 2026-12-14 (read 2026-12-18). ClinicalTrials.gov NCT05428033.",
   "link": "",
   "areas": [
    "G"

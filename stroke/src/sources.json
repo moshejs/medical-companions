@@ -1787,6 +1787,16 @@
   "validated": "Europe PMC"
  },
  {
+  "key": "Che2026FOCUS",
+  "text": "Che R, Shi H, Nogueira RG, Li D, Li Z, Feng Y, et al. Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial. JAMA. 2026 (online ahead of print 2026-12-11). PMID 43170719; PMCID PMC13863053; doi:10.1001/jama.2026.23967. Trial registration NCT06485427. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.1001/jama.2026.23967",
+  "areas": [
+   "I"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Chen2000",
   "text": "Chen ZM, Sandercock P, Pan HC, Counsell C, Collins R, Liu LS, et al. Indications for early aspirin use in acute ischemic stroke : A combined analysis of 40 000 randomized patients from the chinese acute stroke trial and the international stroke trial. On behalf of the CAST and IST collaborative groups. Stroke. 2000;31(6):1240-9. PMID 10835439; doi:10.1161/01.str.31.6.1240.",
   "link": "https://doi.org/10.1161/01.str.31.6.1240",
@@ -4560,6 +4570,16 @@
   ],
   "unverified": false,
   "validated": "Europe PMC"
+ },
+ {
+  "key": "Huang2026Cooling",
+  "text": "Huang ZX, Zhang X, Nogueira RG, Xu G, Hong Q, Huang X, et al. Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial. JAMA. 2026 (online ahead of print 2026-12-11). PMID 43170720; PMCID PMC13863052; doi:10.1001/jama.2026.23982. Trial registration NCT06758609. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.1001/jama.2026.23982",
+  "areas": [
+   "I"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
  },
  {
   "key": "Huhtakangas2015",
@@ -11165,6 +11185,16 @@
   ],
   "unverified": false,
   "validated": "Europe PMC"
+ },
+ {
+  "key": "Ziai2026ICH",
+  "text": "Ziai WC, Sheth KN, Mack WJ, Al-Shahi Salman R, Anderson CS, Awad I, et al. 2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. Stroke. 2026 (online ahead of print 2026-12-17). PMID 43202381; doi:10.1161/STR.0000000000000541. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.1161/str.0000000000000541",
+  "areas": [
+   "C"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
  },
  {
   "key": "Zinkstok2013",

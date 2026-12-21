@@ -2639,6 +2639,26 @@
   "validated": "PubMed"
  },
  {
+  "key": "Kosho2026CHST14",
+  "text": "Kosho T, Yamaguchi T, Bui C, Mendoza-Londono R, Malfait F. CHST14-Related Musculocontractural Ehlers-Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-10). PMID 43167537; doi:10.1002/ajmg.c.70053.",
+  "link": "https://doi.org/10.1002/ajmg.c.70053",
+  "areas": [
+   "B"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Kosho2026DSE",
+  "text": "Kosho T, Yamaguchi T, Bui C, Mendoza-Londono R, Malfait F. DSE-Related Musculocontractural Ehlers Danlos Syndrome. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-10). PMID 43167550; doi:10.1002/ajmg.c.70051.",
+  "link": "https://doi.org/10.1002/ajmg.c.70051",
+  "areas": [
+   "B"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "KoshoGR-mcEDS",
   "text": "Kosho T, Yamaguchi T, Mizumoto S, Mendoza-Londono R. Musculocontractural Ehlers-Danlos Syndrome. In: Adam MP, et al., editors. GeneReviews®. Seattle (WA): University of Washington, Seattle; 1993-. NBK614472; last revision 2025-05-15. PMID 40373179.",
   "link": "https://pubmed.ncbi.nlm.nih.gov/40373179/",
@@ -3129,6 +3149,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Malfait2026COL12A1",
+  "text": "Malfait F, van Dijk F, Syx D. COL12A1-Related Disorders. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-10). PMID 43167539; doi:10.1002/ajmg.c.70038.",
+  "link": "https://doi.org/10.1002/ajmg.c.70038",
+  "areas": [
+   "B"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Mallik1994",
   "text": "Mallik AK, Ferrell WR, McDonald AG, Sturrock RD. Impaired proprioceptive acuity at the proximal interphalangeal joint in patients with the hypermobility syndrome. Br J Rheumatol. 1994;33(7):631-637. PMID 8019791; doi:10.1093/rheumatology/33.7.631.",
   "link": "https://doi.org/10.1093/rheumatology/33.7.631",
@@ -3210,13 +3240,13 @@
  },
  {
   "key": "Mendoza-Londono2026",
-  "text": "Mendoza-Londono R, Bloom L, Bowen J, Byers PH, Colombi M, Demirdas S, et al. The Road to 2026 Steering Committee: Review of the Ehlers-Danlos Syndromes and Hypermobility Spectrum Disorders, and Rationale for Classification and Nomenclature Recommendations. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-02). PMID 43122515; doi:10.1002/ajmg.c.70056.",
+  "text": "Mendoza-Londono R, Bloom L, Bowen J, Byers PH, Colombi M, Demirdas S, et al. The Road to 2026 Steering Committee: Review of the Ehlers-Danlos Syndromes and Hypermobility Spectrum Disorders, and Rationale for Classification and Nomenclature Recommendations. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-02). PMID 43122515; doi:10.1002/ajmg.c.70056. Temporarily removed from the journal's website by the publisher and the journal pending further review (notice in the PubMed and Crossref records, read 2026-12-18).",
   "link": "https://doi.org/10.1002/ajmg.c.70056",
   "areas": [
    "A"
   ],
   "unverified": false,
-  "validated": "PubMed"
+  "validated": "PubMed|Crossref"
  },
  {
   "key": "Michalickova1998",
