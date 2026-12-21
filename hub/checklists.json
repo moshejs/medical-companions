@@ -222,7 +222,8 @@
       "Johnston2007": "Johnston and colleagues, 2007"
      },
      "note": "NICE guideline NG128 says not to use it to judge risk or urgency.",
-     "note_source": "NICE-NG128"
+     "note_source": "NICE-NG128",
+     "note_link": "NICE guideline NG128"
     },
     {
      "page": "stroke/ich",
@@ -268,7 +269,8 @@
       "Thygesen2018UDMI4": "Thygesen and colleagues, 2018"
      },
      "note": "The tool uses the Fourth Universal Definition. A Fifth was published in 2026.",
-     "note_source": "Mills2026UDMI5"
+     "note_source": "Mills2026UDMI5",
+     "note_link": "Mills and colleagues, 2026"
     },
     {
      "page": "copd/spirometry",
@@ -289,7 +291,8 @@
       "Celli2004": "Celli and colleagues, 2004"
      },
      "note": "The tool uses the 2023 rules. In the GOLD 2027 report, one moderate flare-up in the past year is enough for group E.",
-     "note_source": "GOLD2027"
+     "note_source": "GOLD2027",
+     "note_link": "GOLD 2027 report"
     },
     {
      "page": "copd/flareups",
@@ -355,7 +358,8 @@
       "Singer2016Sepsis3": "Singer and colleagues, 2016"
      },
      "note": "For patients in hospital, the 2026 Surviving Sepsis Campaign guideline recommends NEWS, NEWS2, MEWS or SIRS over qSOFA as a single screening tool.",
-     "note_source": "Prescott2026SSC"
+     "note_source": "Prescott2026SSC",
+     "note_link": "Prescott and colleagues, 2026"
     },
     {
      "page": "sepsis-and-shock/children",
@@ -544,7 +548,8 @@
       "Amin2017AJCC": "Amin and colleagues, 2017"
      },
      "note": "AJCC has since revised its colon cancer staging. The tool uses the 8th edition.",
-     "note_source": "Song2026"
+     "note_source": "Song2026",
+     "note_link": "Song and colleagues, 2026"
     },
     {
      "page": "colorectal-cancer/schedule",

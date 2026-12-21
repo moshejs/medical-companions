@@ -5,7 +5,7 @@ with the year of the criteria and their published source.
 hub/checklists.json lists them: groups of tools, each with its page (<companion>/<module>), name,
 what it does, the criteria year, and its sources as {key: link text}, where a key is one in that
 companion's src/sources.json, so the link is always the one the companion itself uses. "note" is a
-caution shown under the tool, with "note_source" (a source key) or "note_page" and "note_link".
+caution shown under the tool, linked by "note_link" to "note_source" (a source key) or "note_page".
 tools/build_site.py renders it at build time and stops on any problem check() finds.
 "checked" is the day every PMID in the list was last looked up in PubMed (title, and no retraction or
 expression of concern); change it only after doing that.
@@ -74,7 +74,7 @@ def render(data, names):
             refs = "; ".join(ref(slug, k, v) for k, v in t["sources"].items())
             note = ""
             if "note" in t:
-                more = f' {ref(slug, t["note_source"], "Source")}' if "note_source" in t else f' <a href="%SITE%/{t["note_page"]}/">{e(t["note_link"])}</a>' if "note_page" in t else ""
+                more = f' {ref(slug, t["note_source"], t["note_link"])}' if "note_source" in t else f' <a href="%SITE%/{t["note_page"]}/">{e(t["note_link"])}</a>' if "note_page" in t else ""
                 note = f'<p class="caution">{e(t["note"])}{more}</p>'
             out.append(f'<li><h3><a href="%SITE%/{t["page"]}/">{e(t["name"])}</a></h3><p>{e(t["does"])}</p>'
                        f'<p class="meta"><b>Criteria:</b> {e(t["year"])}. <b>Published in:</b> {refs}. <b>Guide:</b> {e(names[slug])}.</p>{note}</li>')
