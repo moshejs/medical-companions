@@ -30,7 +30,7 @@ S. recompiles each companion's src/sources.json from its research passes
 Change "site" in site.json to move the site to another address, then run this again.
 """
 import datetime, html, json, pathlib, re, subprocess, sys
-import ads, fonts, i18n, robots
+import ads, checklists, fonts, i18n, robots
 
 ROOT, CFG, SITE = i18n.ROOT, i18n.CFG, i18n.SITE
 TODAY = datetime.date.today().isoformat()
@@ -114,6 +114,9 @@ def hub_parts(hub):
     part = lambda c: json.dumps({"@type": "MedicalWebPage", "name": c["name"]["en"], "url": f"%SITE%/{c['slug']}/",
                                  "about": {"@type": "MedicalCondition", "name": c["hub"]["condition"]}},
                                 ensure_ascii=False, separators=(",", ":"))
+    # the number of guides is counted, never typed, so it cannot go stale
+    hub = hub.replace("%GUIDES%", str(len(comps)))
+    hub = re.sub(r"%SHELF:([a-z0-9-]+)%", lambda m: str(sum(c["hub"]["shelf"] == m.group(1) for c in comps)), hub)
     fills = {"%PARTS%": ",\n".join(part(c) for c in comps),
              "%VARS:light%": "\n".join("  " + c["hub"]["light"] for c in comps),
              "%VARS:dark%": "\n".join("    " + c["hub"]["dark"] for c in comps),
@@ -132,7 +135,7 @@ hub = hub_parts((ROOT / "hub" / "index.html").read_text(encoding="utf-8")).repla
 hub = re.sub(r"%CITED:([a-z0-9-]+)%", lambda m: str(cited[m.group(1)]), hub)
 hub = re.sub(r"%LANGS:([a-z0-9-]+)%", lambda m: hub_links(m.group(1)), hub)
 hub = re.sub(r"%LANGNAMES:([a-z0-9-]+)%", lambda m: " · ".join(i18n.lang(l)["name"] for l in hub_langs(m.group(1))), hub)
-leftover = re.findall(r"%(?:SITE|CITED:[^%]*|LANGS:[^%]*|LANGNAMES:[^%]*|CARDS:[^%]*|VARS:[^%]*|PARTS|BOOKS|LINKED_FROM)%", hub)
+leftover = re.findall(r"%(?:SITE|CITED:[^%]*|LANGS:[^%]*|LANGNAMES:[^%]*|CARDS:[^%]*|GUIDES|SHELF:[^%]*|VARS:[^%]*|PARTS|BOOKS|LINKED_FROM)%", hub)
 if leftover: sys.exit(f"hub has unfilled placeholders: {leftover}")
 hub = fonts.page_fonts(hub, preload=[(fonts.first_family(hub, "body"), 400), (fonts.first_family(hub, "display"), fonts.h1_weight(hub))])  # as tools/build.py
 hub = i18n.head_icons(hub.replace("</head>", i18n.ANALYTICS + ads.verify() + "</head>", 1))
@@ -144,7 +147,8 @@ if not card.exists() or card.stat().st_mtime < max(card_src.stat().st_mtime, (RO
 (ROOT / "404.html").write_text(i18n.head_icons((ROOT / "hub" / "404.html").read_text(encoding="utf-8").replace("%SITE%", SITE)
                               .replace("</head>", i18n.ANALYTICS + ads.verify() + "</head>", 1)), encoding="utf-8")
 
-# 2b. the site's own pages, about/, privacy/ and most-read/: hub/_page-head.html wraps hub/<name>.html
+# 2b. the site's own pages, about/, privacy/, checklists/ and most-read/: hub/_page-head.html wraps hub/<name>.html
+# (checklists/ is rendered from hub/checklists.json by tools/checklists.py)
 # (most-read/'s body is written by tools/most_read.py, which fetches its figures; the build stays offline)
 ED = CFG.get("editor") or {}
 ORG = {"@type": "Organization", "@id": f"{SITE}/#org", "name": CFG["name"], "url": f"{SITE}/",
@@ -153,6 +157,9 @@ ORG = {"@type": "Organization", "@id": f"{SITE}/#org", "name": CFG["name"], "url
        **({"parentOrganization": {"@type": "Organization", **CFG["publisher"]}} if CFG.get("publisher") else {})}
 EDITOR = ({"@type": "Person", "@id": f"{SITE}/about/#editor", "name": ED["name"], "jobTitle": ED.get("role", "Editor"),
            "worksFor": {"@id": f"{SITE}/#org"}, "url": f"{SITE}/about/"} if ED else None)
+CHECKLISTS = checklists.load()
+if checklists.check(CHECKLISTS): sys.exit("hub/checklists.json:\n  " + "\n  ".join(checklists.check(CHECKLISTS)))
+page_src = lambda name: "hub/checklists.json" if name == "checklists" else f"hub/{name}.html"  # /checklists/ is rendered from data
 SITE_PAGES = {
     "about": ("About Medical Companions: who edits them and how AI makes them",
               "Who runs Medical Companions, how AI researches and writes each cited guide, "
@@ -161,6 +168,9 @@ SITE_PAGES = {
                 ("No accounts. The ads free readers see, what" if ads.enabled() else "No accounts or ads. What")
                 + " Medical Companions keeps on your device, what it measures with "
                 "Vercel and Google Analytics, which cookies are set, and which services see your visit.", "WebPage"),
+    "checklists": ("Medical criteria checklists and score calculators, with sources",
+                   f"{len(checklists.tools(CHECKLISTS))} interactive criteria checklists and scores, from ADHD and autism to hEDS, MS, Parkinson's and "
+                   "TNM staging, each with its criteria year and source.", "CollectionPage"),
     "most-read": ("Health topics people read most on Wikipedia · Medical Companions",
                   f"{len(json.loads((ROOT / 'hub' / 'most-read.json').read_text(encoding='utf-8'))['articles'])} health topics ranked by English Wikipedia views over 12 months, with the method, "
                   "the source (Wikimedia, CC0) and what the numbers leave out.", "WebPage"),
@@ -169,17 +179,21 @@ head = (ROOT / "hub" / "_page-head.html").read_text(encoding="utf-8")
 for name, (title, desc, kind) in SITE_PAGES.items():
     page = {"@type": kind, "@id": f"{SITE}/{name}/", "url": f"{SITE}/{name}/", "name": title, "description": desc,
             "inLanguage": "en", "isPartOf": {"@id": f"{SITE}/#site"}, "publisher": {"@id": f"{SITE}/#org"},
-            "dateModified": last_modified(f"hub/{name}.html")}
+            "dateModified": last_modified(page_src(name))}
     if kind == "AboutPage": page["about"] = {"@id": f"{SITE}/#org"}
+    if name == "checklists":
+        page["mainEntity"] = {"@type": "ItemList", "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": t["name"], "url": f"{SITE}/{t['page']}/"} for i, t in enumerate(checklists.tools(CHECKLISTS), 1)]}
     ld = json.dumps({"@context": "https://schema.org", "@graph": [page, ORG] + ([EDITOR] if EDITOR else [])},
                     ensure_ascii=False, separators=(",", ":"))
     h = head
     for k, v in {"%TITLE%": html.escape(title), "%DESC%": html.escape(desc), "%PATH%": name, "%LD%": ld,
                  **{f"%CUR_{n}%": ' aria-current="page"' if n == name else "" for n in SITE_PAGES}}.items():
         h = h.replace(k, v)
-    body = ads.choose((ROOT / "hub" / f"{name}.html").read_text(encoding="utf-8"))  # <!--ads:on/off--> blocks
+    body = checklists.render(CHECKLISTS, {c["slug"]: c["name"]["en"] for c in CFG["companions"]}) if name == "checklists" else \
+        ads.choose((ROOT / "hub" / f"{name}.html").read_text(encoding="utf-8"))  # <!--ads:on/off--> blocks
     foot = ('</main>\n<footer><span>Medical Companions · educational only, not medical advice</span>'
-            '<span><a href="%SITE%/about/">About</a> · <a href="%SITE%/privacy/">Privacy</a> · <a href="%SITE%/most-read/">Most read</a></span>'
+            '<span><a href="%SITE%/about/">About</a> · <a href="%SITE%/privacy/">Privacy</a> · <a href="%SITE%/checklists/">Checklists</a> · <a href="%SITE%/most-read/">Most read</a></span>'
             '<span>Built by <a href="https://quentin.software">Quentin.Code</a></span></footer>\n</div>\n</body>\n</html>\n')
     out = i18n.head_icons((h + body + foot).replace("%SITE%", SITE).replace("</head>", i18n.ANALYTICS + ads.verify() + "</head>", 1))
     (ROOT / name).mkdir(exist_ok=True)
@@ -198,7 +212,7 @@ def pages(c, lang):
     return found
 
 rows = [f"  <url>\n    <loc>{SITE}/</loc>\n    <lastmod>{last_modified('hub')}</lastmod>\n    <priority>1.0</priority>\n  </url>"]
-rows += [f"  <url>\n    <loc>{SITE}/{n}/</loc>\n    <lastmod>{last_modified(f'hub/{n}.html')}</lastmod>\n    <priority>0.5</priority>\n  </url>" for n in SITE_PAGES]
+rows += [f"  <url>\n    <loc>{SITE}/{n}/</loc>\n    <lastmod>{last_modified(page_src(n))}</lastmod>\n    <priority>0.5</priority>\n  </url>" for n in SITE_PAGES]
 for c in CFG["companions"]:
     mod = last_modified(c["slug"] + "/src")
     for lang in c["langs"]:
@@ -222,6 +236,7 @@ def _llms():
            "Educational only, not medical advice.", "",
            f"- [About: who is responsible and how the guides are made]({SITE}/about/)",
            f"- [Privacy]({SITE}/privacy/)",
+           f"- [Criteria checklists and score calculators: each with its criteria year and source]({SITE}/checklists/)",
            f"- [Health topics people read most on Wikipedia: method, source and ranking]({SITE}/most-read/)", "", "## Guides", ""]
     for c in CFG["companions"]:
         name = c.get("name", {}).get("en", c["slug"])

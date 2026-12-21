@@ -45,6 +45,8 @@ site.json            the site address, the editor and publisher, and the languag
 <companion>/wording-known.txt   what tools/check_wording.py already knows about in it (see Adding a companion)
 hub/index.html       the hub page source, without the per-companion parts (hub/share-card.html renders its share image, hub/404.html the not-found page)
 hub/<name>.html      the bodies of the site's own pages, about/, privacy/ and most-read/, wrapped by hub/_page-head.html
+hub/checklists.json  what /checklists/ lists: each interactive checklist or score, its criteria year and its source keys
+                     (tools/checklists.py renders it at build time; tools/test_checklists.py checks it)
 hub/most-read.json   the English Wikipedia articles /most-read/ ranks; tools/most_read.py fetches their views and
                      writes hub/most-read.html and hub/most-read.data.json (rerun it to update the page)
 tools/               build tools shared by every companion; tools/i18n/<lang>.json holds the UI strings they share

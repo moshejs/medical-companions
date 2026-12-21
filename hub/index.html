@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Medical Companions: animated, cited guides to 17 conditions</title>
-<meta name="description" content="Free animated, cited guides to 17 conditions, from Alzheimer's, MS and gout to heart attack, cirrhosis, TB, autism and ADHD. Not medical advice.">
+<title>Medical Companions: animated, cited guides to %GUIDES% conditions</title>
+<meta name="description" content="Free animated, cited guides to %GUIDES% conditions, from Alzheimer's, MS and gout to heart attack, cirrhosis, TB, autism and ADHD. Not medical advice.">
 <link rel="canonical" href="%SITE%/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta property="og:type" content="website">
@@ -15,7 +15,7 @@
 <meta property="og:image" content="%SITE%/share-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Medical Companions: animated, cited guides to seventeen conditions, for students, patients and families">
+<meta property="og:image:alt" content="Medical Companions: animated, cited guides to %GUIDES% conditions, for students, patients and families">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="%SITE%/share-card.png">
 <meta name="theme-color" content="#f6eee1" media="(prefers-color-scheme: light)">
@@ -65,7 +65,7 @@ a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
 h1{font:500 clamp(46px,7.6vw,92px)/.98 var(--display);letter-spacing:-.025em;margin:46px 0 0;text-wrap:balance}
 h1 .soft{display:block;font-style:italic;font-weight:400;color:var(--muted);font-size:.56em;letter-spacing:-.01em;line-height:1.15;margin-top:.28em}
 .lede{font-size:clamp(18px,1.9vw,21px);max-width:58ch;margin:26px 0 0;color:var(--ink)}
-.browse{margin:14px 0 0}
+.browse{display:flex;flex-wrap:wrap;gap:0 28px;margin:14px 0 0}
 .browse a{display:inline-flex;align-items:center;gap:.3em;min-height:44px;font-weight:700;color:var(--accent);text-decoration-thickness:1.5px}
 
 /* who are you here for */
@@ -143,9 +143,9 @@ footer a{padding-block:13px} /* a 44px tap target that takes no room in the line
 <body>
 <header class="welcome wrap">
   <a class="brand" href="%SITE%/"><svg class="cup" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 6c-2 2.5 2 4.5 0 7M24 4c-2 2.5 2 4.5 0 7M31 6c-2 2.5 2 4.5 0 7" fill="none" stroke="var(--steam)" stroke-width="2" stroke-linecap="round"/><path d="M9 17h28v6c0 8-6 14-14 14S9 31 9 23z" fill="var(--cup)"/><path d="M37 20h2.5a4.5 4.5 0 0 1 0 9H36" fill="none" stroke="var(--cup)" stroke-width="3" stroke-linecap="round"/><path d="M4 40h38" stroke="var(--cup)" stroke-width="3" stroke-linecap="round"/></svg>Medical Companions</a>
-  <h1>Animated, cited guides to 17 conditions<span class="soft">Pull up a chair. Let's understand it together, one disease at a time.</span></h1>
+  <h1>Animated, cited guides to %GUIDES% conditions<span class="soft">Pull up a chair. Let's understand it together, one disease at a time.</span></h1>
   <p class="lede">Free guides for health-science students, for people living with a disease, and for the families who care for them. Each one shows how the disease works in animations you can scrub, and every claim links to its source.</p>
-  <p class="browse"><a href="#guides">Browse the guides<span aria-hidden="true"> ↓</span></a></p>
+  <p class="browse"><a href="#guides">Browse the guides<span aria-hidden="true"> ↓</span></a> <a href="%SITE%/checklists/">Criteria checklists and scores<span aria-hidden="true"> →</span></a></p>
 
   <fieldset class="here" id="here" hidden>
     <legend>I'm here because…</legend>
@@ -163,7 +163,7 @@ footer a{padding-block:13px} /* a 44px tap target that takes no room in the line
 <main class="wrap" id="guides">
   <section class="shelf" aria-labelledby="brain">
     <h2 id="brain">The brain and nerves</h2>
-    <p>Five guides to diseases of the brain, nerves and muscles, from the first changes in a cell to daily life years later.</p>
+    <p>%SHELF:brain% guides, from the first changes in a cell to daily life years later. As well as the brain and nerves, this shelf holds the heart, lungs, liver, bowel, infection and mental health.</p>
     <ul class="books">
 %CARDS:brain%
     </ul>
@@ -171,7 +171,7 @@ footer a{padding-block:13px} /* a 44px tap target that takes no room in the line
 
   <section class="shelf" aria-labelledby="joints">
     <h2 id="joints">Inflammation and the joints</h2>
-    <p>Two guides to inflammatory diseases that share a medicine, colchicine, and the inflammasome it calms.</p>
+    <p>%SHELF:joints% guides to inflammatory diseases that share a medicine, colchicine, and the inflammasome it calms.</p>
     <ul class="books">
 %CARDS:joints%
     </ul>
@@ -189,7 +189,7 @@ footer a{padding-block:13px} /* a 44px tap target that takes no room in the line
 <footer class="wrap">
   <span>Medical Companions · educational only, not medical advice</span>
   <span>Questions, corrections or ideas: <a href="mailto:hello@medcompanions.org">hello@medcompanions.org</a></span>
-  <span><a href="%SITE%/about/">About</a> · <a href="%SITE%/privacy/">Privacy</a> · <a href="%SITE%/most-read/">Most read</a></span>
+  <span><a href="%SITE%/about/">About</a> · <a href="%SITE%/privacy/">Privacy</a> · <a href="%SITE%/checklists/">Checklists</a> · <a href="%SITE%/most-read/">Most read</a></span>
   <span>Built by <a href="https://quentin.software">Quentin.Code</a></span>
 </footer>
 <script>

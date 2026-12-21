@@ -2558,6 +2558,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Kazkaz2026",
+  "text": "Kazkaz H, Malfait F, Hakim A, Bloom L, Tofts L, Demirdas S, et al. Rethinking Hypermobile Ehlers-Danlos Syndrome and Hypermobility Spectrum Disorders: Collaborative Efforts of the International Consortium to Progress Understanding, Diagnosis, and Care. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-02). PMID 43122512; doi:10.1002/ajmg.c.70032. Temporarily removed from the journal's website by the publisher and the journal pending further review (notice in the PubMed and Crossref records, read 2026-12-21); the article itself was not read.",
+  "link": "https://doi.org/10.1002/ajmg.c.70032",
+  "areas": [
+   "A"
+  ],
+  "unverified": false,
+  "validated": "PubMed|Crossref"
+ },
+ {
   "key": "Kelly2024THA",
   "text": "Kelly M, Kagan RP, Yoo J. Increased Opioid Use in Patients With Ehlers-Danlos Syndrome Before and After Total Hip Arthroplasty. Arthroplast Today. 2024;27:101390. PMID 38690094; PMCID PMC11058070; doi:10.1016/j.artd.2024.101390.",
   "link": "https://doi.org/10.1016/j.artd.2024.101390",
@@ -3240,7 +3250,7 @@
  },
  {
   "key": "Mendoza-Londono2026",
-  "text": "Mendoza-Londono R, Bloom L, Bowen J, Byers PH, Colombi M, Demirdas S, et al. The Road to 2026 Steering Committee: Review of the Ehlers-Danlos Syndromes and Hypermobility Spectrum Disorders, and Rationale for Classification and Nomenclature Recommendations. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-02). PMID 43122515; doi:10.1002/ajmg.c.70056. Temporarily removed from the journal's website by the publisher and the journal pending further review (notice in the PubMed and Crossref records, read 2026-12-18).",
+  "text": "Mendoza-Londono R, Bloom L, Bowen J, Byers PH, Colombi M, Demirdas S, et al. The Road to 2026 Steering Committee: Review of the Ehlers-Danlos Syndromes and Hypermobility Spectrum Disorders, and Rationale for Classification and Nomenclature Recommendations. Am J Med Genet C Semin Med Genet. 2026 (online ahead of print 2026-12-02). PMID 43122515; doi:10.1002/ajmg.c.70056. Temporarily removed from the journal's website by the publisher and the journal pending further review (notice in the PubMed and Crossref records, read 2026-12-18 and 2026-12-21).",
   "link": "https://doi.org/10.1002/ajmg.c.70056",
   "areas": [
    "A"
@@ -4789,6 +4799,15 @@
   ],
   "unverified": false,
   "validated": "Europe PMC"
+ },
+ {
+  "key": "STAT2026hEDS",
+  "text": "Cueto I. After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos. STAT. 2026 Dec 16. https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/. News report, read 2026-12-21. (unverified: news article, not indexed in a research database)",
+  "link": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/",
+  "areas": [
+   "A"
+  ],
+  "unverified": true
  },
  {
   "key": "Stein2025",
