@@ -5,6 +5,7 @@
 - [About: who is responsible and how the guides are made](https://www.medcompanions.org/about/)
 - [Privacy](https://www.medcompanions.org/privacy/)
 - [Criteria checklists and score calculators: each with its criteria year and source](https://www.medcompanions.org/checklists/)
+- [What changed in the guides: dated changes with sources](https://www.medcompanions.org/changes/) (Atom feed: https://www.medcompanions.org/changes/feed.xml)
 - [Health topics people read most on Wikipedia: method, source and ranking](https://www.medcompanions.org/most-read/)
 
 ## Guides

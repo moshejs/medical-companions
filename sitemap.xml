@@ -21,6 +21,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://www.medcompanions.org/changes/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://www.medcompanions.org/most-read/</loc>
     <lastmod>2026-11-24</lastmod>
     <priority>0.5</priority>

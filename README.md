@@ -47,6 +47,9 @@ hub/index.html       the hub page source, without the per-companion parts (hub/s
 hub/<name>.html      the bodies of the site's own pages, about/, privacy/ and most-read/, wrapped by hub/_page-head.html
 hub/checklists.json  what /checklists/ lists: each interactive checklist or score, its criteria year and its source keys
                      (tools/checklists.py renders it at build time; tools/test_checklists.py checks it)
+hub/changes.json     what /changes/ and its Atom feed list: each merged research update, its pull request and its entries
+                     (tools/changes.py renders both at build time; tools/test_changes.py checks them). Add an update
+                     in the research PR that makes the change
 hub/most-read.json   the English Wikipedia articles /most-read/ ranks; tools/most_read.py fetches their views and
                      writes hub/most-read.html and hub/most-read.data.json (rerun it to update the page)
 tools/               build tools shared by every companion; tools/i18n/<lang>.json holds the UI strings they share

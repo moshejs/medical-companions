@@ -30,7 +30,7 @@ S. recompiles each companion's src/sources.json from its research passes
 Change "site" in site.json to move the site to another address, then run this again.
 """
 import datetime, html, json, pathlib, re, subprocess, sys
-import ads, checklists, fonts, i18n, robots
+import ads, changes, checklists, fonts, i18n, robots
 
 ROOT, CFG, SITE = i18n.ROOT, i18n.CFG, i18n.SITE
 TODAY = datetime.date.today().isoformat()
@@ -147,8 +147,8 @@ if not card.exists() or card.stat().st_mtime < max(card_src.stat().st_mtime, (RO
 (ROOT / "404.html").write_text(i18n.head_icons((ROOT / "hub" / "404.html").read_text(encoding="utf-8").replace("%SITE%", SITE)
                               .replace("</head>", i18n.ANALYTICS + ads.verify() + "</head>", 1)), encoding="utf-8")
 
-# 2b. the site's own pages, about/, privacy/, checklists/ and most-read/: hub/_page-head.html wraps hub/<name>.html
-# (checklists/ is rendered from hub/checklists.json by tools/checklists.py)
+# 2b. the site's own pages, about/, privacy/, checklists/, changes/ and most-read/: hub/_page-head.html wraps hub/<name>.html
+# (checklists/ is rendered from hub/checklists.json by tools/checklists.py, changes/ and its feed from hub/changes.json by tools/changes.py)
 # (most-read/'s body is written by tools/most_read.py, which fetches its figures; the build stays offline)
 ED = CFG.get("editor") or {}
 ORG = {"@type": "Organization", "@id": f"{SITE}/#org", "name": CFG["name"], "url": f"{SITE}/",
@@ -159,7 +159,11 @@ EDITOR = ({"@type": "Person", "@id": f"{SITE}/about/#editor", "name": ED["name"]
            "worksFor": {"@id": f"{SITE}/#org"}, "url": f"{SITE}/about/"} if ED else None)
 CHECKLISTS = checklists.load()
 if checklists.check(CHECKLISTS): sys.exit("hub/checklists.json:\n  " + "\n  ".join(checklists.check(CHECKLISTS)))
-page_src = lambda name: "hub/checklists.json" if name == "checklists" else f"hub/{name}.html"  # /checklists/ is rendered from data
+CHANGES = changes.load()
+if changes.check(CHANGES): sys.exit("hub/changes.json:\n  " + "\n  ".join(changes.check(CHANGES)))
+NAMES = {c["slug"]: c["name"]["en"] for c in CFG["companions"]}
+FROM_DATA = {"checklists": lambda: checklists.render(CHECKLISTS, NAMES), "changes": lambda: changes.render(CHANGES, NAMES)}  # rendered from hub/<name>.json
+page_src = lambda name: f"hub/{name}.json" if name in FROM_DATA else f"hub/{name}.html"
 SITE_PAGES = {
     "about": ("About Medical Companions: who edits them and how AI makes them",
               "Who runs Medical Companions, how AI researches and writes each cited guide, "
@@ -171,6 +175,9 @@ SITE_PAGES = {
     "checklists": ("Medical criteria checklists and score calculators, with sources",
                    f"{len(checklists.tools(CHECKLISTS))} interactive criteria checklists and scores, from ADHD and autism to hEDS, MS, Parkinson's and "
                    "TNM staging, each with its criteria year and source.", "CollectionPage"),
+    "changes": ("What changed in the guides, with sources · Medical Companions",
+                "Dated changes to the Medical Companions guides, newest first: what changed, the page it is on and the published source "
+                "behind it. With an Atom feed.", "CollectionPage"),
     "most-read": ("Health topics people read most on Wikipedia · Medical Companions",
                   f"{len(json.loads((ROOT / 'hub' / 'most-read.json').read_text(encoding='utf-8'))['articles'])} health topics ranked by English Wikipedia views over 12 months, with the method, "
                   "the source (Wikimedia, CC0) and what the numbers leave out.", "WebPage"),
@@ -190,15 +197,17 @@ for name, (title, desc, kind) in SITE_PAGES.items():
     for k, v in {"%TITLE%": html.escape(title), "%DESC%": html.escape(desc), "%PATH%": name, "%LD%": ld,
                  **{f"%CUR_{n}%": ' aria-current="page"' if n == name else "" for n in SITE_PAGES}}.items():
         h = h.replace(k, v)
-    body = checklists.render(CHECKLISTS, {c["slug"]: c["name"]["en"] for c in CFG["companions"]}) if name == "checklists" else \
+    if name == "changes": h = h.replace("<style>", f'<link rel="alternate" type="application/atom+xml" title="What changed · Medical Companions" href="{SITE}/changes/feed.xml">\n<style>', 1)
+    body = FROM_DATA[name]() if name in FROM_DATA else \
         ads.choose((ROOT / "hub" / f"{name}.html").read_text(encoding="utf-8"))  # <!--ads:on/off--> blocks
     foot = ('</main>\n<footer><span>Medical Companions · educational only, not medical advice</span>'
-            '<span><a href="%SITE%/about/">About</a> · <a href="%SITE%/privacy/">Privacy</a> · <a href="%SITE%/checklists/">Checklists</a> · <a href="%SITE%/most-read/">Most read</a></span>'
+            '<span><a href="%SITE%/about/">About</a> · <a href="%SITE%/privacy/">Privacy</a> · <a href="%SITE%/checklists/">Checklists</a> · <a href="%SITE%/changes/">What changed</a> · <a href="%SITE%/most-read/">Most read</a></span>'
             '<span>Built by <a href="https://quentin.software">Quentin.Code</a></span></footer>\n</div>\n</body>\n</html>\n')
     out = i18n.head_icons((h + body + foot).replace("%SITE%", SITE).replace("</head>", i18n.ANALYTICS + ads.verify() + "</head>", 1))
     (ROOT / name).mkdir(exist_ok=True)
     (ROOT / name / "index.html").write_text(out, encoding="utf-8")
     print(f"wrote {name}/index.html")
+(ROOT / "changes" / "feed.xml").write_text(changes.feed(CHANGES, NAMES, SITE), encoding="utf-8")
 
 # 3. sitemap and robots: every built page of every companion that may be indexed
 def pages(c, lang):
@@ -237,6 +246,7 @@ def _llms():
            f"- [About: who is responsible and how the guides are made]({SITE}/about/)",
            f"- [Privacy]({SITE}/privacy/)",
            f"- [Criteria checklists and score calculators: each with its criteria year and source]({SITE}/checklists/)",
+           f"- [What changed in the guides: dated changes with sources]({SITE}/changes/) (Atom feed: {SITE}/changes/feed.xml)",
            f"- [Health topics people read most on Wikipedia: method, source and ranking]({SITE}/most-read/)", "", "## Guides", ""]
     for c in CFG["companions"]:
         name = c.get("name", {}).get("en", c["slug"])
