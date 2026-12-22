@@ -5,12 +5,13 @@
   <id>https://www.medcompanions.org/changes/</id>
   <link rel="self" type="application/atom+xml" href="https://www.medcompanions.org/changes/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://www.medcompanions.org/changes/"/>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <author><name>Medical Companions</name><uri>https://www.medcompanions.org/</uri></author>
   <entry>
     <title>EDS Companion: New page: is hEDS still a type of EDS?</title>
     <id>https://www.medcompanions.org/changes/#ehlers-danlos-syndromes-2026-12-21-hedsreview</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/ehlers-danlos-syndromes/hedsreview/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="ehlers-danlos-syndromes" label="EDS Companion"/>
     <summary>A dated account of the December 2026 papers, what is still in print and what is unsettled. Source: Mendoza-Londono et al., 2026: https://doi.org/10.1002/ajmg.c.70056; Malfait et al., 2026: https://doi.org/10.1002/ajmg.c.70042</summary>
@@ -19,6 +20,7 @@
     <title>ADHD Companion: Centanafadine in children: registry results</title>
     <id>https://www.medcompanions.org/changes/#adhd-2026-12-18-frontiers</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/adhd/frontiers/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="adhd" label="ADHD Companion"/>
     <summary>In children aged 6 to 12 the high dose lowered symptom scores more than placebo; the low dose did not do so significantly. The results are the sponsor&#x27;s registry entry, not a paper. Source: ClinicalTrials.gov NCT05428033: https://clinicaltrials.gov/study/NCT05428033</summary>
@@ -27,6 +29,7 @@
     <title>ADHD Companion: An atomoxetine oral solution approved in the US</title>
     <id>https://www.medcompanions.org/changes/#adhd-2026-12-18-nonstim</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/adhd/nonstim/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="adhd" label="ADHD Companion"/>
     <summary>Added Arayhu, a liquid form with the same uses, doses and boxed warning as the capsules. Source: US label for Arayhu, 2026: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221259Orig1s000lbl.pdf</summary>
@@ -35,6 +38,7 @@
     <title>ALS Companion: Pegcetacoplan did not slow ALS</title>
     <id>https://www.medcompanions.org/changes/#als-2026-12-18-cure</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/als/cure/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="als" label="ALS Companion"/>
     <summary>Added the MERIDIAN phase 2 trial, which found no significant difference from placebo in function and survival. Source: Maragakis et al., 2026: https://doi.org/10.1080/21678421.2026.2769753</summary>
@@ -43,6 +47,7 @@
     <title>Bipolar Companion: GLP-1 medicines and lithium levels</title>
     <id>https://www.medcompanions.org/changes/#bipolar-disorder-2026-12-18-levels</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/bipolar-disorder/levels/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="bipolar-disorder" label="Bipolar Companion"/>
     <summary>European regulators are assessing reports that GLP-1 medicines may raise lithium levels. The table of interactions now lists this as a signal; the regulator&#x27;s records give no size for the effect. Source: EMA PRAC recommendations, October 2026: https://www.ema.europa.eu/en/documents/prac-recommendation/prac-recommendations-signals-adopted-26-29-october-2026-prac-meeting_en.pdf; Cotrik et al., 2026: https://doi.org/10.1055/a-3015-8143</summary>
@@ -51,6 +56,7 @@
     <title>Cirrhosis Companion: Albumin after draining ascites</title>
     <id>https://www.medcompanions.org/changes/#cirrhosis-2026-12-18-ascites</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/cirrhosis/ascites/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="cirrhosis" label="Cirrhosis Companion"/>
     <summary>Two step-by-step texts gave an older figure for deaths on its own. They now show the 2026 analysis beside it, which found no significant difference. Source: Han et al., 2026: https://doi.org/10.1016/j.cgh.2026.10.037</summary>
@@ -59,6 +65,7 @@
     <title>Colorectal Cancer Companion: European quality measures for colonoscopy</title>
     <id>https://www.medcompanions.org/changes/#colorectal-cancer-2026-12-18-colonoscopy</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/colorectal-cancer/colonoscopy/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="colorectal-cancer" label="Colorectal Cancer Companion"/>
     <summary>Added the 2026 update from the European Society of Gastrointestinal Endoscopy. Only the abstract was read. Source: Bugajski et al., 2026: https://doi.org/10.1055/a-3007-8875</summary>
@@ -67,6 +74,7 @@
     <title>COPD Companion: Two inhaler combinations compared</title>
     <id>https://www.medcompanions.org/changes/#copd-2026-12-18-inhalers</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/copd/inhalers/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="copd" label="COPD Companion"/>
     <summary>Added a Cochrane review of 89 trials. In people at higher risk of flare-ups, the two combinations prevented them about equally; the one with a steroid probably gave slightly better survival and more pneumonia. Source: Oba et al., 2026: https://doi.org/10.1002/14651858.cd015997.pub2</summary>
@@ -75,6 +83,7 @@
     <title>COPD Companion: A longer-lasting alpha-1 antitrypsin</title>
     <id>https://www.medcompanions.org/changes/#copd-2026-12-18-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/copd/frontier/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="copd" label="COPD Companion"/>
     <summary>Registry results of the ELEVAATE trial show higher blood levels than with weekly plasma-derived treatment. The trial did not measure lung outcomes. Source: ClinicalTrials.gov NCT05856331: https://clinicaltrials.gov/study/NCT05856331</summary>
@@ -83,6 +92,7 @@
     <title>EDS Companion: The hEDS paper has been temporarily removed</title>
     <id>https://www.medcompanions.org/changes/#ehlers-danlos-syndromes-2026-12-18-hsd</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/ehlers-danlos-syndromes/hsd/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="ehlers-danlos-syndromes" label="EDS Companion"/>
     <summary>The publisher and journal have taken down the steering committee paper while they review it. Every page that relied on it was reworded. Source: Mendoza-Londono et al., 2026: https://doi.org/10.1002/ajmg.c.70056</summary>
@@ -91,6 +101,7 @@
     <title>EDS Companion: Updated counts for more rare conditions</title>
     <id>https://www.medcompanions.org/changes/#ehlers-danlos-syndromes-2026-12-18-types</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/ehlers-danlos-syndromes/types/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="ehlers-danlos-syndromes" label="EDS Companion"/>
     <summary>The number of people reported with musculocontractural EDS and with COL12A1-related disorders was brought up to date. Source: Kosho et al., 2026 (CHST14): https://doi.org/10.1002/ajmg.c.70053; Kosho et al., 2026 (DSE): https://doi.org/10.1002/ajmg.c.70051; Malfait et al., 2026 (COL12A1): https://doi.org/10.1002/ajmg.c.70038</summary>
@@ -99,6 +110,7 @@
     <title>MS Companion: Tolebrutinib in primary progressive MS: the numbers</title>
     <id>https://www.medcompanions.org/changes/#multiple-sclerosis-2026-12-18-cure</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/multiple-sclerosis/cure/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="multiple-sclerosis" label="MS Companion"/>
     <summary>Registry results of PERSEUS replace a company release. Disability worsened at the same rate on tolebrutinib as on placebo. Source: ClinicalTrials.gov NCT04458051: https://clinicaltrials.gov/study/NCT04458051</summary>
@@ -107,6 +119,7 @@
     <title>MS Companion: CAR-T trials halted after three deaths</title>
     <id>https://www.medcompanions.org/changes/#multiple-sclerosis-2026-12-18-cure-2</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/multiple-sclerosis/cure/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="multiple-sclerosis" label="MS Companion"/>
     <summary>A journal letter reports that trials of rapcabtagene autoleucel in autoimmune diseases, including MS, were temporarily halted after three patients died. Source: Gold et al., 2026: https://doi.org/10.1016/s1474-4422(26)00392-3</summary>
@@ -115,6 +128,7 @@
     <title>MS Companion: A missing figure filled in</title>
     <id>https://www.medcompanions.org/changes/#multiple-sclerosis-2026-12-18-cure-3</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/multiple-sclerosis/cure/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="multiple-sclerosis" label="MS Companion"/>
     <summary>The chart of trials now shows the confidence interval for GAVOTTE, which had been marked as not available. Source: Hauser et al., 2026: https://doi.org/10.1016/s0140-6736(26)00147-9</summary>
@@ -123,6 +137,7 @@
     <title>Myasthenia Gravis Companion: CAR-T trials halted after three deaths</title>
     <id>https://www.medcompanions.org/changes/#myasthenia-gravis-2026-12-18-cure</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myasthenia-gravis/cure/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="myasthenia-gravis" label="Myasthenia Gravis Companion"/>
     <summary>A journal letter reports that trials of rapcabtagene autoleucel in autoimmune diseases, including myasthenia gravis, were temporarily halted after three patients died. Source: Gold et al., 2026: https://doi.org/10.1016/s1474-4422(26)00392-3</summary>
@@ -131,6 +146,7 @@
     <title>Myasthenia Gravis Companion: How often newborns are affected</title>
     <id>https://www.medcompanions.org/changes/#myasthenia-gravis-2026-12-18-living</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myasthenia-gravis/living/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="myasthenia-gravis" label="Myasthenia Gravis Companion"/>
     <summary>Added an Ontario study that found neonatal myasthenia in 3.8% of infants of mothers with MG, lower than the older figures on the page. Its records may undercount cases. Source: Breiner et al., 2026: https://doi.org/10.1001/jamanetworkopen.2026.48078</summary>
@@ -139,6 +155,7 @@
     <title>Myasthenia Gravis Companion: Newer C5 medicines added to more pages</title>
     <id>https://www.medcompanions.org/changes/#myasthenia-gravis-2026-12-18-nursing</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myasthenia-gravis/nursing/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="myasthenia-gravis" label="Myasthenia Gravis Companion"/>
     <summary>Four places that listed only the older C5 medicines now include gefurulimab and cemdisiran, with the same meningococcal precautions. Source: US label for Klygefa, 2026: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761488s000lbl.pdf; US label for Livsayis, 2026: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221251Orig1s000lbl.pdf</summary>
@@ -147,6 +164,7 @@
     <title>Obesity Companion: Orforglipron (Foundayo): new US label</title>
     <id>https://www.medcompanions.org/changes/#obesity-2026-12-18-glp</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/obesity/glp/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="obesity" label="Obesity Companion"/>
     <summary>The December 2026 label adds type 2 diabetes as a use, changes the dose steps and adds the warning on NAION. Source: FDA approval letter and label for Foundayo, December 2026: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220934s002lbl.pdf</summary>
@@ -155,6 +173,7 @@
     <title>Obesity Companion: The NAION warning reaches the Zepbound label</title>
     <id>https://www.medcompanions.org/changes/#obesity-2026-12-18-sideeffects</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/obesity/sideeffects/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="obesity" label="Obesity Companion"/>
     <summary>The page now quotes the label, which says the data have not established that the medicine causes the condition. Source: US label for Zepbound, 2026: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b</summary>
@@ -163,6 +182,7 @@
     <title>Parkinson&#x27;s Companion: Extended-release levodopa authorised in the EU</title>
     <id>https://www.medcompanions.org/changes/#parkinsons-disease-2026-12-18-levodopa</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/parkinsons-disease/levodopa/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="parkinsons-disease" label="Parkinson&#x27;s Companion"/>
     <summary>The capsules sold in the US as Crexont were authorised in the EU in August 2026 under the name Hopledo. Source: EMA assessment of Hopledo, 2026: https://www.ema.europa.eu/en/medicines/human/EPAR/hopledo</summary>
@@ -171,6 +191,7 @@
     <title>Stroke Companion: New US guideline for bleeding strokes</title>
     <id>https://www.medcompanions.org/changes/#stroke-2026-12-18-ich</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/stroke/ich/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="stroke" label="Stroke Companion"/>
     <summary>A 2026 guideline replaces the 2022 one that the page uses. A note says so; only the abstract was read, so the page&#x27;s recommendations are still those of 2022. Source: Ziai et al., 2026: https://doi.org/10.1161/str.0000000000000541</summary>
@@ -179,6 +200,7 @@
     <title>Stroke Companion: Cooling the brain during clot removal: two trials, two answers</title>
     <id>https://www.medcompanions.org/changes/#stroke-2026-12-18-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/stroke/frontier/"/>
+    <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="stroke" label="Stroke Companion"/>
     <summary>One trial in China found more people independent at 90 days with cold saline; a second, similar trial did not. Source: Huang et al., 2026: https://doi.org/10.1001/jama.2026.23982; Che et al., 2026: https://doi.org/10.1001/jama.2026.23967</summary>
@@ -187,6 +209,7 @@
     <title>Bipolar Companion: Lithium and thinking</title>
     <id>https://www.medcompanions.org/changes/#bipolar-disorder-2026-12-11-lithium</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/bipolar-disorder/lithium/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="bipolar-disorder" label="Bipolar Companion"/>
     <summary>Added a pooled analysis: people on lithium did worse on processing speed and better on some memory tests. Most of the studies were not randomised, so the cause is uncertain. Source: Tennant et al., 2026: https://doi.org/10.1111/bdi.70206</summary>
@@ -195,6 +218,7 @@
     <title>Bipolar Companion: Remote safety planning did not cut admissions</title>
     <id>https://www.medcompanions.org/changes/#bipolar-disorder-2026-12-11-crisis</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/bipolar-disorder/crisis/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="bipolar-disorder" label="Bipolar Companion"/>
     <summary>Added the RAPID trial in five UK crisis services. None of three remote interventions reduced psychiatric admissions over six months. Source: Morrison et al., 2026: https://doi.org/10.1016/s2215-0366(26)00335-4</summary>
@@ -203,6 +227,7 @@
     <title>BPD Companion: Remote safety planning did not cut admissions</title>
     <id>https://www.medcompanions.org/changes/#borderline-personality-disorder-2026-12-11-crisis</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/borderline-personality-disorder/crisis/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="borderline-personality-disorder" label="BPD Companion"/>
     <summary>Added the RAPID trial in five UK crisis services, where 46% of participants had a diagnosis of emotionally unstable personality disorder. None of three remote interventions reduced admissions. Source: Morrison et al., 2026: https://doi.org/10.1016/s2215-0366(26)00335-4</summary>
@@ -211,30 +236,34 @@
     <title>Cirrhosis Companion: Albumin: it depends on the reason</title>
     <id>https://www.medcompanions.org/changes/#cirrhosis-2026-12-11-ascites</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/cirrhosis/ascites/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="cirrhosis" label="Cirrhosis Companion"/>
     <summary>Added a pooled analysis of randomised trials. Deaths were lower with albumin in spontaneous bacterial peritonitis and hepatic encephalopathy, but not in the other uses it examined. Source: Han et al., 2026: https://doi.org/10.1016/j.cgh.2026.10.037</summary>
   </entry>
   <entry>
-    <title>COPD Companion: GOLD 2027 changes who is in group E</title>
+    <title>COPD Companion: One flare-up now puts a person in COPD group E</title>
     <id>https://www.medcompanions.org/changes/#copd-2026-12-11-assessment</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/copd/assessment/"/>
-    <updated>2026-12-11T00:00:00Z</updated>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
     <category term="copd" label="COPD Companion"/>
-    <summary>In the new report a single moderate or severe flare-up in the past year puts a person in group E. The interactive tool on the page still follows the 2023 rules and says so. Source: GOLD 2027 report: https://goldcopd.org/2027-gold-report-and-pocket-guide/</summary>
+    <summary>Under the GOLD 2027 report, a single moderate or severe flare-up in the past year puts a person in group E. The 2023 rules needed two moderate ones or one hospital stay. The interactive tool on the page still follows the 2023 rules and says so. Entry corrected on 22 December 2026: This entry first said that the 2027 report made this change. It was made in the 2026 report. University of Minnesota College of Pharmacy on the 2026 GOLD report: https://www.pharmacy.umn.edu/optimizing-copd-care-updates-2026-gold-report Source: GOLD 2027 report: https://goldcopd.org/2027-gold-report-and-pocket-guide/</summary>
   </entry>
   <entry>
     <title>COPD Companion: GOLD 2027 on chest CT</title>
     <id>https://www.medcompanions.org/changes/#copd-2026-12-11-lookalikes</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/copd/lookalikes/"/>
-    <updated>2026-12-11T00:00:00Z</updated>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
     <category term="copd" label="COPD Companion"/>
-    <summary>The report recommends a chest CT, where available, in the first evaluation of everyone with COPD. The 2023 report limited it to some groups. Source: GOLD 2027 report: https://goldcopd.org/2027-gold-report-and-pocket-guide/</summary>
+    <summary>The report says a chest CT should be considered, where available, in the first evaluation of everyone with COPD. The 2023 report limited it to some groups. Entry corrected on 22 December 2026: This entry first said that the report recommends the scan for everyone. Its figure on CT says it should be considered. Healio, 9 November 2026, quoting the figure: https://www.healio.com/news/pulmonology/20261109/2027-gold-report-discusses-ct-use-nonpharmacological-treatments-cvd-in-copd Source: GOLD 2027 report: https://goldcopd.org/2027-gold-report-and-pocket-guide/</summary>
   </entry>
   <entry>
     <title>COPD Companion: GOLD 2027 on biologic medicines</title>
     <id>https://www.medcompanions.org/changes/#copd-2026-12-11-escalation</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/copd/escalation/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="copd" label="COPD Companion"/>
     <summary>Added the report&#x27;s step for people who still have flare-ups on triple inhaled therapy and have high blood eosinophils. Source: GOLD 2027 report: https://goldcopd.org/2027-gold-report-and-pocket-guide/</summary>
@@ -243,6 +272,7 @@
     <title>EDS Companion: The revised classification, read in full</title>
     <id>https://www.medcompanions.org/changes/#ehlers-danlos-syndromes-2026-12-11-types</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/ehlers-danlos-syndromes/types/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="ehlers-danlos-syndromes" label="EDS Companion"/>
     <summary>Several rare types have new names and myopathic EDS is no longer on the list. The pages that describe the types were updated. Source: Malfait et al., 2026: https://doi.org/10.1002/ajmg.c.70042</summary>
@@ -251,6 +281,7 @@
     <title>EDS Companion: What the steering committee said about existing diagnoses</title>
     <id>https://www.medcompanions.org/changes/#ehlers-danlos-syndromes-2026-12-11-hsd</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/ehlers-danlos-syndromes/hsd/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="ehlers-danlos-syndromes" label="EDS Companion"/>
     <summary>Added the committee&#x27;s statements on existing hEDS diagnoses and on when new criteria were expected. Overtaken by a later change: The hEDS paper has been temporarily removed. Source: Mendoza-Londono et al., 2026: https://doi.org/10.1002/ajmg.c.70056</summary>
@@ -259,6 +290,7 @@
     <title>EDS Companion: Updated counts for three rare types</title>
     <id>https://www.medcompanions.org/changes/#ehlers-danlos-syndromes-2026-12-11-what</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/ehlers-danlos-syndromes/what/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="ehlers-danlos-syndromes" label="EDS Companion"/>
     <summary>The number of people reported with cardiac-valvular, AEBP1-related and periodontal EDS was brought up to date. Source: Demirdas et al., 2026: https://doi.org/10.1002/ajmg.c.70036; Malfait et al., 2026 (AEBP1): https://doi.org/10.1002/ajmg.c.70030; Kapferer-Seebacher et al., 2026: https://doi.org/10.1002/ajmg.c.70043</summary>
@@ -267,6 +299,7 @@
     <title>MS Companion: Rituximab every 12 months or every 6</title>
     <id>https://www.medcompanions.org/changes/#multiple-sclerosis-2026-12-11-dmt</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/multiple-sclerosis/dmt/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="multiple-sclerosis" label="MS Companion"/>
     <summary>Added a Swedish trial of 207 people in which yearly dosing was no worse than twice-yearly dosing, within the wide margin the trial had set. Source: Svenningsson et al., 2026: https://doi.org/10.1016/j.lanepe.2026.101948</summary>
@@ -275,6 +308,7 @@
     <title>Heart Attack Companion: A new universal definition of heart attack</title>
     <id>https://www.medcompanions.org/changes/#myocardial-infarction-2026-12-11-what</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myocardial-infarction/what/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="myocardial-infarction" label="Heart Attack Companion"/>
     <summary>Added a note on the Fifth Universal Definition, published in August 2026. The rest of the guide still uses the Fourth (2018). Source: Mills et al., 2026: https://doi.org/10.1093/eurheartj/ehag101</summary>
@@ -283,6 +317,7 @@
     <title>Heart Attack Companion: The US primary prevention guideline has been replaced</title>
     <id>https://www.medcompanions.org/changes/#myocardial-infarction-2026-12-11-risk</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myocardial-infarction/risk/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="myocardial-infarction" label="Heart Attack Companion"/>
     <summary>A 2026 guideline retires the 2019 one that the risk page uses. The page now says so; its risk categories have not been revised. Source: Khera et al., 2026: https://doi.org/10.1161/cir.0000000000001498</summary>
@@ -291,6 +326,7 @@
     <title>Heart Attack Companion: Cardiac rehabilitation at home or online</title>
     <id>https://www.medcompanions.org/changes/#myocardial-infarction-2026-12-11-rehab</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myocardial-infarction/rehab/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="myocardial-infarction" label="Heart Attack Companion"/>
     <summary>Added an American Heart Association statement that supervised virtual, remote and hybrid programmes are safe and give gains comparable to attending in person. Source: Beatty et al., 2026: https://doi.org/10.1161/cir.0000000000001494</summary>
@@ -299,6 +335,7 @@
     <title>Stroke Companion: A PCSK9 inhibitor early after some strokes</title>
     <id>https://www.medcompanions.org/changes/#stroke-2026-12-11-carotid</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/stroke/carotid/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="stroke" label="Stroke Companion"/>
     <summary>Added a trial in China in people with narrowed arteries inside the skull. Repeat strokes and TIAs were fewer in the first month. Follow-up lasted one month. Source: Wu et al., 2026: https://doi.org/10.1001/jamaneurol.2026.4436</summary>
@@ -307,6 +344,7 @@
     <title>Stroke Companion: Sleep SMART is listed as completed</title>
     <id>https://www.medcompanions.org/changes/#stroke-2026-12-11-prevent</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/stroke/prevent/"/>
+    <published>2026-12-11T00:00:00Z</published>
     <updated>2026-12-11T00:00:00Z</updated>
     <category term="stroke" label="Stroke Companion"/>
     <summary>The registry shows this trial of CPAP after stroke finished in July 2026. No results are posted yet. Source: ClinicalTrials.gov NCT03812653: https://clinicaltrials.gov/study/NCT03812653</summary>
@@ -315,6 +353,7 @@
     <title>ADHD Companion: Omega-3: the reading has changed</title>
     <id>https://www.medcompanions.org/changes/#adhd-2026-12-04-therapy</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/adhd/therapy/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="adhd" label="ADHD Companion"/>
     <summary>The guide had described a small effect. It now adds a larger analysis whose authors conclude there seems to be no benefit, and the 2026 consensus, which agrees. Source: Händel et al., 2021: https://doi.org/10.3390/nu13041226; Faraone et al., 2026: https://doi.org/10.1016/j.neubiorev.2026.107083</summary>
@@ -323,6 +362,7 @@
     <title>ADHD Companion: Mindfulness: it depends on the comparison</title>
     <id>https://www.medcompanions.org/changes/#adhd-2026-12-04-therapy-2</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/adhd/therapy/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="adhd" label="ADHD Companion"/>
     <summary>Benefits seen against waiting lists were small or absent against active comparisons. The page now says so. Source: Oliva et al., 2021: https://doi.org/10.1016/j.jad.2021.05.068; Faraone et al., 2026: https://doi.org/10.1016/j.neubiorev.2026.107083</summary>
@@ -331,6 +371,7 @@
     <title>Colorectal Cancer Companion: First colonoscopy after high-risk polyps: 5 or 3 years</title>
     <id>https://www.medcompanions.org/changes/#colorectal-cancer-2026-12-04-schedule</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/colorectal-cancer/schedule/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="colorectal-cancer" label="Colorectal Cancer Companion"/>
     <summary>Added an interim analysis of the EPoS II trial, in which colorectal cancer was about as common with a first check at 5 years as at 3. The trial&#x27;s 10-year result is still to come. Source: Jover et al., 2026: https://doi.org/10.1056/nejmoa2603816</summary>
@@ -339,6 +380,7 @@
     <title>CF Companion: What carrier screening panels miss</title>
     <id>https://www.medcompanions.org/changes/#cystic-fibrosis-2026-12-04-gene</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/cystic-fibrosis/gene/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="cystic-fibrosis" label="CF Companion"/>
     <summary>Added a US laboratory study in which a 23-variant panel would have found 55% of the carriers that full gene sequencing found. Source: Makhamreh et al., 2026: https://doi.org/10.1001/jama.2026.22376</summary>
@@ -347,6 +389,7 @@
     <title>EDS Companion: A revised classification of the EDS types</title>
     <id>https://www.medcompanions.org/changes/#ehlers-danlos-syndromes-2026-12-04-types</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/ehlers-danlos-syndromes/types/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="ehlers-danlos-syndromes" label="EDS Companion"/>
     <summary>Added the December 2026 classification, which names each type by its gene and its clinical type. Source: Malfait et al., 2026: https://doi.org/10.1002/ajmg.c.70042</summary>
@@ -355,6 +398,7 @@
     <title>EDS Companion: A proposal to group hEDS with HSD</title>
     <id>https://www.medcompanions.org/changes/#ehlers-danlos-syndromes-2026-12-04-hsd</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/ehlers-danlos-syndromes/hsd/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="ehlers-danlos-syndromes" label="EDS Companion"/>
     <summary>Added a steering committee&#x27;s majority view that hEDS and HSD are one condition and no longer a type of EDS. Overtaken by a later change: The hEDS paper has been temporarily removed. Source: Mendoza-Londono et al., 2026: https://doi.org/10.1002/ajmg.c.70056</summary>
@@ -363,6 +407,7 @@
     <title>FMF Companion: CHIVE-18: a severe MEFV disease that is not classic FMF</title>
     <id>https://www.medcompanions.org/changes/#fmf-2026-12-04-ddx</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/fmf/ddx/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="fmf" label="FMF Companion"/>
     <summary>Added a series of 44 people with one particular pair of MEFV variants and very high IL-18. A case series cannot say how many people with these variants become ill. Source: Stone et al., 2026: https://doi.org/10.1073/pnas.2605312123</summary>
@@ -371,6 +416,7 @@
     <title>MS Companion: Infections on anti-CD20 medicines</title>
     <id>https://www.medcompanions.org/changes/#multiple-sclerosis-2026-12-04-safety</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/multiple-sclerosis/safety/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="multiple-sclerosis" label="MS Companion"/>
     <summary>Added a Danish register study in which hospital stays for infection were more common on anti-CD20 medicines than on teriflunomide. It is observational. Source: Holm et al., 2026: https://doi.org/10.1001/jamaneurol.2026.4535</summary>
@@ -379,6 +425,7 @@
     <title>Sepsis Companion: New international guideline for children with sepsis</title>
     <id>https://www.medcompanions.org/changes/#sepsis-and-shock-2026-12-04-children</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/sepsis-and-shock/children/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="sepsis-and-shock" label="Sepsis Companion"/>
     <summary>The page now follows the 2026 guideline. It no longer suggests screening every acutely unwell child, saying the evidence is insufficient to recommend it. Source: Weiss et al., 2026: https://doi.org/10.1097/pcc.0000000000003927</summary>
@@ -387,6 +434,7 @@
     <title>Stroke Companion: LIBREXIA-STROKE is listed as completed</title>
     <id>https://www.medcompanions.org/changes/#stroke-2026-12-04-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/stroke/frontier/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="stroke" label="Stroke Companion"/>
     <summary>The registry shows the milvexian trial finished in October 2026. No results are posted yet. Source: ClinicalTrials.gov NCT05702034: https://clinicaltrials.gov/study/NCT05702034</summary>
@@ -395,6 +443,7 @@
     <title>ADHD Companion: School accommodations tested in a randomised trial</title>
     <id>https://www.medcompanions.org/changes/#adhd-2026-11-20-parenting</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/adhd/parenting/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="adhd" label="ADHD Companion"/>
     <summary>Four common accommodations, such as extra time and frequent breaks, did not significantly improve behaviour or schoolwork. The trial ran in summer-programme classrooms, not regular schools. Source: Fabiano et al., 2026: https://doi.org/10.1001/jamapediatrics.2026.5973</summary>
@@ -403,6 +452,7 @@
     <title>ALS Companion: Oral edaravone: the ADORE trial is published</title>
     <id>https://www.medcompanions.org/changes/#als-2026-11-20-drugs</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/als/drugs/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="als" label="ALS Companion"/>
     <summary>The page now quotes the paper instead of the registry. The trial did not meet its main goal. Source: van Eijk et al., 2026: https://doi.org/10.1016/s1474-4422(26)00336-4</summary>
@@ -411,6 +461,7 @@
     <title>Autism Companion: Guided self-help for depression in autistic adults</title>
     <id>https://www.medcompanions.org/changes/#autism-2026-11-20-therapies</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/autism/therapies/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="autism" label="Autism Companion"/>
     <summary>Added ADEPT-2, a trial of 266 adults in which adapted guided self-help lowered depression scores more than usual care did. Source: Russell et al., 2026: https://doi.org/10.1159/pps/aemag025</summary>
@@ -419,6 +470,7 @@
     <title>Autism Companion: Cannabidiol did not help severe behaviour problems</title>
     <id>https://www.medcompanions.org/changes/#autism-2026-11-20-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/autism/frontier/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="autism" label="Autism Companion"/>
     <summary>Added a trial in 131 children and adolescents with intellectual disability, most of them autistic. Irritability was no better with cannabidiol than with placebo. Source: Efron et al., 2026: https://doi.org/10.1001/jamapediatrics.2026.5152</summary>
@@ -427,6 +479,7 @@
     <title>Bipolar Companion: Lithium and suicide: more uncertainty</title>
     <id>https://www.medcompanions.org/changes/#bipolar-disorder-2026-11-20-lithium</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/bipolar-disorder/lithium/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="bipolar-disorder" label="Bipolar Companion"/>
     <summary>Added a 2026 re-analysis of the randomised trials, which found a weaker and less certain signal than earlier reviews. The authors say lithium remains a treatment option. Source: Yano et al., 2026: https://doi.org/10.1176/appi.ajp.20260631</summary>
@@ -435,6 +488,7 @@
     <title>MS Companion: The 2024 McDonald criteria in optic neuritis</title>
     <id>https://www.medcompanions.org/changes/#multiple-sclerosis-2026-11-20-dx</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/multiple-sclerosis/dx/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="multiple-sclerosis" label="MS Companion"/>
     <summary>Added a study of 310 people. The 2024 criteria found more cases of MS than the 2017 criteria, but also wrongly labelled some people who had NMOSD or MOGAD. Source: Klyscz et al., 2026: https://doi.org/10.1016/s1474-4422(26)00352-2</summary>
@@ -443,6 +497,7 @@
     <title>Myasthenia Gravis Companion: Gefurulimab approved in the US</title>
     <id>https://www.medcompanions.org/changes/#myasthenia-gravis-2026-11-20-biologics</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myasthenia-gravis/biologics/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="myasthenia-gravis" label="Myasthenia Gravis Companion"/>
     <summary>Added the November 2026 approval of Klygefa for adults with generalised, AChR-antibody-positive myasthenia gravis, with its boxed warning on meningococcal infection. Source: US label for Klygefa, 2026: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761488s000lbl.pdf</summary>
@@ -451,6 +506,7 @@
     <title>Obesity Companion: Tirzepatide in adolescents</title>
     <id>https://www.medcompanions.org/changes/#obesity-2026-11-20-children</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/obesity/children/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="obesity" label="Obesity Companion"/>
     <summary>Added a 72-week trial in 160 people aged 12 to under 18. BMI fell with tirzepatide and barely changed with placebo. Source: Kelly et al., 2026: https://doi.org/10.1001/jama.2026.23420</summary>
@@ -459,6 +515,7 @@
     <title>Obesity Companion: Semaglutide in children aged 6 to under 12</title>
     <id>https://www.medcompanions.org/changes/#obesity-2026-11-20-children-2</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/obesity/children/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="obesity" label="Obesity Companion"/>
     <summary>Added the STEP Young trial, in which BMI fell with semaglutide and rose with placebo. This is one trial and not a labelled use. Source: Jastreboff et al., 2026: https://doi.org/10.1056/nejmoa2604058</summary>
@@ -467,6 +524,7 @@
     <title>Obesity Companion: US warning on a rare eye condition with GLP-1 medicines</title>
     <id>https://www.medcompanions.org/changes/#obesity-2026-11-20-sideeffects</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/obesity/sideeffects/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="obesity" label="Obesity Companion"/>
     <summary>The FDA told makers of GLP-1 medicines to add a warning about a possible higher risk of NAION, which can cause sudden loss of vision. Source: FDA Drug Safety Communication, 2026: https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential</summary>
@@ -475,6 +533,7 @@
     <title>Stroke Companion: Asundexian: the full US label</title>
     <id>https://www.medcompanions.org/changes/#stroke-2026-11-20-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/stroke/frontier/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="stroke" label="Stroke Companion"/>
     <summary>The page now quotes the label itself for the dose, who it is for and bleeding figures. Source: US label for Sunharbo, 2026: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f48aee87-69a8-45a6-afa5-0917807efb70</summary>
@@ -483,6 +542,7 @@
     <title>TB Companion: PARADIGM4TB: ten new combinations compared</title>
     <id>https://www.medcompanions.org/changes/#tuberculosis-2026-11-20-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/tuberculosis/frontier/"/>
+    <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="tuberculosis" label="TB Companion"/>
     <summary>Added the first stage of a trial of 16-week regimens. Two were chosen for further testing; the authors say the results do not establish how well they work. Source: Esmail et al., 2026: https://doi.org/10.1056/nejmoa2611913</summary>
@@ -491,6 +551,7 @@
     <title>ADHD Companion: Exercise: the consensus has shifted</title>
     <id>https://www.medcompanions.org/changes/#adhd-2026-11-27-living</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/adhd/living/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="adhd" label="ADHD Companion"/>
     <summary>The World Federation of ADHD&#x27;s 2026 update is more positive about regular exercise than its 2021 statement, though it rates the certainty of such evidence as low. The page now reflects that. Source: Faraone et al., 2026: https://doi.org/10.1016/j.neubiorev.2026.107083</summary>
@@ -499,6 +560,7 @@
     <title>ADHD Companion: An earlier first description of ADHD</title>
     <id>https://www.medcompanions.org/changes/#adhd-2026-11-27-history</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/adhd/history/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="adhd" label="ADHD Companion"/>
     <summary>A 1753 Dutch medical book by Cornelius Kloekhof may describe attention problems before Weikard&#x27;s 1775 textbook, which the guide had called the earliest. Source: van Kernebeek et al., 2024: https://doi.org/10.1177/10870547241238926</summary>
@@ -507,6 +569,7 @@
     <title>ADHD Companion: Correction carried over from a cited paper</title>
     <id>https://www.medcompanions.org/changes/#adhd-2026-11-27-risk</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/adhd/risk/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="adhd" label="ADHD Companion"/>
     <summary>A study of paracetamol in pregnancy published an erratum. One figure on the page changed slightly; the authors say their conclusions did not. Source: Luo et al., 2026: https://doi.org/10.1001/jamainternmed.2026.2215</summary>
@@ -515,6 +578,7 @@
     <title>ALS Companion: Fosigotifator did not slow ALS</title>
     <id>https://www.medcompanions.org/changes/#als-2026-11-27-cure</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/als/cure/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="als" label="ALS Companion"/>
     <summary>The HEALEY platform trial of this drug is published and replaces a news report as the source. Source: Ajroud-Driss et al., 2026: https://doi.org/10.1001/jamanetworkopen.2026.45545</summary>
@@ -523,6 +587,7 @@
     <title>Autism Companion: Correction carried over from a cited paper</title>
     <id>https://www.medcompanions.org/changes/#autism-2026-11-27-risk</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/autism/risk/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="autism" label="Autism Companion"/>
     <summary>A study of paracetamol in pregnancy published an erratum. One comparison figure on the page changed slightly; the sibling comparison and the authors&#x27; conclusions did not. Source: Luo et al., 2026: https://doi.org/10.1001/jamainternmed.2026.2215</summary>
@@ -531,6 +596,7 @@
     <title>Bipolar Companion: A second aspirin trial, with the opposite result</title>
     <id>https://www.medcompanions.org/changes/#bipolar-disorder-2026-11-27-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/bipolar-disorder/frontier/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="bipolar-disorder" label="Bipolar Companion"/>
     <summary>A 100-person trial found aspirin helped bipolar depression, where an earlier, larger trial found no effect on mood instability. The page shows both and still says aspirin is not supported for routine use. Source: Dominiak et al., 2026: https://doi.org/10.3390/jcm15218349</summary>
@@ -539,6 +605,7 @@
     <title>Colorectal Cancer Companion: Aspirin dose in Lynch syndrome</title>
     <id>https://www.medcompanions.org/changes/#colorectal-cancer-2026-11-27-genes</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/colorectal-cancer/genes/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="colorectal-cancer" label="Colorectal Cancer Companion"/>
     <summary>The CaPP3 trial&#x27;s first results replace the line saying there were none. On the main analysis 100 mg was no worse than 600 mg for preventing cancers, but the authors say this could not be formally concluded. Source: Burn et al., 2026: https://doi.org/10.1016/s2468-1253(26)00114-7</summary>
@@ -547,6 +614,7 @@
     <title>CF Companion: Stopping mucus-thinning nebulisers</title>
     <id>https://www.medcompanions.org/changes/#cystic-fibrosis-2026-11-27-clearance</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/cystic-fibrosis/clearance/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="cystic-fibrosis" label="CF Companion"/>
     <summary>Added the CF STORM trial in people taking elexacaftor-tezacaftor-ivacaftor. Lung function held up after stopping, but flare-ups were more frequent. Source: Davies et al., 2026: https://doi.org/10.1016/s2213-2600(26)00328-0</summary>
@@ -555,6 +623,7 @@
     <title>Gout Companion: Why NASP (SEL-212) was not approved</title>
     <id>https://www.medcompanions.org/changes/#gout-2026-11-27-cure</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/gout/cure/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="gout" label="Gout Companion"/>
     <summary>Added the FDA&#x27;s published letter declining the application in its present form. Much of it is redacted; the readable headings concern product quality and facility inspections. Source: FDA complete response letter, BLA 761438, 2026: https://download.open.fda.gov/crl/CRL_BLA761438_20260626_Redacted.pdf</summary>
@@ -563,6 +632,7 @@
     <title>GBS Companion: Imlifidase: the phase 2 trial is published</title>
     <id>https://www.medcompanions.org/changes/#guillain-barre-syndrome-2026-11-27-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/guillain-barre-syndrome/frontier/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="guillain-barre-syndrome" label="GBS Companion"/>
     <summary>The page no longer rests on registry results alone. The trial had one arm and no comparison group. Source: Attarian et al., 2026: https://doi.org/10.1056/evidoa2600154</summary>
@@ -571,6 +641,7 @@
     <title>Myasthenia Gravis Companion: Cemdisiran approved in the US</title>
     <id>https://www.medcompanions.org/changes/#myasthenia-gravis-2026-11-27-biologics</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myasthenia-gravis/biologics/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="myasthenia-gravis" label="Myasthenia Gravis Companion"/>
     <summary>Added the November 2026 approval of Livsayis for adults with generalised, AChR-antibody-positive myasthenia gravis, with its boxed warning on meningococcal infection. Source: US label for Livsayis, 2026: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221251Orig1s000lbl.pdf</summary>
@@ -579,6 +650,7 @@
     <title>Heart Attack Companion: Milvexian after an acute coronary syndrome</title>
     <id>https://www.medcompanions.org/changes/#myocardial-infarction-2026-11-27-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myocardial-infarction/frontier/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="myocardial-infarction" label="Heart Attack Companion"/>
     <summary>Added LIBREXIA-ACS, which was stopped early because milvexian was not going to show a benefit over placebo. Source: Gibson et al., 2026: https://doi.org/10.1056/nejmoa2608717</summary>
@@ -587,6 +659,7 @@
     <title>Obesity Companion: WHO guidelines for children and adolescents</title>
     <id>https://www.medcompanions.org/changes/#obesity-2026-11-27-children</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/obesity/children/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="obesity" label="Obesity Companion"/>
     <summary>Added WHO&#x27;s position: behaviour-change support for all ages, no medicines or surgery for children under 10, and strict conditions for adolescents. Source: Garcia-Casal et al., 2026: https://doi.org/10.1111/obr.70248</summary>
@@ -595,6 +668,7 @@
     <title>Obesity Companion: US advice on GLP-1 medicines and pregnancy</title>
     <id>https://www.medcompanions.org/changes/#obesity-2026-11-27-pregnancy</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/obesity/pregnancy/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="obesity" label="Obesity Companion"/>
     <summary>Added the October 2026 ACOG advisory, which advises against using them during pregnancy. Source: ACOG Practice Advisory, October 2026: https://www.acog.org/clinical/guidance/practice-advisory/2026/10/use-of-glucagon-like-peptide-1-receptor-agonists-in-pregnancy-and-lactation</summary>
@@ -603,6 +677,7 @@
     <title>Sepsis Companion: Ringer&#x27;s lactate or saline in septic shock</title>
     <id>https://www.medcompanions.org/changes/#sepsis-and-shock-2026-11-27-fluids</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/sepsis-and-shock/fluids/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="sepsis-and-shock" label="Sepsis Companion"/>
     <summary>Added the FISSH trial: deaths in hospital were similar with either fluid. Source: Rochwerg et al., 2026: https://doi.org/10.1016/s2213-2600(26)00347-4</summary>
@@ -611,6 +686,7 @@
     <title>Sepsis Companion: Fluids in the ambulance for suspected sepsis</title>
     <id>https://www.medcompanions.org/changes/#sepsis-and-shock-2026-11-27-fluids-2</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/sepsis-and-shock/fluids/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="sepsis-and-shock" label="Sepsis Companion"/>
     <summary>Added a trial in Ontario: giving more fluid before hospital did not change deaths. Source: Scales et al., 2026: https://doi.org/10.1001/jama.2026.25614</summary>
@@ -619,6 +695,7 @@
     <title>Sepsis Companion: Antibiotics in the ambulance for suspected sepsis</title>
     <id>https://www.medcompanions.org/changes/#sepsis-and-shock-2026-11-27-firsthour</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/sepsis-and-shock/firsthour/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="sepsis-and-shock" label="Sepsis Companion"/>
     <summary>Added the first placebo-controlled trial of antibiotics before hospital. Deaths were similar. Source: Scales et al., 2026: https://doi.org/10.1001/jama.2026.25627</summary>
@@ -627,6 +704,7 @@
     <title>Stroke Companion: Pelacarsen: full results replace the headline</title>
     <id>https://www.medcompanions.org/changes/#stroke-2026-11-27-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/stroke/frontier/"/>
+    <published>2026-11-28T00:00:00Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <category term="stroke" label="Stroke Companion"/>
     <summary>The page had said full data were awaited. It now reports that pelacarsen lowered Lp(a) but not cardiovascular events. Source: Cho et al., 2026: https://doi.org/10.1056/nejmoa2610159</summary>
@@ -635,6 +713,7 @@
     <title>ADHD Companion: Trigeminal nerve stimulation: correction</title>
     <id>https://www.medcompanions.org/changes/#adhd-2026-11-13-frontiers</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/adhd/frontiers/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="adhd" label="ADHD Companion"/>
     <summary>The guide had said the 2019 pilot was waiting for replication. A UK trial in 150 children and adolescents has since found no significant benefit over a sham device, and the page now says so. Source: Conti et al., 2026: https://doi.org/10.1038/s41591-025-04075-x</summary>
@@ -643,6 +722,7 @@
     <title>Alzheimer&#x27;s Companion: Bepranemab: the TOGETHER trial is published</title>
     <id>https://www.medcompanions.org/changes/#alzheimers-2026-11-13-cure</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/alzheimers/cure/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="alzheimers" label="Alzheimer&#x27;s Companion"/>
     <summary>The page now quotes the paper: neither dose of this tau antibody slowed decline on the trial&#x27;s main measure. Source: Barton et al., 2026: https://doi.org/10.1016/S1474-4422(26)00357-1</summary>
@@ -651,6 +731,7 @@
     <title>Cirrhosis Companion: US expert advice on hepatitis D</title>
     <id>https://www.medcompanions.org/changes/#cirrhosis-2026-11-13-hepatitis</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/cirrhosis/hepatitis/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="cirrhosis" label="Cirrhosis Companion"/>
     <summary>Added the AASLD opinion that everyone with hepatitis B should be tested for hepatitis D at least once. Source: Lim et al., 2026: https://doi.org/10.1097/hep.0000000000001909</summary>
@@ -659,6 +740,7 @@
     <title>Cirrhosis Companion: Bepirovirsen approved in the US for chronic hepatitis B</title>
     <id>https://www.medcompanions.org/changes/#cirrhosis-2026-11-13-hepatitis-2</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/cirrhosis/hepatitis/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="cirrhosis" label="Cirrhosis Companion"/>
     <summary>Added the October 2026 approval, for adults without cirrhosis who already take antiviral tablets and meet the label&#x27;s virus and antigen limits. Source: US label for Hibsago, 2026: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cca7226-d8f9-4917-8d10-83e216acf393</summary>
@@ -667,6 +749,7 @@
     <title>Cirrhosis Companion: Two trials in primary biliary cholangitis</title>
     <id>https://www.medcompanions.org/changes/#cirrhosis-2026-11-13-othercauses</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/cirrhosis/othercauses/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="cirrhosis" label="Cirrhosis Companion"/>
     <summary>Seladelpar and elafibranor each brought a liver blood test, ALP, back to normal in more people than placebo did. Neither trial reports survival or liver failure. Source: Levy et al., 2026: https://doi.org/10.1016/j.jhep.2026.10.021; Kowdley et al., 2026: https://doi.org/10.1097/hep.0000000000001906</summary>
@@ -675,6 +758,7 @@
     <title>Cirrhosis Companion: Efinopegdutide in fatty liver disease</title>
     <id>https://www.medcompanions.org/changes/#cirrhosis-2026-11-13-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/cirrhosis/frontier/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="cirrhosis" label="Cirrhosis Companion"/>
     <summary>Added a phase 2b trial in people with moderate to advanced scarring. It was not tested in cirrhosis. Source: Lawitz et al., 2026: https://doi.org/10.1016/s0140-6736(26)02043-x</summary>
@@ -683,6 +767,7 @@
     <title>Colorectal Cancer Companion: US guideline changes for colon cancer</title>
     <id>https://www.medcompanions.org/changes/#colorectal-cancer-2026-11-13-chemo</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/colorectal-cancer/chemo/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="colorectal-cancer" label="Colorectal Cancer Companion"/>
     <summary>Added the panel&#x27;s 2026 statements on DPYD testing before fluoropyrimidines, on atezolizumab after surgery for dMMR disease, and on aspirin for tumours with PI3K pathway changes. Source: Benson et al., 2026: https://doi.org/10.6004/jnccn.2026.0051</summary>
@@ -691,6 +776,7 @@
     <title>CF Companion: Lung function on elexacaftor-tezacaftor-ivacaftor over three years</title>
     <id>https://www.medcompanions.org/changes/#cystic-fibrosis-2026-11-13-lungs</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/cystic-fibrosis/lungs/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="cystic-fibrosis" label="CF Companion"/>
     <summary>Added a French study of 2,321 adults. Lung function rose early on; after that about two thirds had little or no decline and about one third lost more. Source: Burgel et al., 2026: https://doi.org/10.1016/s2213-2600(26)00281-x</summary>
@@ -699,6 +785,7 @@
     <title>Gout Companion: GLP-1 medicines, urate and flares</title>
     <id>https://www.medcompanions.org/changes/#gout-2026-11-13-links</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/gout/links/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="gout" label="Gout Companion"/>
     <summary>Added a pooled analysis of 18 trials in which GLP-1 medicines and tirzepatide lowered urate and flares were less common. Source: Lee et al., 2026: https://doi.org/10.1111/dom.71525</summary>
@@ -707,6 +794,7 @@
     <title>Heart Attack Companion: Pelacarsen lowered Lp(a) but not heart events</title>
     <id>https://www.medcompanions.org/changes/#myocardial-infarction-2026-11-13-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myocardial-infarction/frontier/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="myocardial-infarction" label="Heart Attack Companion"/>
     <summary>The Lp(a)HORIZON trial is published. Heart attacks, strokes and related events were as common with pelacarsen as with placebo. Source: Cho et al., 2026: https://doi.org/10.1056/nejmoa2610159</summary>
@@ -715,6 +803,7 @@
     <title>Heart Attack Companion: Ziltivekimab lowered inflammation but not heart events</title>
     <id>https://www.medcompanions.org/changes/#myocardial-infarction-2026-11-13-frontier-2</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myocardial-infarction/frontier/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="myocardial-infarction" label="Heart Attack Companion"/>
     <summary>Added the ZEUS trial. Markers of inflammation fell, but cardiovascular events were as common as with placebo. Source: Ridker et al., 2026: https://doi.org/10.1056/nejmoa2612126</summary>
@@ -723,6 +812,7 @@
     <title>Heart Attack Companion: Long-term survival in stable coronary disease</title>
     <id>https://www.medcompanions.org/changes/#myocardial-infarction-2026-11-13-cabg</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myocardial-infarction/cabg/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="myocardial-infarction" label="Heart Attack Companion"/>
     <summary>Added longer follow-up of the ISCHEMIA trial: deaths at 11 years were similar whether people started with an invasive or a conservative strategy. It studied stable disease, not heart attack. Source: Hochman et al., 2026: https://doi.org/10.1001/jama.2026.20375</summary>
@@ -731,6 +821,7 @@
     <title>Heart Attack Companion: A county-wide programme for cardiac arrest</title>
     <id>https://www.medcompanions.org/changes/#myocardial-infarction-2026-11-13-call</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myocardial-infarction/call/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="myocardial-infarction" label="Heart Attack Companion"/>
     <summary>Added RACE-CARS, a trial of dispatcher and community training in North Carolina. Survival with good brain function did not differ. It did not test whether CPR helps the person who receives it. Source: Malta Hansen et al., 2026: https://doi.org/10.1056/nejmoa2612757</summary>
@@ -739,6 +830,7 @@
     <title>Obesity Companion: Keeping muscle during weight loss</title>
     <id>https://www.medcompanions.org/changes/#obesity-2026-11-13-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/obesity/frontier/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="obesity" label="Obesity Companion"/>
     <summary>Added COURAGE, a phase 2 trial in which people on semaglutide lost less lean mass when trevogrumab was added. Source: Mosenzon et al., 2026: https://doi.org/10.1016/s0140-6736(26)01953-7</summary>
@@ -747,6 +839,7 @@
     <title>Obesity Companion: Setmelanotide in wider gene groups</title>
     <id>https://www.medcompanions.org/changes/#obesity-2026-11-13-frontier-2</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/obesity/frontier/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="obesity" label="Obesity Companion"/>
     <summary>Registry results of the EMANATE trial show no significant effect on BMI in any of its four groups. The results are not peer-reviewed. Source: ClinicalTrials.gov NCT05093634: https://clinicaltrials.gov/study/NCT05093634</summary>
@@ -755,6 +848,7 @@
     <title>Obesity Companion: How many US adults use GLP-1 medicines</title>
     <id>https://www.medcompanions.org/changes/#obesity-2026-11-13-frontier-3</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/obesity/frontier/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="obesity" label="Obesity Companion"/>
     <summary>Added a CDC survey: about 1 in 10 adults had taken one in the past year, and about 1 in 5 of those had used a compounded product. Source: Pierce et al., 2026: https://doi.org/10.15585/mmwr.mm7544a1</summary>
@@ -763,6 +857,7 @@
     <title>Sepsis Companion: Ulinastatin did not lower deaths in sepsis</title>
     <id>https://www.medcompanions.org/changes/#sepsis-and-shock-2026-11-13-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/sepsis-and-shock/frontier/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="sepsis-and-shock" label="Sepsis Companion"/>
     <summary>Added the ADJUST trial to the list of treatments that did not work. Source: Chen et al., 2026: https://doi.org/10.1016/j.chest.2026.10.033</summary>
@@ -771,6 +866,7 @@
     <title>Stroke Companion: A lower blood pressure target after stroke</title>
     <id>https://www.medcompanions.org/changes/#stroke-2026-11-13-prevent</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/stroke/prevent/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="stroke" label="Stroke Companion"/>
     <summary>Added OPTIMAL-STROKE, a trial in Brazil in which aiming for a systolic pressure below 120 led to fewer cardiovascular events than aiming below 140, but more kidney events. Source: Sampaio Silva et al., 2026: https://doi.org/10.1056/nejmoa2612924</summary>
@@ -779,6 +875,7 @@
     <title>Stroke Companion: Asundexian approved in the US</title>
     <id>https://www.medcompanions.org/changes/#stroke-2026-11-13-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/stroke/frontier/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="stroke" label="Stroke Companion"/>
     <summary>Added the November 2026 approval of asundexian (Sunharbo) with antiplatelet therapy after some ischaemic strokes and high-risk TIAs. Source: FDA news release, 9 November 2026: https://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk</summary>
@@ -787,6 +884,7 @@
     <title>TB Companion: WHO&#x27;s 2026 figures for TB</title>
     <id>https://www.medcompanions.org/changes/#tuberculosis-2026-11-13-what</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/tuberculosis/what/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="tuberculosis" label="TB Companion"/>
     <summary>The headline numbers now come from the Global tuberculosis report 2026. WHO re-estimated earlier years as well, so they should not be compared with past editions. Source: WHO Global tuberculosis report 2026: https://www.who.int/publications/i/item/9789240126480</summary>
@@ -795,6 +893,7 @@
     <title>TB Companion: TB treatment without a diagnosis in infants with HIV and severe pneumonia</title>
     <id>https://www.medcompanions.org/changes/#tuberculosis-2026-11-13-special</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/tuberculosis/special/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="tuberculosis" label="TB Companion"/>
     <summary>Added the EMPIRICAL trial: giving TB treatment to all such infants did not lower deaths compared with treatment guided by tests and the clinician. Source: Domínguez-Rodríguez et al., 2026: https://doi.org/10.1016/s0140-6736(26)01418-2</summary>
@@ -803,6 +902,7 @@
     <title>TB Companion: Drug-resistant TB: WHO&#x27;s 2026 figures</title>
     <id>https://www.medcompanions.org/changes/#tuberculosis-2026-11-13-resistance</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/tuberculosis/resistance/"/>
+    <published>2026-11-13T00:00:00Z</published>
     <updated>2026-11-13T00:00:00Z</updated>
     <category term="tuberculosis" label="TB Companion"/>
     <summary>The counts of people who developed, died of and were treated for rifampicin-resistant TB now come from the 2026 report. Source: WHO Global tuberculosis report 2026: https://www.who.int/publications/i/item/9789240126480</summary>
@@ -811,6 +911,7 @@
     <title>AUD Companion: Kudzu extract: one phase 2b trial</title>
     <id>https://www.medcompanions.org/changes/#alcohol-use-disorder-2026-11-06-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/alcohol-use-disorder/frontier/"/>
+    <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <category term="alcohol-use-disorder" label="AUD Companion"/>
     <summary>Added a trial of 120 adults who took kudzu extract or placebo on days they expected to binge drink. Binge-drinking days were fewer with kudzu. It is a single trial with a self-reported main outcome. Source: Santos et al., 2026: https://doi.org/10.1176/appi.ajp.20251354</summary>
@@ -819,6 +920,7 @@
     <title>Alzheimer&#x27;s Companion: Posdinemab missed its main goal</title>
     <id>https://www.medcompanions.org/changes/#alzheimers-2026-11-06-cure</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/alzheimers/cure/"/>
+    <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <category term="alzheimers" label="Alzheimer&#x27;s Companion"/>
     <summary>Registry results of the AuTonomy trial show that this tau antibody did not slow decline compared with placebo. The trial was terminated. The results are not peer-reviewed. Source: ClinicalTrials.gov NCT04619420: https://clinicaltrials.gov/study/NCT04619420</summary>
@@ -827,6 +929,7 @@
     <title>Autism Companion: Who is diagnosed as an adult</title>
     <id>https://www.medcompanions.org/changes/#autism-2026-11-06-what</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/autism/what/"/>
+    <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <category term="autism" label="Autism Companion"/>
     <summary>Added UK and Swedish records showing that new adult diagnoses rose fastest at ages 16 to 20 and in females. Source: Sadik et al., 2026: https://doi.org/10.1136/bmjment-2026-302983</summary>
@@ -835,6 +938,7 @@
     <title>Autism Companion: A proposed reason for the female protective effect</title>
     <id>https://www.medcompanions.org/changes/#autism-2026-11-06-genes</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/autism/genes/"/>
+    <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <category term="autism" label="Autism Companion"/>
     <summary>Added laboratory work suggesting that the gene ZFX may cushion the effect of mutations in other autism genes. It rests on cell models only. Source: Andersen et al., 2026: https://doi.org/10.1038/s41586-026-11236-6</summary>
@@ -843,6 +947,7 @@
     <title>EDS Companion: How common hEDS and HSD are</title>
     <id>https://www.medcompanions.org/changes/#ehlers-danlos-syndromes-2026-11-06-what</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/ehlers-danlos-syndromes/what/"/>
+    <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <category term="ehlers-danlos-syndromes" label="EDS Companion"/>
     <summary>Added a systematic review that found the evidence too thin for a firm population figure, and a study of coded diagnoses in US health records. Source: Pearson et al., 2026: https://doi.org/10.1371/journal.pdig.0001707; Carnerup et al., 2026: https://doi.org/10.1007/s00296-026-06346-3</summary>
@@ -851,6 +956,7 @@
     <title>FMF Companion: Throat infections before FMF is diagnosed</title>
     <id>https://www.medcompanions.org/changes/#fmf-2026-11-06-ddx</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/fmf/ddx/"/>
+    <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <category term="fmf" label="FMF Companion"/>
     <summary>Added an Israeli records study in which people later diagnosed with FMF had been seen more often for tonsillitis, mouth ulcers and swollen neck glands than matched controls. Source: Magen et al., 2026: https://doi.org/10.1111/joim.70177</summary>
@@ -859,6 +965,7 @@
     <title>Gout Companion: App-supported treat-to-target care</title>
     <id>https://www.medcompanions.org/changes/#gout-2026-11-06-t2t</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/gout/t2t/"/>
+    <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <category term="gout" label="Gout Companion"/>
     <summary>Added a one-year trial in 280 men in Shanghai: more of them reached the urate target with app reminders and weekly physician review than with usual care. Source: Gao et al., 2026: https://doi.org/10.1002/art.70387</summary>
@@ -867,6 +974,7 @@
     <title>MS Companion: The 2024 McDonald criteria and MRI findings without symptoms</title>
     <id>https://www.medcompanions.org/changes/#multiple-sclerosis-2026-11-06-dx</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/multiple-sclerosis/dx/"/>
+    <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <category term="multiple-sclerosis" label="MS Companion"/>
     <summary>Added an Italian study in which about two thirds of people with radiologically isolated syndrome met the 2024 criteria for MS at baseline. Source: Di Filippo et al., 2026: https://doi.org/10.1212/wnl.0000000000218691</summary>
@@ -875,6 +983,7 @@
     <title>TB Companion: WHO&#x27;s new guideline on TB treatment</title>
     <id>https://www.medcompanions.org/changes/#tuberculosis-2026-11-06-drtb</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/tuberculosis/drtb/"/>
+    <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <category term="tuberculosis" label="TB Companion"/>
     <summary>The regimen table now follows the September 2026 edition, which chooses the regimen for pulmonary pre-XDR-TB by how severe the disease is. The earlier table was corrected. Source: WHO tuberculosis guidelines, Module 4, 2026: https://iris.who.int/handle/10665/387622</summary>
@@ -883,6 +992,7 @@
     <title>TB Companion: Palliative care alongside TB treatment</title>
     <id>https://www.medcompanions.org/changes/#tuberculosis-2026-11-06-drtb-2</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/tuberculosis/drtb/"/>
+    <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <category term="tuberculosis" label="TB Companion"/>
     <summary>Added WHO&#x27;s first recommendation on palliative care in TB. It is given together with effective treatment for drug-resistant TB, not instead of it. Source: WHO tuberculosis guidelines, Module 4, 2026: https://iris.who.int/handle/10665/387622</summary>
@@ -891,6 +1001,7 @@
     <title>Autism Companion: An Angelman syndrome trial stopped: correction</title>
     <id>https://www.medcompanions.org/changes/#autism-2026-11-04-frontier</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/autism/frontier/"/>
+    <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <category term="autism" label="Autism Companion"/>
     <summary>The guide had said three phase 3 antisense trials were registered. One of them, of GTX-102, has been terminated for lack of efficacy, and the page now says so. Source: ClinicalTrials.gov NCT06617429: https://clinicaltrials.gov/study/NCT06617429</summary>
@@ -899,14 +1010,16 @@
     <title>Colorectal Cancer Companion: Immunotherapy before surgery in pMMR colon cancer</title>
     <id>https://www.medcompanions.org/changes/#colorectal-cancer-2026-11-04-cure</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/colorectal-cancer/cure/"/>
-    <updated>2026-11-06T00:00:00Z</updated>
+    <published>2026-11-06T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
     <category term="colorectal-cancer" label="Colorectal Cancer Companion"/>
-    <summary>Added UNICORN, a phase 2 trial of 56 people testing botensilimab with or without balstilimab before surgery. Source: Ghelardi et al., 2026: https://doi.org/10.1038/s41591-026-04710-1</summary>
+    <summary>Added UNICORN, a phase 2 trial testing botensilimab with or without balstilimab before surgery. Of its 56 people, 28 had pMMR tumours. Entry corrected on 22 December 2026: This entry first gave only the total of 56 people, half of whom had dMMR tumours. Source: Ghelardi et al., 2026: https://doi.org/10.1038/s41591-026-04710-1</summary>
   </entry>
   <entry>
     <title>TB Companion: WHO&#x27;s new guideline on TB diagnosis</title>
     <id>https://www.medcompanions.org/changes/#tuberculosis-2026-11-04-diagnose</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/tuberculosis/diagnose/"/>
+    <published>2026-11-06T00:00:00Z</published>
     <updated>2026-11-06T00:00:00Z</updated>
     <category term="tuberculosis" label="TB Companion"/>
     <summary>Added the near point-of-care molecular tests that WHO recommended in November 2026 as a first test in place of smear microscopy, with tongue swabs for people who cannot produce sputum. Source: WHO tuberculosis guidelines, Module 3, 2026: https://iris.who.int/handle/10665/387985</summary>
@@ -915,6 +1028,7 @@
     <title>Alzheimer&#x27;s Companion: A second medicine approved in the US for agitation</title>
     <id>https://www.medcompanions.org/changes/#alzheimers-2026-10-31-bpsd</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/alzheimers/bpsd/"/>
+    <published>2026-10-31T00:00:00Z</published>
     <updated>2026-10-31T00:00:00Z</updated>
     <category term="alzheimers" label="Alzheimer&#x27;s Companion"/>
     <summary>The guide named brexpiprazole as the only approved option. It now also reports the April 2026 approval of Auvelity (dextromethorphan-bupropion) for agitation in Alzheimer&#x27;s dementia, with its boxed warning. Source: US label for Auvelity, 2026: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcefda7c-9a68-278e-e053-2995a90aec79</summary>
@@ -923,6 +1037,7 @@
     <title>Colorectal Cancer Companion: Atezolizumab after surgery is now on the US label</title>
     <id>https://www.medcompanions.org/changes/#colorectal-cancer-2026-10-31-chemo</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/colorectal-cancer/chemo/"/>
+    <published>2026-10-31T00:00:00Z</published>
     <updated>2026-10-31T00:00:00Z</updated>
     <category term="colorectal-cancer" label="Colorectal Cancer Companion"/>
     <summary>The label added atezolizumab with chemotherapy for stage III dMMR colon cancer in October 2026. The guide already showed the trial and now shows the approval. Source: US label for Tecentriq, 2026: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee</summary>
@@ -931,6 +1046,7 @@
     <title>TB Companion: WHO&#x27;s third catalogue of resistance mutations</title>
     <id>https://www.medcompanions.org/changes/#tuberculosis-2026-10-31-resistance</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/tuberculosis/resistance/"/>
+    <published>2026-10-31T00:00:00Z</published>
     <updated>2026-10-31T00:00:00Z</updated>
     <category term="tuberculosis" label="TB Companion"/>
     <summary>The resistance page now uses the October 2026 edition, which detects more bedaquiline resistance than the second edition did and adds pretomanid and cycloserine. Source: WHO mutation catalogue, third edition, 2026: https://www.who.int/publications/i/item/9789240124653</summary>
@@ -939,6 +1055,7 @@
     <title>Alzheimer&#x27;s Companion: A larger genetic study of Alzheimer&#x27;s disease</title>
     <id>https://www.medcompanions.org/changes/#alzheimers-2026-10-30-genes</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/alzheimers/genes/"/>
+    <published>2026-10-30T00:00:00Z</published>
     <updated>2026-10-30T00:00:00Z</updated>
     <category term="alzheimers" label="Alzheimer&#x27;s Companion"/>
     <summary>The genes page now reports a study across several ancestries that found 118 risk regions, plus 9 in ancestry-specific analyses. It replaces the 2022 study as the largest one cited. Source: Uffelmann et al., 2026: https://doi.org/10.1038/s41586-026-11206-y</summary>
@@ -947,6 +1064,7 @@
     <title>Colorectal Cancer Companion: A second blood test for screening is approved in the US</title>
     <id>https://www.medcompanions.org/changes/#colorectal-cancer-2026-10-30-screening</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/colorectal-cancer/screening/"/>
+    <published>2026-10-30T00:00:00Z</published>
     <updated>2026-10-30T00:00:00Z</updated>
     <category term="colorectal-cancer" label="Colorectal Cancer Companion"/>
     <summary>The FDA approved SimpleScreen CRC in July 2026, so Shield is no longer described as the only approved blood test. A positive result still needs a colonoscopy. Source: FDA approval record P250029, 2026: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250029</summary>
@@ -955,6 +1073,7 @@
     <title>Parkinson&#x27;s Companion: NOPARK: nicotinamide riboside did not help</title>
     <id>https://www.medcompanions.org/changes/#parkinsons-disease-2026-10-30-cure</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/parkinsons-disease/cure/"/>
+    <published>2026-10-30T00:00:00Z</published>
     <updated>2026-10-30T00:00:00Z</updated>
     <category term="parkinsons-disease" label="Parkinson&#x27;s Companion"/>
     <summary>Added a phase 3 trial in early Parkinson&#x27;s in which symptom scores worsened more on nicotinamide riboside than on placebo. Source: Brakedal et al., 2026: https://doi.org/10.1001/jama.2026.18828</summary>
@@ -963,6 +1082,7 @@
     <title>ALS Companion: International consensus on genetic testing added</title>
     <id>https://www.medcompanions.org/changes/#als-2026-10-29-genes</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/als/genes/"/>
+    <published>2026-10-29T00:00:00Z</published>
     <updated>2026-10-29T00:00:00Z</updated>
     <category term="als" label="ALS Companion"/>
     <summary>The genes page now cites worldwide consensus advice on genetic counselling and testing in ALS, published by a task force of the International Alliance of ALS/MND Associations. Source: Salmon et al., 2026: https://doi.org/10.1093/brain/awag375</summary>
@@ -971,6 +1091,7 @@
     <title>Colorectal Cancer Companion: Dostarlimab for dMMR rectal cancer: correction</title>
     <id>https://www.medcompanions.org/changes/#colorectal-cancer-2026-10-29-rectal</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/colorectal-cancer/rectal/"/>
+    <published>2026-10-29T00:00:00Z</published>
     <updated>2026-10-29T00:00:00Z</updated>
     <category term="colorectal-cancer" label="Colorectal Cancer Companion"/>
     <summary>The guide had said there was no US label for dostarlimab in localised rectal cancer. It now reports the accelerated approval and the interim results of the single-arm AZUR-1 trial behind it. Source: Cercek et al., 2026: https://doi.org/10.1016/j.annonc.2026.10.1280; US label for Jemperli, 2026: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=095eab9f-545a-4f12-bfb7-19477fb901a5</summary>
@@ -979,6 +1100,7 @@
     <title>Colorectal Cancer Companion: IROCAS: a three-drug regimen did not beat standard chemotherapy</title>
     <id>https://www.medcompanions.org/changes/#colorectal-cancer-2026-10-29-chemo</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/colorectal-cancer/chemo/"/>
+    <published>2026-10-29T00:00:00Z</published>
     <updated>2026-10-29T00:00:00Z</updated>
     <category term="colorectal-cancer" label="Colorectal Cancer Companion"/>
     <summary>A phase 3 trial in high-risk stage III colon cancer found no gain in disease-free survival with mFOLFIRINOX over mFOLFOX6. It is now listed with the other adjuvant trials. Source: Bennouna et al., 2026: https://doi.org/10.1016/j.annonc.2026.10.104</summary>
@@ -987,6 +1109,7 @@
     <title>Colorectal Cancer Companion: Adagrasib: correction</title>
     <id>https://www.medcompanions.org/changes/#colorectal-cancer-2026-10-29-metastatic</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/colorectal-cancer/metastatic/"/>
+    <published>2026-10-29T00:00:00Z</published>
     <updated>2026-10-29T00:00:00Z</updated>
     <category term="colorectal-cancer" label="Colorectal Cancer Companion"/>
     <summary>The US label no longer lists colorectal cancer; that indication was removed in August 2026. Two pages that called the adagrasib and cetuximab combination a labelled use were corrected. The trial data stay, as trial evidence. Source: US label for Krazati, 2026: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b8bf078-34c2-4f45-9012-38a8ac082b01</summary>
@@ -995,6 +1118,7 @@
     <title>MS Companion: Remibrutinib: the REMODEL trials are published</title>
     <id>https://www.medcompanions.org/changes/#multiple-sclerosis-2026-10-29-cure</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/multiple-sclerosis/cure/"/>
+    <published>2026-10-29T00:00:00Z</published>
     <updated>2026-10-29T00:00:00Z</updated>
     <category term="multiple-sclerosis" label="MS Companion"/>
     <summary>The two phase 3 trials found fewer relapses with remibrutinib than with teriflunomide. The page now gives the published relapse rates instead of a company release. Source: Wiendl et al., 2026: https://doi.org/10.1016/s0140-6736(26)02058-1</summary>
@@ -1003,6 +1127,7 @@
     <title>MS Companion: Rituximab and inflammatory bowel disease</title>
     <id>https://www.medcompanions.org/changes/#multiple-sclerosis-2026-10-29-safety</id>
     <link rel="alternate" type="text/html" href="https://www.medcompanions.org/multiple-sclerosis/safety/"/>
+    <published>2026-10-29T00:00:00Z</published>
     <updated>2026-10-29T00:00:00Z</updated>
     <category term="multiple-sclerosis" label="MS Companion"/>
     <summary>Added a Swedish register study in which inflammatory bowel disease was more common on rituximab than on three other MS medicines. It is observational and studied rituximab only. Source: Kallin et al., 2026: https://doi.org/10.1001/jamaneurol.2026.3439</summary>
