@@ -6,7 +6,9 @@ hub/changes.json lists the updates, newest first. Each has the date of its resea
 merged ("merged"), and its entries: a stable id, the pages changed (<companion>/<module>, the first
 one is linked from the title), a title, one or two plain sentences, and its sources as
 {key: link text}, where a key is one in that companion's src/sources.json.
-"superseded_by" names the later entry that overtook this one.
+"superseded_by" names the later entry that overtook this one. "corrected" ({"date", "text"} and, if the entry's
+own sources do not show it, "source": {link text: address}) says what was wrong with the entry itself; the page shows it and the feed carries its date. README.md, "What changed",
+is the guide to adding entries.
 
 An entry says only what its research note says. Findings that were recorded but not added to the
 site, and changes to wording alone, are left out. check() ties every source to the note and to a
@@ -42,9 +44,44 @@ def link(source):
     return ""
 
 
+def _bad_day(value):
+    """What is wrong with VALUE as the date of a change, or ""."""
+    try: day = datetime.date.fromisoformat(value)
+    except (TypeError, ValueError): return f"{value!r} is not a YYYY-MM-DD date"
+    if day.isoformat() != value: return f"{value!r} is not a YYYY-MM-DD date"
+    return f"{value} is in the future" if day > datetime.date.today() + datetime.timedelta(days=1) else ""
+
+
+def shape(data):
+    """Fields that are missing, empty or of the wrong kind, as messages. The other checks need these right."""
+    out = []
+    for n, u in enumerate(data["updates"], 1):
+        where = f"update {n} ({u.get('note') or 'no note date'})"
+        for k in ("note", "merged"):
+            if bad := _bad_day(u.get(k)): out.append(f'{where}: "{k}": {bad}')
+        if type(u.get("pr")) is not int: out.append(f'{where}: "pr" is not a pull request number')
+        if not u.get("entries"): out.append(f"{where}: no entries")
+        for m, e in enumerate(u.get("entries") or [], 1):
+            i = e.get("id") or f"{where}, entry {m}"
+            for k in ("id", "title", "text"):
+                if not isinstance(e.get(k), str) or not e[k].strip(): out.append(f'{i}: no "{k}"')
+            pages, refs = e.get("pages"), e.get("sources")
+            if not isinstance(pages, list) or not pages or not all(isinstance(p, str) and re.fullmatch(r"[a-z0-9-]+/[a-z0-9-]+", p) for p in pages):
+                out.append(f'{i}: "pages" does not list the affected pages as <companion>/<module>')
+            if not isinstance(refs, dict) or not refs or not all(isinstance(v, str) and v.strip() for v in refs.values()): out.append(f"{i}: no source, or a source without link text")
+            if "corrected" in e:
+                c = e["corrected"] if isinstance(e["corrected"], dict) else {}
+                if bad := _bad_day(c.get("date")): out.append(f"{i}: corrected: {bad}")
+                elif not _bad_day(u.get("merged")) and c["date"] < u["merged"]: out.append(f"{i}: corrected before it was merged")
+                if not isinstance(c.get("text"), str) or not c["text"].strip(): out.append(f"{i}: corrected without saying what was wrong")
+                if not all(str(url).startswith("https://") for url in c.get("source", {}).values()): out.append(f"{i}: corrected: a source without an https address")
+    return out
+
+
 def check(data):
     """What is wrong with DATA, as messages."""
-    out, ids = [], [e["id"] for _, e in entries(data)]
+    if out := shape(data): return out
+    ids = [e["id"] for _, e in entries(data)]
     merged = [u["merged"] for u in data["updates"]]
     if merged != sorted(merged, reverse=True): out.append("updates are not newest first")
     for i in sorted({i for i in ids if ids.count(i) > 1}): out.append(f"{i}: id used twice")
@@ -54,7 +91,6 @@ def check(data):
         if not i.startswith(f"{slug}-{u['note']}"): out.append(f"{i}: id does not start with its guide and note date")
         note, texts = findings(slug, u["note"]), {p: module_text(p) for p in e["pages"]}
         if not note: out.append(f"{i}: no findings in {slug}/research/U-{u['note']}.md")
-        if not e["sources"]: out.append(f"{i}: no source")
         for p, text in texts.items():
             if p.split("/")[0] != slug: out.append(f"{i}: {p} is another guide's page")
             if not text: out.append(f"{i}: no such module {p}")
@@ -69,6 +105,11 @@ def check(data):
             if " et al." in label and not (m and s["text"].startswith(m.group(1)) and m.group(2) in s["text"]): out.append(f'{i}: "{label}" does not match {k}')
         if "superseded_by" in e and e["superseded_by"] not in ids: out.append(f"{i}: superseded by a missing entry")
     return out
+
+
+def changed(update, entry):
+    """The day ENTRY last changed: when it was corrected, else when it was merged."""
+    return entry.get("corrected", {}).get("date", update["merged"])
 
 
 def _day(iso):
@@ -112,6 +153,9 @@ def render(data, names):
             if "superseded_by" in e:
                 lu, le = by_id[e["superseded_by"]]
                 later = f'<p class="caution">Overtaken on {_day(lu["merged"])}: <a href="#{le["id"]}">{e_(le["title"])}</a>.</p>'
+            if "corrected" in e:
+                proof = "".join(f' <a href="{e_(url)}" rel="external">{e_(t)}</a>.' for t, url in e["corrected"].get("source", {}).items())
+                later = f'<p class="caution">Entry corrected on {_day(e["corrected"]["date"])}: {e_(e["corrected"]["text"])}{proof}</p>' + later
             out.append(f'<li id="{e["id"]}"><h3><a href="%SITE%/{e["pages"][0]}/">{e_(names[slug])}: {e_(e["title"])}</a></h3><p>{e_(e["text"])}</p>'
                        f'<p class="meta"><b>Source:</b> {refs}.{also} <b>Update:</b> <a href="{REPO}/pull/{u["pr"]}" rel="external">#{u["pr"]}</a>.</p>{later}</li>')
         out.append("</ul>")
@@ -131,17 +175,19 @@ def feed(data, names, site):
            "  <subtitle>Changes to the guides, each with its source. Educational only, not medical advice. No clinician has reviewed these pages yet.</subtitle>",
            f"  <id>{site}/changes/</id>", f'  <link rel="self" type="application/atom+xml" href="{site}/changes/feed.xml"/>',
            f'  <link rel="alternate" type="text/html" href="{site}/changes/"/>',
-           f"  <updated>{stamp(data['updates'][0]['merged'])}</updated>", f"  <author><name>Medical Companions</name><uri>{site}/</uri></author>"]
+           f"  <updated>{stamp(max(changed(u, e) for u, e in entries(data)))}</updated>", f"  <author><name>Medical Companions</name><uri>{site}/</uri></author>"]
     by_id = {e["id"]: e for _, e in entries(data)}
     for u, e in entries(data):
         slug = slug_of(e)
         refs = "; ".join(f"{v}: {link(sources(slug)[k])}" for k, v in e["sources"].items())
         later = f" Overtaken by a later change: {by_id[e['superseded_by']]['title']}." if "superseded_by" in e else ""
+        if "corrected" in e: later += f" Entry corrected on {_day(e['corrected']['date'])}: {e['corrected']['text']}" + "".join(f" {t}: {url}" for t, url in e['corrected'].get('source', {}).items())
         out.append(f"""  <entry>
     <title>{e_(names[slug])}: {e_(e["title"])}</title>
     <id>{site}/changes/#{e["id"]}</id>
     <link rel="alternate" type="text/html" href="{site}/{e["pages"][0]}/"/>
-    <updated>{stamp(u["merged"])}</updated>
+    <published>{stamp(u["merged"])}</published>
+    <updated>{stamp(changed(u, e))}</updated>
     <category term="{slug}" label="{e_(names[slug])}"/>
     <summary>{e_(e["text"] + later)} Source: {e_(refs)}</summary>
   </entry>""")

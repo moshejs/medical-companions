@@ -48,8 +48,8 @@ hub/<name>.html      the bodies of the site's own pages, about/, privacy/ and mo
 hub/checklists.json  what /checklists/ lists: each interactive checklist or score, its criteria year and its source keys
                      (tools/checklists.py renders it at build time; tools/test_checklists.py checks it)
 hub/changes.json     what /changes/ and its Atom feed list: each merged research update, its pull request and its entries
-                     (tools/changes.py renders both at build time; tools/test_changes.py checks them). Add an update
-                     in the research PR that makes the change
+                     (tools/changes.py renders both at build time; tools/test_changes.py checks them). Every research
+                     PR adds its own: see What changed
 hub/most-read.json   the English Wikipedia articles /most-read/ ranks; tools/most_read.py fetches their views and
                      writes hub/most-read.html and hub/most-read.data.json (rerun it to update the page)
 tools/               build tools shared by every companion; tools/i18n/<lang>.json holds the UI strings they share
@@ -131,6 +131,37 @@ What the build takes care of, so a change doesn't undo it:
 Apart from its row in the table at the top of this file, everything a new companion adds is inside its own folder (plus font files under `fonts/`, one manifest file per query), so two companions in review at once do not conflict with each other or with a research update.
 
 **Wording check.** `tools/check_wording.py` runs first in CI and fails on a new quotation of 12 or more words or a new "quoted as published": guidelines, labels and questionnaires are restated in the guide's own words with the citation kept. `<slug>/wording-known.txt` holds what was already there when the check was added (some of it backlog to restate, some the guide's own dialogue in quotation marks); the list may only shrink (`--update` after restating a passage). It cannot see an unquoted copied sentence.
+
+### What changed
+
+`/changes/` and its Atom feed (`/changes/feed.xml`) are built from `hub/changes.json`. **A research PR that changes a guide adds its entries there in the same PR**, once the `U-<date>.md` notes and the page edits are done. Add one object at the top of `updates`, newest first:
+
+```json
+{
+ "note": "2026-12-18",
+ "pr": 63,
+ "merged": "2026-12-21",
+ "entries": [
+  {
+   "id": "als-2026-12-18-cure",
+   "pages": ["als/cure"],
+   "title": "Pegcetacoplan did not slow ALS",
+   "text": "Added the MERIDIAN phase 2 trial, which found no significant difference from placebo in function and survival.",
+   "sources": {"Maragakis2026": "Maragakis et al., 2026"}
+  }
+ ]
+}
+```
+
+- `note` is the date in the notes' file name, `pr` the pull request's number (add it once the PR is open) and `merged` the day it is merged. Correct `merged` if the PR merges on a later day than expected.
+- `id` is `<companion>-<note>-<module>`, with `-2`, `-3` for more entries on one page. It is the entry's permanent address in the feed, so never change or reuse it.
+- `pages` lists every page changed, the main one first. `sources` maps keys from the companion's `src/sources.json` to link text. Each key must be in the note's Findings and cited on a page listed.
+- Write from the diff and the source, not from the PR title. Open each source and check that it says what the entry says. If you cannot confirm an entry, leave it out.
+- Say what changed on the page in one to three plain sentences. Give no treatment advice, and do not suggest that a clinician has reviewed anything.
+- List corrections and retractions too, and say plainly what the guide had said. When a later change overtakes an entry, add `"superseded_by": "<later id>"` to the old one. When an entry itself was wrong, fix its text and add `"corrected": {"date": "<today>", "text": "<what it had said>"}`, plus `"source": {"<link text>": "<https address>"}` if the entry's own sources do not show it. Never delete it silently.
+- Leave out papers that were read but not added, wording fixes and design changes.
+
+`python3 tools/test_changes.py` rejects a missing, malformed or future date and a missing source or page. The build runs the same check on the file and stops on any problem.
 
 ## Translations
 
