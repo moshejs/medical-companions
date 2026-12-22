@@ -75,9 +75,10 @@ class Pages(unittest.TestCase):
         privacy, about = (root / "privacy.html").read_text(encoding="utf-8"), (root / "about.html").read_text(encoding="utf-8")
         self.assertIn('<h2 id="ads">Advertising</h2>', ads.choose(privacy, ON))
         self.assertNotIn("Advertising", ads.choose(privacy, {}))
-        self.assertIn("no accounts and no ads", ads.choose(privacy, {}))
+        # ads are planned, so neither version promises there are none
+        for t in (ads.choose(privacy, {}), ads.choose(about, {})):
+            self.assertNotRegex(t, r"(?i)\bno ads\b|no advertising")
         self.assertIn("myadcenter.google.com", ads.choose(privacy, ON))
-        self.assertIn("carry no advertising", ads.choose(about, {}))
         self.assertIn("ad-free", ads.choose(about, ON))
         for t in (privacy, about):
             self.assertEqual(t.count("<!--ads:on-->"), t.count("<!--/ads:on-->"))
