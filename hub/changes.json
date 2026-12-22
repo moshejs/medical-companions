@@ -321,8 +321,13 @@
      "pages": [
       "copd/assessment"
      ],
-     "title": "GOLD 2027 changes who is in group E",
-     "text": "In the new report a single moderate or severe flare-up in the past year puts a person in group E. The interactive tool on the page still follows the 2023 rules and says so.",
+     "title": "One flare-up now puts a person in COPD group E",
+     "text": "Under the GOLD 2027 report, a single moderate or severe flare-up in the past year puts a person in group E. The 2023 rules needed two moderate ones or one hospital stay. The interactive tool on the page still follows the 2023 rules and says so.",
+     "corrected": {
+      "date": "2026-12-22",
+      "text": "This entry first said that the 2027 report made this change. It was made in the 2026 report.",
+      "source": {"University of Minnesota College of Pharmacy on the 2026 GOLD report": "https://www.pharmacy.umn.edu/optimizing-copd-care-updates-2026-gold-report"}
+     },
      "sources": {
       "GOLD2027": "GOLD 2027 report"
      }
@@ -333,7 +338,12 @@
       "copd/lookalikes"
      ],
      "title": "GOLD 2027 on chest CT",
-     "text": "The report recommends a chest CT, where available, in the first evaluation of everyone with COPD. The 2023 report limited it to some groups.",
+     "text": "The report says a chest CT should be considered, where available, in the first evaluation of everyone with COPD. The 2023 report limited it to some groups.",
+     "corrected": {
+      "date": "2026-12-22",
+      "text": "This entry first said that the report recommends the scan for everyone. Its figure on CT says it should be considered.",
+      "source": {"Healio, 9 November 2026, quoting the figure": "https://www.healio.com/news/pulmonology/20261109/2027-gold-report-discusses-ct-use-nonpharmacological-treatments-cvd-in-copd"}
+     },
      "sources": {
       "GOLD2027": "GOLD 2027 report"
      }
@@ -1315,7 +1325,11 @@
       "colorectal-cancer/cure"
      ],
      "title": "Immunotherapy before surgery in pMMR colon cancer",
-     "text": "Added UNICORN, a phase 2 trial of 56 people testing botensilimab with or without balstilimab before surgery.",
+     "text": "Added UNICORN, a phase 2 trial testing botensilimab with or without balstilimab before surgery. Of its 56 people, 28 had pMMR tumours.",
+     "corrected": {
+      "date": "2026-12-22",
+      "text": "This entry first gave only the total of 56 people, half of whom had dMMR tumours."
+     },
      "sources": {
       "Ghelardi2026": "Ghelardi et al., 2026"
      }
