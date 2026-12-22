@@ -12,6 +12,7 @@ redirects/
 /robots.txt
 /ads.txt
 /*/index.html
+/changes/feed.xml
 /*/*/index.html
 /*/*/*/index.html
 /*/app.js
