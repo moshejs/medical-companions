@@ -3,7 +3,7 @@
 
     python3 tools/test_most_read.py
 """
-import datetime, json, pathlib, sys, unittest
+import datetime, json, os, pathlib, sys, unittest
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import most_read as mr
 
@@ -13,6 +13,14 @@ class Window(unittest.TestCase):
         self.assertEqual(mr.window("2026-10"), (datetime.date(2025, 11, 1), datetime.date(2026, 10, 31)))
         self.assertEqual(mr.window("2026-12"), (datetime.date(2026, 1, 1), datetime.date(2026, 12, 31)))
         self.assertEqual(mr.window("2027-02"), (datetime.date(2026, 3, 1), datetime.date(2027, 2, 28)))
+
+
+class Contact(unittest.TestCase):
+    @unittest.skipIf(os.environ.get("MOST_READ_UA"), "MOST_READ_UA is set")
+    def test_user_agent_gives_the_site_address_and_no_email(self):
+        ua = mr.UA["User-Agent"]
+        self.assertIn("https://www.medcompanions.org/", ua)
+        self.assertNotIn("@", ua)
 
 
 class Rounding(unittest.TestCase):
