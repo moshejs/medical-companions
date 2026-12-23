@@ -24,12 +24,13 @@ import concurrent.futures as cf, datetime, html, json, os, pathlib, sys, time, u
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC, OUT, DATA = ROOT / "hub" / "most-read.json", ROOT / "hub" / "most-read.html", ROOT / "hub" / "most-read.data.json"
-# Wikimedia asks API clients for a descriptive User-Agent with a way to reach the operator
-# (https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy) and
-# may block generic ones: set MOST_READ_UA to one naming the site or a contact address.
-UA = {"User-Agent": os.environ.get("MOST_READ_UA") or "most-read-page/1.0 (static site build tool)"}
 import i18n  # noqa: E402 - site.json plus every <slug>/companion.json
 CFG = i18n.CFG
+# Wikimedia asks API clients for a descriptive User-Agent with a way to reach the operator
+# (https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy) and may
+# block generic ones. The contact is the site's own address from site.json, never a personal email;
+# MOST_READ_UA replaces the whole string.
+UA = {"User-Agent": os.environ.get("MOST_READ_UA") or f"MedicalCompanions-most-read/1.0 ({CFG['site']}/)"}
 MONTHS = "January February March April May June July August September October November December".split()
 
 
