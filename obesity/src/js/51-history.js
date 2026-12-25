@@ -1,7 +1,7 @@
 /* =============== 5.1 History & people =============== */
 /* Time axis: piecewise linear, so the slider spends little time on the sparse 19th and mid-20th centuries.
    Knots are [t, year] pairs. */
-const HI_KN=[[0,1830],[.12,1950],[.27,1990],[1,2026.6]];
+const HI_KN=[[0,1830],[.12,1950],[.27,1990],[1,2026.99]];
 function hiYear(t){t=clamp(t);for(let i=1;i<HI_KN.length;i++)if(t<=HI_KN[i][0]){const a=HI_KN[i-1],b=HI_KN[i];return lerp(a[1],b[1],(t-a[0])/(b[0]-a[0]))}return HI_KN[HI_KN.length-1][1]}
 function hiTOf(y){for(let i=1;i<HI_KN.length;i++)if(y<=HI_KN[i][1]){const a=HI_KN[i-1],b=HI_KN[i];return lerp(a[0],b[0],(y-a[1])/(b[1]-a[1]))}return 1}
 /* lanes: 0 measuring and naming, 1 biology, surgery and trials, 2 medicines.
@@ -62,7 +62,9 @@ const HI_EV=[
  {y:2025.95,l:2,k:'a',n:1,s:'Semaglutide tablets',ti:'Wegovy tablets approved',sh:'Oral semaglutide 25 mg; approved 22 December 2025.',
   tx:'Wegovy (semaglutide) tablets were approved on 22 December 2025. [[FDA-DrugsAtFDA-AOM]] In OASIS 4, oral semaglutide 25 mg gave −13.6% versus −2.2% at 64 weeks. [[Wharton2025OASIS4]]'},
  {y:2026.25,l:2,k:'a',n:1,s:'Orforglipron',ti:'Foundayo (orforglipron) approved',sh:'A non-peptide GLP-1 tablet; approved 1 April 2026.',
-  tx:'The FDA approved orforglipron as FOUNDAYO on 1 April 2026. [[FDA-Foundayo]] See Research frontier for what is still in trials.'}
+  tx:'The FDA approved orforglipron as FOUNDAYO on 1 April 2026. [[FDA-Foundayo]] See Research frontier for what is still in trials.'},
+ {y:2026.96,l:2,k:'a',n:1,s:'Glemway',ti:'Glemway approved',sh:'Semaglutide plus cagrilintide; approved 17 Dec 2026.',
+  tx:'The FDA approved Glemway (semaglutide and cagrilintide), a weekly injection, on 17 December 2026. [[FDA2026Glemway]] In REDEFINE 1, weight changed −20.4% versus −3.0% at 68 weeks (trial averages). [[Garvey2025REDEFINE1]]'}
 ];
 const HI_STEPS=[
  {from:0,at:hiTOf(1853),k:'1832–1949',t:'Counting and measuring',
