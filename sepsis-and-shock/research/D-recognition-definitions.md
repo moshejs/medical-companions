@@ -291,6 +291,9 @@ Access notes:
   - septic shock: "within 1 h of recognition" (strong recommendation)
   - sepsis-associated organ dysfunction without shock: "within 3 h of recognition" (weak recommendation) [[Weiss2020SSCchildren]]
 
+### children · Hydrocortisone and vitamin C in septic shock (RESPOND, 2026)
+- RESPOND (open-label; 15 paediatric intensive care units in Australia, New Zealand, India and Brazil; 426 children with septic shock on inotropes or vasopressors randomised, 386 analysed): median time alive and free of inotropes or vasopressors to day 7 was 5.2 days with vitamin C plus hydrocortisone, 5.3 with hydrocortisone alone and 4.9 with standard care (adjusted differences vs standard care 0.39 days, 95% simultaneous CI −0.49 to 1.27, and 0.71 days, −0.19 to 1.61). 28-day mortality was 12.5%, 11.5% and 9.6%, not significantly different. Hypernatraemia was more common with the combination (18.8% vs 9.0% and 6.6%). In the standard care group 47.1% received hydrocortisone, so the authors advise caution in interpretation (Early evidence) [[Raman2026RESPOND]].
+
 ### children · NICE risk tables for under 16s (NG254, 2025; wording [2016])
 - NG254 tables use "high risk" and "moderate to high risk". Anyone meeting neither is low risk. [[NICE-NG254]]
 - **Under 5s, behaviour.**
@@ -593,6 +596,7 @@ Access notes:
 - [Escobar2014EOS] Escobar GJ, Puopolo KM, Wi S, Turk BJ, Kuzniewicz MW, Walsh EM, et al. Stratification of risk of early-onset sepsis in newborns ≥ 34 weeks' gestation. Pediatrics. 2014;133(1):30-6. PMID 24366992; PMCID PMC4079292; doi:10.1542/peds.2013-1689. (validated: PubMed)
 - [Kuzniewicz2017EOS] Kuzniewicz MW, Puopolo KM, Fischer A, Walsh EM, Li S, Newman TB, et al. A Quantitative, Risk-Based Approach to the Management of Neonatal Early-Onset Sepsis. JAMA Pediatr. 2017;171(4):365-371. PMID 28241253; doi:10.1001/jamapediatrics.2016.4678. (validated: PubMed)
 - [Achten2019EOS] Achten NB, Klingenberg C, Benitz WE, Stocker M, Schlapbach LJ, Giannoni E, et al. Association of Use of the Neonatal Early-Onset Sepsis Calculator With Reduction in Antibiotic Therapy and Safety: A Systematic Review and Meta-analysis. JAMA Pediatr. 2019;173(11):1032-1040. PMID 31479103; PMCID PMC6724419; doi:10.1001/jamapediatrics.2019.2825. (validated: PubMed)
+- [Raman2026RESPOND] Raman S, Schlapbach LJ, Jayashree M, Azeka E, Buckley D, Butt W, et al. Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial. JAMA Pediatr. 2026 (online ahead of print 2026-12-21). PMID 43222190; PMCID PMC13894263; doi:10.1001/jamapediatrics.2026.5724. Trial registration ACTRN12621000247875. Full text read; supplements not accessed. (validated: PubMed)
 
 ## Provenance
 - **How sources were checked.** All PubMed records were checked with E-utilities esummary (authors, title, journal, year, volume, pages, PMCID, DOI), and every abstract I took a number from was read through efetch. Full-text detail (tables and recommendation wording) was read from PMC for:

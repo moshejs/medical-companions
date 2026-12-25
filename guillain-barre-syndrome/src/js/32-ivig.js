@@ -66,7 +66,7 @@ const IV_REG={
   high:{n:6,d:.4,name:'Higher: 0.4 g/kg a day for 6 days',
     s:'In that 39-person trial, 6 days gave non-significantly faster improvement, with a significant difference only in the ventilated subgroup (low certainty). The panel did not support a higher dose than standard [[vanDoorn2023]].'},
   two:{n:2,d:1,name:'Two days: 1 g/kg a day for 2 days',
-    s:'In a German trial in children, 2 days versus 5 days made no significant difference to recovery (median time to unaided walking 19 versus 13 days), but early transient worsening was more frequent with 2 days: 5 of 23 against 0 of 23 [[Korinthenberg2005]]. The EAN/PNS panel found the evidence too thin to support a 2-day course [[vanDoorn2023]].'}
+    s:'In a German trial in children, 2 days versus 5 days made no significant difference to recovery (median time to unaided walking 19 versus 13 days), but early transient worsening was more frequent with 2 days: 5 of 23 against 0 of 23 [[Korinthenberg2005]]. The EAN/PNS panel found the evidence too thin to support a 2-day course [[vanDoorn2023]]. Guidelines differ here: the 2026 German, Austrian and Swiss guideline lists it as an alternative to the 5-day course [[Sommer2026]].'}
 };
 const IV_DOSE_TPL='At {w} kg: {d} g a day for {n} days, {T} g in all ({k} g/kg).';
 /* the safety map: label warnings, quoted from the US labels */

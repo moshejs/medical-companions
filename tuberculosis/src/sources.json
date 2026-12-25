@@ -151,6 +151,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Arias2026",
+  "text": "Arias L, Waja Z, Tukvadze N, Moloantoa T, Otwombe K, Korinteli T, et al. Acetylsalicylic acid and ibuprofen as host-directed therapy for pulmonary tuberculosis: the SMA-TB phase 2 randomized trial. Nat Commun. 2026;17(1):12354. PMID 43206411; PMCID PMC13882117; doi:10.1038/s41467-026-79899-3.",
+  "link": "https://doi.org/10.1038/s41467-026-79899-3",
+  "areas": [
+   "H"
+  ],
+  "unverified": false,
+  "validated": "PubMed, Crossref"
+ },
+ {
   "key": "Armstrong1971",
   "text": "Armstrong JA, Hart PD. Response of cultured macrophages to Mycobacterium tuberculosis, with observations on fusion of lysosomes with phagosomes. J Exp Med. 1971;134(3 Pt 1):713-740. PMID 15776571; PMCID PMC2139093; doi:10.1084/jem.134.3.713.",
   "link": "https://doi.org/10.1084/jem.134.3.713",

@@ -52,6 +52,7 @@ Access notes:
 - The trial's early-treatment arm (21 children still able to walk 5 m) did not show a less severe course, though recovery was somewhat faster and the study was underpowered [[Korinthenberg2005]]
 - The ten-steps guideline sees no need to depart from adult practice in children. IVIg is usually first line because plasma exchange is available only in experienced centres and seems to cause more discomfort and complications in children [[Leonhard2019]]
 - The EAN/PNS panel considered the evidence too thin to support a 2-day regimen, or a lower or higher dose than standard [[vanDoorn2023]]
+- The 2026 German, Austrian and Swiss S2e guideline lists 1 g/kg/day for 2 days as an alternative to 0.4 g/kg/day for 5 days (added by research update U-2026-12-25) [[Sommer2026]]
 - A trial of 3 versus 6 days at 0.4 g/kg in 39 people with contraindications to plasma exchange showed non-significantly faster improvement with the higher dose and a significant difference in the ventilated subgroup (low certainty) [[vanDoorn2023]]
 
 ### ivig · Proposed mechanisms
@@ -201,6 +202,7 @@ Access notes:
 - After adjustment for age and entry disability, the OR was 1.89 (95% CI 1.07–3.35; P=0.03). The authors reported no significant difference, called for further investigation and noted limited side-effects [[vanKoningsveld2004]]
 - The EAN/PNS guideline strongly recommends against oral corticosteroids and weakly recommends against IV methylprednisolone alone or added to IVIg [[vanDoorn2023]]
 - The AAN parameter stated corticosteroids are not recommended [[Hughes2003]]
+- Exception (added by research update U-2026-12-25): for GBS associated with immune checkpoint inhibitors, the 2026 German, Austrian and Swiss S2e guideline recommends corticosteroids first line, with IVIg as an alternative or adjunct. It states that controlled trial data are lacking for checkpoint-inhibitor neuropathies and that its recommendations rest mainly on expert consensus (Early evidence) [[Sommer2026]]
 
 ### whatnot · Time windows and mild disease
 - IVIg trials started within 2 weeks of onset, and plasma exchange trials within 4 weeks. Beyond these periods, evidence on efficacy is lacking [[Leonhard2019]]
@@ -390,6 +392,7 @@ Access notes:
 - How much antibody does one exchange remove in GBS? General kinetics are available [[Williams2014]], but no validated GBS-specific per-session measure was found here. Builders should label the removal animation as a general model. The extravascular IgG share quoted in that review (30–45%) should not be animated as a precise split.
 
 ## Sources
+- [Sommer2026] Sommer C, Pitarokoili K, Baum P, Faust-Becker G, Gießmann L, Grimm A, et al. Treatment of immune-mediated neuropathies: S2e guideline of the German neurological society, the Austrian society of neurology, and the Swiss neurological society. Neurol Res Pract. 2026;8(1):101. PMID 43133469; PMCID PMC13835926; doi:10.1186/s42466-026-00550-z. (validated: PubMed)
 - [Hughes2014] Hughes RA, Swan AV, van Doorn PA. Intravenous immunoglobulin for Guillain-Barré syndrome. Cochrane Database Syst Rev. 2014;2014(9):CD002063. PMID 25238327; PMCID PMC6781841; doi:10.1002/14651858.CD002063.pub6. (validated: PubMed)
 - [Chevret2017] Chevret S, Hughes RA, Annane D. Plasma exchange for Guillain-Barré syndrome. Cochrane Database Syst Rev. 2017;2(2):CD001798. PMID 28241090; PMCID PMC6464100; doi:10.1002/14651858.CD001798.pub3. (validated: PubMed)
 - [Hughes2016] Hughes RA, Brassington R, Gunn AA, van Doorn PA. Corticosteroids for Guillain-Barré syndrome. Cochrane Database Syst Rev. 2016;10(10):CD001446. PMID 27775812; PMCID PMC6464149; doi:10.1002/14651858.CD001446.pub5. (validated: PubMed)

@@ -42,7 +42,7 @@ const FR_STEPS=[
   pt:'These medicines copy two or three gut hormones at once. The biggest average weight losses so far come from this group.',
   hook:'Retatrutide = GIP + GLP-1 + glucagon receptor agonist; TRIUMPH-1 −25.0% (12 mg) vs −3.9% at 80 weeks. [[Jastreboff2026TRIUMPH1]]'},
  {from:.34,at:.45,k:'Amylin',t:'Adding amylin',
-  txt:'CagriSema pairs cagrilintide, a long-acting amylin analogue, with semaglutide, 2.4 mg each weekly. In REDEFINE 1 (3,417 adults, 68 weeks) weight changed −20.4% versus −3.0%; gastrointestinal events affected 79.6% versus 39.9%. [[Garvey2025REDEFINE1]] Head to head in REDEFINE 5, CagriSema gave −18.4% versus −11.9% with semaglutide alone. [[Yamauchi2026REDEFINE5]] Amycretin puts both actions in one molecule: −24.3% on 60 mg at 36 weeks in a small early trial with a high withdrawal rate. [[Dahl2025Amycretin]] A cardiovascular outcome trial of CagriSema runs to 2027. [[NCT05669755]]',
+  txt:'CagriSema pairs cagrilintide, a long-acting amylin analogue, with semaglutide, 2.4 mg each weekly. In REDEFINE 1 (3,417 adults, 68 weeks) weight changed −20.4% versus −3.0%; gastrointestinal events affected 79.6% versus 39.9%. [[Garvey2025REDEFINE1]] Head to head in REDEFINE 5, CagriSema gave −18.4% versus −11.9% with semaglutide alone. [[Yamauchi2026REDEFINE5]] Amycretin puts both actions in one molecule: −24.3% on 60 mg at 36 weeks in a small early trial with a high withdrawal rate. [[Dahl2025Amycretin]] The FDA approved CagriSema as GLEMWAY on 17 December 2026 for adults with obesity, or overweight with at least one weight-related condition; its label says an effect on heart attacks, strokes and cardiovascular death has not been established. [[FDA2026Glemway]] A cardiovascular outcome trial runs to 2027. [[NCT05669755]]',
   pt:'Amylin is another fullness hormone. Combining it with a GLP-1 medicine added weight loss in the trials.',
   hook:'CagriSema is two molecules (cagrilintide + semaglutide); amycretin is one molecule acting on both receptors. [[Garvey2025REDEFINE1,Dahl2025Amycretin]]'},
  {from:.52,at:.61,k:'Monthly and higher dose',t:'Less often, or more of the same',
@@ -74,7 +74,7 @@ const FR_AG=[
  {n:'Survodutide',r:{glp:1,gcg:1},txt:'a glucagon/GLP-1 dual agonist; phase 3, not approved. [[leRoux2026SYNCHRONIZE1]]'},
  {n:'Mazdutide',r:{glp:1,gcg:1},txt:'a glucagon/GLP-1 dual agonist; phase 3 in China. [[Ji2025GLORY1,Gao2026GLORY2]]'},
  {n:'Retatrutide',r:{glp:1,gip:1,gcg:1},txt:'one molecule on three receptors; phase 3, not approved. [[Jastreboff2023Retatrutide,Jastreboff2026TRIUMPH1]]'},
- {n:'CagriSema',r:{glp:1,amy:1},txt:'two molecules, cagrilintide plus semaglutide; phase 3, not approved. [[Garvey2025REDEFINE1]]'},
+ {n:'CagriSema',r:{glp:1,amy:1},txt:'two molecules, cagrilintide plus semaglutide; approved in the US as GLEMWAY. [[Garvey2025REDEFINE1,FDA2026Glemway]]'},
  {n:'Amycretin',r:{glp:1,amy:1},txt:'one molecule on GLP-1 and amylin receptors; early trials. [[Dahl2025Amycretin]]'}
 ];
 
