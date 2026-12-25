@@ -1,0 +1,14 @@
+{
+ "family": "Newsreader",
+ "fallback": {
+  "local": [
+   "Times New Roman",
+   "Liberation Serif",
+   "Tinos"
+  ],
+  "size": "100.71%",
+  "ascent": "72.98%",
+  "descent": "26.31%",
+  "gap": "0.00%"
+ }
+}

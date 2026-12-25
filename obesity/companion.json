@@ -1,0 +1,24 @@
+{
+  "order": 22,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "Obesity Companion"
+  },
+  "published": "2026-11-11",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "ob",
+    "condition": "Obesity",
+    "light": "--ob:#00695e; --ob-soft:#ddf1ed; --ob-fat:#f6c08e; --ob-ring:#ffffff;",
+    "dark": "--ob:#5fd0bd; --ob-soft:#123631; --ob-fat:#e9a774; --ob-ring:#0f1514;"
+  }
+}

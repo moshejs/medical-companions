@@ -1,0 +1,8 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q Diet and gut bacteria cause autism, and a special diet fixes
+Q treatment of irritability associated with autistic disorder,
+Q the efficacy of ABILIFY for the maintenance treatment of irr
+Q Infantile Autism: The Syndrome and Its Implications for a Ne
+Q should not be used to treat severe behavioral problems in th
+P src/js/22-risk.js 1
+P src/sections/22-risk.html 1

@@ -1,0 +1,2 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q Evidence supporting a reduction in mortality with pharmacoth

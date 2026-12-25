@@ -1,0 +1,24 @@
+{
+  "order": 14,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "Bipolar Companion"
+  },
+  "published": "2026-11-03",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "bip",
+    "condition": "Bipolar disorder",
+    "light": "--bip:#1f5f4a; --bip-soft:#dcebe3; --bip-line:#f5f2ea; --bip-up:#e2ac1f; --bip-down:#8fb0dc;",
+    "dark": "--bip:#7fcfae; --bip-soft:#18302a; --bip-line:#10241d; --bip-up:#8a6400; --bip-down:#2c4a73;"
+  }
+}

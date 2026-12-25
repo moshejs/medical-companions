@@ -1,0 +1,19 @@
+{
+  "order": 5,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "ALS Companion",
+    "he": "מלווה ALS"
+  },
+  "published": "2026-10-20",
+  "hub": {
+    "shelf": "brain",
+    "class": "als",
+    "condition": "Amyotrophic lateral sclerosis",
+    "order": 2000,
+    "light": "--als:#1f5f8b; --als-soft:#dbe8f2; --ochre:#b07400;",
+    "dark": "--als:#72b6e8; --als-soft:#172e43; --ochre:#f0bd55;"
+  }
+}

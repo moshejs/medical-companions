@@ -1,0 +1,24 @@
+{
+  "order": 15,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "AUD Companion"
+  },
+  "published": "2026-11-04",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "aud",
+    "condition": "Alcohol use disorder",
+    "light": "--aud:#4f5b1c; --aud-soft:#e7eacf; --aud-lobe:#f6f1e4; --aud-line:#c4621d;",
+    "dark": "--aud:#bccb6c; --aud-soft:#2a3213; --aud-lobe:#12140d; --aud-line:#f29a5c;"
+  }
+}

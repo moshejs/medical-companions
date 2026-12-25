@@ -1,0 +1,14 @@
+{
+ "family": "Domine",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "109.53%",
+  "ascent": "82.17%",
+  "descent": "21.91%",
+  "gap": "0.00%"
+ }
+}

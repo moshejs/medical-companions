@@ -1,0 +1,25 @@
+{
+  "order": 7,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "MS Companion",
+    "he": "מלווה טרשת נפוצה"
+  },
+  "published": "2026-10-20",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "ms",
+    "condition": "Multiple sclerosis",
+    "light": "--ms:#3a47a8; --ms-soft:#e1e4f7; --myelin:#f2c46d; --msorange:#e07a1f;",
+    "dark": "--ms:#9aa6ff; --ms-soft:#25294a; --myelin:#e6b858; --msorange:#ffa45c;"
+  }
+}

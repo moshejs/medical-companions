@@ -1,0 +1,14 @@
+{
+ "family": "Anonymous Pro",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "90.97%",
+  "ascent": "89.91%",
+  "descent": "20.02%",
+  "gap": "0.00%"
+ }
+}

@@ -1,0 +1,5 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q had similar characteristics to 600 mg in terms of cancer ris
+P src/sections/33-biomarkers.html 1
+P src/sections/44-metastatic.html 1
+P src/sections/52-nursing.html 1

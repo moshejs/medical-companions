@@ -1,0 +1,14 @@
+{
+ "family": "Petrona",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "97.81%",
+  "ascent": "87.72%",
+  "descent": "27.60%",
+  "gap": "0.00%"
+ }
+}
