@@ -215,9 +215,23 @@ if not SINGLE: html = i18n.head_icons(html)  # a single-file copy has no site ro
 # the author is the named human editor (site.json "editor"), not the companion's name
 if CFG.get("editor"): html = re.sub(r'<meta name="author" content="[^"]*">', lambda _: f'<meta name="author" content="{H.escape(CFG["editor"]["name"], quote=True)}">', html)
 
+def plain_treatments(node):
+    """NODE with every schema.org Drug as a MedicalTherapy of the same name. Drug is a subtype of
+    Product, so Search Console read each medicine in possibleTreatment as a product with no offer,
+    review or rating ("Product snippets" errors). MedicalTherapy is the other type that property
+    takes and is not a product. drugClass goes too: it belongs to Drug only."""
+    if isinstance(node, list): return [plain_treatments(n) for n in node]
+    if not isinstance(node, dict): return node
+    node = {k: plain_treatments(v) for k, v in node.items()}
+    if node.get("@type") == "Drug":
+        node["@type"] = "MedicalTherapy"
+        node.pop("drugClass", None)
+    return node
+
 def stamp(m):
     data = json.loads(m.group(1))
     if data.get("@type") != "MedicalWebPage": return m.group(0)
+    data = plain_treatments(data)
     if comp.get("published"): data["datePublished"] = comp["published"]
     data["dateModified"] = UPDATED
     # one "Medical Companions" Organization (@id shared with the hub's graph), run by the
@@ -326,6 +340,30 @@ unjs = lambda s: re.sub(r"\\(.)", r"\1", s)
 MODS = [(i, unjs(t)) for i, t in re.findall(r"\{id:'([a-z0-9]+)',t:'((?:\\.|[^'\\])*)'", mods_js.group(1) if mods_js else "")]
 mod_ids = [i for i, _ in MODS]
 if not mod_ids or mod_ids[0] != "home": sys.exit("could not read MODS (starting with home) from js/01-config.js")
+
+# the sidebar's links to every module, as buildNav() in tools/core/03-router.js draws them (it
+# still redraws them). Written into the page too: the script alone left most pages with no link to
+# their neighbours in the HTML itself, so a crawler found them only after running the script.
+GROUPS = {int(n): (unjs(t), c) for n, t, c in re.findall(r"(\d+):\['((?:\\.|[^'\\])*)','([^']*)'",
+          (re.search(r"\bconst GROUPS=\{(.*?)\};", app_js, re.S) or [""])[0])}
+NAV_ITEMS = [(i, unjs(t), int(g), n) for i, t, g, n in
+             re.findall(r"\{id:'([a-z0-9]+)',t:'((?:\\.|[^'\\])*)',g:(\d+),n:'([^']*)'", mods_js.group(1))]
+if [i for i, *_ in NAV_ITEMS] != mod_ids or not GROUPS: sys.exit("could not read MODS and GROUPS for the sidebar from js/01-config.js")
+NAV_EMPTY = '<div id="navgroups" style="display:contents"></div>'
+if body_html.count(NAV_EMPTY) != 1: sys.exit(f"10-shell.html must hold exactly one {NAV_EMPTY}")
+def static_nav(mid):
+    amp = lambda s: s.replace("&", "&amp;")
+    up = "" if mid == "home" else "../"
+    out = ""
+    for g, (name, cls) in sorted(GROUPS.items()):
+        out += f'<div class="navgroup {cls}"><h3>{amp(name)}</h3><ol>'
+        for i, t, ig, n in NAV_ITEMS:
+            if ig != g: continue
+            to = (up or "./") if i == "home" else up + i + "/"
+            out += (f'<li><a class="navbtn" href="{to}" data-go="{i}" aria-current="{"page" if i == mid else "false"}">'
+                    f'<span class="n">{n}</span><span>{amp(t)}</span></a></li>')
+        out += "</ol></div>"
+    return NAV_EMPTY.replace("></div>", f">{out}</div>")
 
 def mod_sections(body):
     """(start, end, id) of each top-level <section data-mod> in BODY."""
@@ -490,7 +528,7 @@ def page_body(mid):
         to = a.group(1)
         return f'href="{(up or "./") if to == "home" else up + to + "/"}"'
     b = re.sub(r'href="#(' + "|".join(mod_ids) + r')"', modlink, b)
-    return b
+    return b.replace(NAV_EMPTY, static_nav(mid), 1)  # last: its links are already this page's own
 
 # one display ad below the module, before the footer, on indexable content pages only, while
 # an ad unit id is set (tools/ads.py says where and why); read before the pages are written,

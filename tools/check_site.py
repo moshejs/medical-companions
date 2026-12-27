@@ -2,7 +2,9 @@
 """Check the built site before it is deployed. Run after tools/build_site.py.
 
 Fails (exit 1) on:
-- a page whose JSON-LD does not parse
+- a page whose JSON-LD does not parse, or that holds a Product or a subtype of it (schema.org's
+  Drug is one): nothing here is for sale, and Google reports each as an invalid product
+- a companion page whose sidebar does not link every module of its companion in the HTML itself
 - a placeholder left in a page (%SITE%, %t:key%, %CITED:slug%, [[Key]] citation markers)
 - a sitemap URL with no built page, listed twice, marked noindex, or whose canonical is another URL
 - an indexable page (no noindex, canonical to itself) missing from the sitemap
@@ -25,11 +27,12 @@ Usage: check_site.py [-v]
 """
 import html.parser, json, pathlib, re, sys, urllib.parse, xml.etree.ElementTree as ET
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import ads, font_licenses, robots
+import ads, font_licenses, i18n, robots
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))["site"].rstrip("/")
 VERBOSE = "-v" in sys.argv[1:]
+LANG_DIRS = {i18n.lang_dir(l) for l in i18n.LANGS if l != i18n.SOURCE}
 SKIP_DIRS = {".git", ".github", "tools", "redirects", "fonts", "node_modules"}
 PLACEHOLDER = re.compile(r"%SITE%|%t:[a-z0-9_.-]+%|%CITED:[a-z0-9-]+%|\[\[[A-Za-z0-9_.:-]+\]\]")
 
@@ -96,11 +99,19 @@ for f in pages:
     text = f.read_text(encoding="utf-8")
     pg = parse(f)
     for i, block in enumerate(pg.ld):
-        try: json.loads(block)
+        try:
+            shop = sorted(set(re.findall(r'"@type":\s*"(Product|Drug|DietarySupplement|Offer|AggregateRating)"', json.dumps(json.loads(block)))))
+            if shop: err(f"{rel}: JSON-LD block {i + 1} has product types: {', '.join(shop)}")
         except json.JSONDecodeError as e: err(f"{rel}: JSON-LD block {i + 1} does not parse: {e}")
     # placeholders, ignoring the page's own scripts (they hold no build placeholders, but may hold [[...]] in code)
     visible = re.sub(r"<script\b(?![^>]*ld\+json)[^>]*>.*?</script>", "", text, flags=re.S)
     for m in sorted(set(PLACEHOLDER.findall(visible)))[:5]: err(f"{rel}: unfilled placeholder {m}")
+    if '<body data-page="' in text:
+        nav = re.search(r'<div id="navgroups"[^>]*>(.*?)</nav>', text, re.S)
+        n = len(re.findall(r'<a class="navbtn" href=', nav.group(1) if nav else ""))
+        root = f.parent if '<body data-page="home"' in text else f.parent.parent
+        want = sum(d.parent.name not in LANG_DIRS for d in root.glob("*/index.html"))  # every module but the first page
+        if n != want: err(f"{rel}: the sidebar links {n} modules, expected {want}")
     rels = {r for r, _ in pg.icons}
     if ("icon", "/favicon.ico") not in pg.icons: err(f"{rel}: no /favicon.ico icon link")
     for r in ("apple-touch-icon", "manifest"):
