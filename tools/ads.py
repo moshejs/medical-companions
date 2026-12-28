@@ -98,6 +98,7 @@ CSS = ("<style>.adslot{max-width:1120px;margin:56px auto 0;padding-top:12px;bord
 
 # The loader, right after the slot. adsAllowed() is the one gate: today every reader may be
 # shown ads (there is no paid tier); a paid or ad-free check goes there and nowhere else.
+# A blocked script, or one that hasn't started within 8 s, takes the box away with it.
 # file: pages are tools/smoke.py and tools/prerender.py, which must not reach Google.
 LOADER = """<script>
 (function(){
@@ -106,11 +107,13 @@ LOADER = """<script>
   if(location.protocol==='file:')return;
   adsAllowed().then(function(ok){
     if(!ok){box.remove();return}
-    if(!document.querySelector('script[data-adsense]')){
-      var s=document.createElement('script');s.async=true;s.src=%SRC%;s.crossOrigin='anonymous';
-      s.setAttribute('data-adsense','');document.head.appendChild(s);
-    }
-    (window.adsbygoogle=window.adsbygoogle||[]).push({});
+    if(document.querySelector('script[data-adsense]'))return;
+    var s=document.createElement('script'),done=false;
+    function giveUp(){if(!done){done=true;box.remove()}}
+    s.onload=function(){if(!done){done=true;(window.adsbygoogle=window.adsbygoogle||[]).push({})}};
+    s.onerror=giveUp;setTimeout(giveUp,8000);
+    s.async=true;s.src=%SRC%;s.crossOrigin='anonymous';
+    s.setAttribute('data-adsense','');document.head.appendChild(s);
   },function(){box.remove()});
 })();
 </script>
