@@ -446,6 +446,7 @@ def page_head(mid, nav, title, desc, url):
     h = h.replace("</head>", "<style>body[data-page] [data-mod][hidden]{display:block!important;visibility:hidden;min-height:100vh}"
                   "body[data-page] #homeUnits:empty{min-height:100vh}</style>"
                   "<noscript><style>body[data-page] [data-mod][hidden]{visibility:visible}body[data-page] #homeUnits:empty{min-height:0}</style></noscript>\n</head>", 1)
+    h = h.replace("</head>", "<style>a.brand,a.brand:hover{color:inherit;text-decoration:none}</style>\n</head>", 1)
     if mid == "home": return h
     e = lambda s: H.escape(s, quote=True)
     h = re.sub(r"<title>.*?</title>", lambda _: f"<title>{e(title)}</title>", h, count=1, flags=re.S)
@@ -524,6 +525,11 @@ def page_body(mid):
             to = up + href.group(1) + (mid + "/" if "hreflang=" in tag else "")
             return tag.replace(href.group(0), f'href="{to}"', 1)
         b = re.sub(r"<a\b[^>]*>", relink, b)
+    # the guide's name in the sidebar is a real link to its first page: as a button it left every
+    # module page without a crawlable link to the guide it belongs to
+    b, k = re.subn(r'<button class="brand"([^>]*)>(.*?)</button>',
+                   lambda m: f'<a class="brand" href="{up or "./"}"{m.group(1)}>{m.group(2)}</a>', b, count=1, flags=re.S)
+    if k != 1: sys.exit("10-shell.html has no brand button to link to the first page")
     def modlink(a):
         to = a.group(1)
         return f'href="{(up or "./") if to == "home" else up + to + "/"}"'

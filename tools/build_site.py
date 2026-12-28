@@ -170,8 +170,8 @@ SITE_PAGES = {
               "what is not yet clinically reviewed, and how to read the labels.", "AboutPage"),
     "privacy": ("Privacy · Medical Companions",
                 ("No accounts. The ads free readers see, what" if ads.enabled() else "No accounts or ads. What")
-                + " Medical Companions keeps on your device, what it measures with "
-                "Vercel and Google Analytics, which cookies are set, and which services see your visit.", "WebPage"),
+                + " Medical Companions keeps on your device, what it measures, "
+                "which cookies are set, and which services see your visit.", "WebPage"),
     "checklists": ("Medical criteria checklists and score calculators, with sources",
                    f"{len(checklists.tools(CHECKLISTS))} interactive criteria checklists and scores, from ADHD and autism to hEDS, MS, Parkinson's and "
                    "TNM staging, each with its criteria year and source.", "CollectionPage"),
