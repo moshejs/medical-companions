@@ -98,6 +98,8 @@ for f in pages:
     rel = f.relative_to(ROOT)
     text = f.read_text(encoding="utf-8")
     pg = parse(f)
+    # three GBS lessons once went live, and into the sitemap, with only the builder's stub in them
+    if '<p class="lede">Being written.</p>' in text and not pg.noindex: errors.append(f"{rel}: still the placeholder of an unwritten lesson")
     for i, block in enumerate(pg.ld):
         try:
             shop = sorted(set(re.findall(r'"@type":\s*"(Product|Drug|DietarySupplement|Offer|AggregateRating)"', json.dumps(json.loads(block)))))

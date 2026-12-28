@@ -1,2 +1,58 @@
-<!-- STUB: replaced by its builder -->
-<section class="mod" id="m-mimicry" data-mod="mimicry" hidden><div class="mhead"><h2>mimicry</h2><p class="lede">Being written.</p></div></section>
+<!-- ================= 1.3 MOLECULAR MIMICRY ================= -->
+<style>
+#m-mimicry .tbl table{min-width:560px}
+#m-mimicry .card b.big-num{font-family:var(--display);font-weight:700;font-size:32px;line-height:1.05}
+</style>
+<section class="mod" id="m-mimicry" data-mod="mimicry" hidden>
+  <div class="mhead"><p class="eyebrow">Part 1 · Understanding GBS</p><h2>Molecular mimicry in Guillain-Barré syndrome</h2>
+    <p class="lede">Molecular mimicry means that part of a germ looks like part of the body. In GBS after <i>Campylobacter jejuni</i>, a sugar on the bacterium matches a sugar on nerves, so antibodies made against the germ also bind the nerve. [[Yuki2004]] Press play to follow it from the germ to the injured nerve and back.</p></div>
+
+  <div class="stepper" id="mimSteps"></div>
+  <div class="lab">
+    <div class="stage"><div class="scroll"><svg id="mimSvg" viewBox="0 0 720 390" style="min-width:560px" role="img" aria-label="A Campylobacter bacterium coated in sugars, and beside it a node of Ranvier on a nerve carrying the same sugar. Antibodies made against the bacterium bind the node, complement forms pores, sodium channels are lost, and then the node recovers."></svg></div>
+      <div class="ctrls"><button class="btn primary" id="mimPlay">%t:player.play%</button><label class="stage-cap tl" for="mimT">Timeline <input type="range" id="mimT" min="0" max="1" step="0.002" value="0.06"></label></div>
+      <p class="stage-cap"><b>Schematic, not to scale.</b> It shows the axonal form (AMAN), where this mechanism is best shown. The matching sugars are drawn in one colour on purpose.</p></div>
+    <aside class="note" id="mimNote" aria-live="polite"></aside>
+  </div>
+  <div class="split2">
+    <div class="hook"><b>Exam hook</b><i>C. jejuni</i> lipo-oligosaccharide carries the same end sugar as GM1 ganglioside. [[Yuki2004]] IgG binds the node of Ranvier, complement is deposited and sodium channel clusters are lost. [[Susuki2007]]</div>
+    <div class="pt"><b>In plain words</b>It is a case of mistaken identity. The sugar coat of the germ looks almost exactly like a sugar on your own nerves. Antibodies made to fight the germ then stick to the nerve and stop it passing on messages.</div>
+  </div>
+
+  <h3 class="sub">How was it proved?</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Finding</th><th>Evidence</th></tr></thead>
+    <tbody>
+      <tr><th>The sugars match</th><td>The end of the <i>C. jejuni</i> sugar chain is identical to the end of the GM1 chain [[Yuki2004]]</td></tr>
+      <tr><th>The target is on the nerve</th><td>GM1 was shown on the axons of peripheral nerves [[Yuki2001]]</td></tr>
+      <tr><th>The germ's sugar can cause the disease</th><td>Rabbits given <i>C. jejuni</i> lipo-oligosaccharide made anti-GM1 antibodies and became weak, with nerve changes like those of human GBS [[Yuki2004]]</td></tr>
+      <tr><th>The antibody goes with one subtype</th><td>In 86 people in Japan, IgG against GM1 was found in 40%, GD1a in 30%, GD1b in 21% and GalNAc-GD1a in 17%; all four were strongly linked to the axonal form [[Ogawara2000]]</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="sub">Why do so few people get GBS after Campylobacter?</h3>
+  <div class="cards">
+    <div class="card"><span class="kicker">Strains from people with GBS</span><b class="big-num">68%</b><p>carried the class A set of genes that builds GM1-like sugars (72 of 106) [[Koga2006]].</p></div>
+    <div class="card"><span class="kicker">Strains from simple enteritis</span><b class="big-num">17%</b><p>carried it (17 of 103) [[Koga2006]].</p></div>
+    <div class="card"><span class="kicker">GBS after infection</span><b class="big-num">1 in 3,300</b><p>confirmed <i>C. jejuni</i> infections, in Sweden [[McCarthy2001]].</p></div>
+  </div>
+  <div class="prose"><p>So the strain matters, but it is not the whole story: very few of the people infected get GBS, and no single gene in the person has been found that explains who does. [[McCarthy2001,Jin2015]] The key bacterial gene is <i>cstII</i>, which adds sialic acid to the sugar chain. [[Koga2006]]</p></div>
+
+  <h3 class="sub">Which antibody goes with which form of GBS?</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Antibody</th><th>Goes with</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><th>Anti-GM1, anti-GD1a, anti-GD1b, anti-GalNAc-GD1a</th><td>Axonal, motor GBS (AMAN) [[Ogawara2000]]</td><td>More than half of those with AMAN or these antibodies had no sign of <i>C. jejuni</i>, so other triggers can do the same [[Ogawara2000]]</td></tr>
+      <tr><th>Anti-GQ1b</th><td><a href="#mfs" data-go="mfs">Miller Fisher syndrome</a> [[Halstead2008]]</td><td>GQ1b is plentiful in the nerves that move the eyes [[Halstead2008]]</td></tr>
+      <tr><th>Anti-GM2</th><td>GBS after cytomegalovirus [[Jacobs1998]]</td><td>Severe motor and sensory loss [[Jacobs1998]]</td></tr>
+      <tr><th>None known</th><td>Demyelinating GBS (AIDP)</td><td>No target has been identified [[Shahrizaila2021,Willison2016]]</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><p><b>Is an antibody test needed?</b> The 2023 EAN/PNS guideline sees little value in testing most people with typical GBS, and suggests considering anti-GQ1b when Miller Fisher syndrome is suspected. [[vanDoorn2023]]</p></div>
+
+  <h3 class="sub">Can the damage be blocked?</h3>
+  <div class="prose">
+    <p>In mice, yes. Blocking complement at C5 with eculizumab prevented the nerve injury and breathing paralysis [[Halstead2008]], and blocking it earlier, at C2, reduced injury in several models [[Campbell2022]]. Success in animals has not guaranteed success in people: see <a href="#frontier" data-go="frontier">Research frontier</a> for what the trials found.</p>
+    <p>Nerve roots and nerve endings are the most exposed places, because the barrier between blood and nerve is weakest there. [[Berciano2024]]</p>
+  </div>
+</section>

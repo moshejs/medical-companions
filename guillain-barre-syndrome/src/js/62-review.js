@@ -1,5 +1,5 @@
 /* =============== 6.2 flashcards & mnemonics =============== */
-/* part names come from GROUPS in 01-config.js. Scope: triggers, molecular mimicry and vaccines are not covered here. */
+/* part names come from GROUPS in 01-config.js. */
 const GBRV_PARTN=Object.fromEntries(Object.entries(GROUPS).map(([k,v])=>[k,`Part ${k} · ${v[0]}`]));
 const GBRV_FC=[
  /* ---- Part 1: what, subtypes, mfs, course ---- */

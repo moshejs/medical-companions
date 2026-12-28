@@ -106,5 +106,17 @@
  "sources": {
   "title": "GBS Companion sources: trials, guidelines and cohorts cited",
   "description": "Every reference behind the GBS Companion: trials, Cochrane reviews, IGOS, the EAN/PNS guideline, drug labels and trial registrations, with validation tags."
+ },
+ "triggers": {
+  "title": "What causes Guillain-Barré syndrome? Infections and other triggers",
+  "description": "What triggers Guillain-Barré syndrome: Campylobacter in 30%, CMV, EBV, Zika and COVID-19, the 1 to 2 week gap, and the risk after each infection. Cited."
+ },
+ "mimicry": {
+  "title": "Molecular mimicry in GBS: Campylobacter, GM1 and nerves",
+  "description": "How a sugar on Campylobacter jejuni matches GM1 on nerves, why antibodies and complement then attack the node of Ranvier, and how it was proved. Animated."
+ },
+ "vaccines": {
+  "title": "Vaccines and Guillain-Barré syndrome: flu, COVID-19, RSV risk",
+  "description": "Published GBS risk per million doses for flu, 1976 swine flu, COVID-19 and RSV vaccines, against the risk after infection, and vaccination after GBS. Cited."
  }
 }
