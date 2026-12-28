@@ -150,6 +150,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "APA2013DSM",
+  "text": "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5). Arlington, VA: American Psychiatric Association. 2013. doi:10.1176/appi.books.9780890425596.",
+  "link": "https://doi.org/10.1176/appi.books.9780890425596",
+  "areas": [
+   "D"
+  ],
+  "unverified": false,
+  "validated": "Crossref"
+ },
+ {
   "key": "APA2022DSM",
   "text": "American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR). Washington, DC: American Psychiatric Association Publishing; 2022. doi:10.1176/appi.books.9780890425787.",
   "link": "https://doi.org/10.1176/appi.books.9780890425787",

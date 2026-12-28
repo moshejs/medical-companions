@@ -1,2 +1,54 @@
-<!-- STUB: replaced by its builder -->
-<section class="mod" id="m-vaccines" data-mod="vaccines" hidden><div class="mhead"><h2>vaccines</h2><p class="lede">Being written.</p></div></section>
+<!-- ================= 5.2 VACCINES ================= -->
+<style>
+#m-vaccines .tbl table{min-width:600px}
+</style>
+<section class="mod" id="m-vaccines" data-mod="vaccines" hidden>
+  <div class="mhead"><p class="eyebrow">Part 5 · Special situations &amp; care</p><h2>Vaccines and Guillain-Barré syndrome</h2>
+    <p class="lede">A few vaccines have been followed by a small rise in GBS, measured in cases per million doses. For influenza and COVID-19, the infection itself was followed by more GBS than the vaccine. [[Kwong2013,Patone2021]] Press play to see each published estimate on one scale.</p></div>
+  <div class="callout"><p>This page reports what studies and regulators have published. It is not advice to have or to avoid a vaccine: that is a conversation with a clinician who knows your history.</p></div>
+
+  <div class="stepper" id="vacSteps"></div>
+  <div class="lab">
+    <div class="stage"><div class="scroll"><svg id="vacSvg" viewBox="0 0 720 440" style="min-width:560px" role="img" aria-label="Bars of extra GBS cases per million: seasonal influenza vaccine about 1, influenza illness 17, 1976 swine influenza vaccine about 10, ChAdOx1 COVID-19 vaccine 3.8, COVID-19 infection 14.5, RSV vaccines 7, 9 and 23."></svg></div>
+      <div class="ctrls"><button class="btn primary" id="vacPlay">%t:player.play%</button><label class="stage-cap tl" for="vacT">Timeline <input type="range" id="vacT" min="0" max="1" step="0.002" value="0.12"></label></div>
+      <p class="stage-cap">Cases per million doses, or per million people infected or seen with influenza. The studies used different methods, ages and time windows, so small differences between bars mean little [[Kwong2013,Schonberger1979,Patone2021,FDA-RSVGBS2025,Stowe2025RSV]].</p></div>
+    <aside class="note" id="vacNote" aria-live="polite"></aside>
+  </div>
+  <div class="split2">
+    <div class="hook"><b>Exam hook</b>1976 swine influenza vaccine: just under 1 extra case per 100,000. [[Schonberger1979]] Seasonal influenza vaccine: about 1 per million. [[Leonhard2019,Kwong2013]] Earlier GBS is not a strict contraindication to vaccination. [[Leonhard2019]]</div>
+    <div class="pt"><b>In plain words</b>Some vaccines are very rarely followed by GBS. Flu and COVID-19 themselves were followed by it more often. Having had GBS does not usually mean you can never be vaccinated again.</div>
+  </div>
+
+  <h3 class="sub">What the studies found, vaccine by vaccine</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Vaccine</th><th>Extra GBS</th><th>Study</th></tr></thead>
+    <tbody>
+      <tr><th>1976 swine influenza (US)</th><td>Just under 1 per 100,000 vaccinations</td><td>National surveillance: 1,098 people with GBS, 532 of them recently vaccinated. The programme was suspended [[Schonberger1979]]</td></tr>
+      <tr><th>Seasonal influenza</th><td>About 1 per million (1.03 in Ontario); no rise in a UK study</td><td>Ontario, 1993 to 2011 [[Kwong2013]]; UK, 1990 to 2005 [[Stowe2009]]</td></tr>
+      <tr><th>2009 H1N1 influenza</th><td>About 1.6 per million people</td><td>Six US systems, about 23 million vaccinated [[Salmon2013]]</td></tr>
+      <tr><th>COVID-19, ChAdOx1 (AstraZeneca)</th><td>38 per 10 million people</td><td>England, 20.4 million first doses [[Patone2021]]</td></tr>
+      <tr><th>COVID-19, Ad26.COV2.S (Janssen)</th><td>32.4 per 100,000 person-years in days 1 to 21, against a background of 1 to 2</td><td>US Vaccine Safety Datalink, 11 confirmed cases [[Hanson2022]]</td></tr>
+      <tr><th>COVID-19, mRNA</th><td>No rise found: 1.3 per 100,000 person-years, in line with background</td><td>US Vaccine Safety Datalink [[Hanson2022]]; no increase after BNT162b2 across 20 sites [[Nasreen2025]]</td></tr>
+      <tr><th>RSV, Abrysvo (older adults)</th><td>9 per million doses (US); 23 per million (England)</td><td>FDA, age 65 and over [[FDA-RSVGBS2025]]; England, age 75 to 79 [[Stowe2025RSV]]</td></tr>
+      <tr><th>RSV, Arexvy (older adults)</th><td>7 per million doses</td><td>FDA, age 65 and over [[FDA-RSVGBS2025]]</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="sub">RSV vaccines: what the FDA warning says</h3>
+  <div class="prose"><p>In January 2025 the FDA required a GBS warning in the prescribing information for Abrysvo and Arexvy. The data suggest a raised risk in the 42 days after vaccination; the FDA also says the evidence is not enough to establish that the vaccines are the cause. [[FDA-RSVGBS2025]] The English study found a rate 3.34 times higher in that window, and its authors judged the small risk far outweighed by the benefit. [[Stowe2025RSV]] RSV illness itself was followed by a raised rate, 2.11 times, in US adults aged 65 and over <span class="ev early">Early evidence</span>. [[Liang2026RSV]]</p></div>
+
+  <h3 class="sub">Can you have a vaccine after GBS?</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Source</th><th>What it reports</th></tr></thead>
+    <tbody>
+      <tr><th>International expert review, 2019</th><td>Earlier GBS is not a strict contraindication. It advises discussion with an expert when GBS was less than a year ago, or came soon after the same vaccine [[Leonhard2019]]</td></tr>
+      <tr><th>US advisory committee (ACIP), influenza vaccine</th><td>Recommends against it for people whose GBS began within 6 weeks of an earlier influenza vaccine, unless they are at high risk of severe influenza [[Baxter2012]]</td></tr>
+      <tr><th>California, 550 people with GBS</th><td>279 were later vaccinated, 989 doses in all. Six people had GBS again, none within 2 months of a vaccine [[Baxter2012]]</td></tr>
+      <tr><th>Dutch survey</th><td>106 people with past GBS had 775 influenza vaccinations between them; none reported a recurrence [[Kuitwaard2009]]</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="sub">Why timing alone does not prove cause</h3>
+  <div class="prose"><p>GBS happens with or without vaccines. If 10 million people in the UK were vaccinated, about 21.5 cases would be expected in the next 6 weeks by coincidence. [[Black2009]] That is why studies compare the weeks after a dose with other weeks, or with people who were not vaccinated.</p></div>
+  <p class="crisis" role="note"><b>Emergency</b><span>Weakness that is getting worse quickly, or any trouble breathing or swallowing, needs emergency care, whatever came before it. [[Leonhard2019]]</span></p>
+</section>

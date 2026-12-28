@@ -27,6 +27,7 @@ Access notes:
 - Presentations (based on the past 6 months): combined (A1 and A2 both met; F90.2), predominantly inattentive (A1 met, A2 not; F90.0), and predominantly hyperactive-impulsive (A2 met, A1 not; F90.1) [[APA2022DSM]].
 - "In partial remission" applies when full criteria were met before, fewer than full criteria have been met for the past 6 months, and symptoms still impair functioning [[APA2022DSM,Epstein2013]].
 - Current severity is specified as mild, moderate or severe, based on how many symptoms exceed the threshold and how much impairment they cause [[APA2022DSM,Epstein2013]].
+- DSM-5 (2013) printed an ICD-9-CM number with the ICD-10-CM code in brackets: combined 314.01 (F90.2), predominantly inattentive 314.00 (F90.0), predominantly hyperactive-impulsive 314.01 (F90.1) [[APA2013DSM]].
 - "Other specified ADHD" (F90.8) and "unspecified ADHD" (F90.9) are for impairing ADHD-type symptoms that do not meet full criteria. "Other specified" records the reason [[APA2022DSM]].
 - The same 18 symptoms apply at all ages under 18, from preschool to adolescence, and are only minimally different from DSM-IV [[Wolraich2019]].
 - ADHD is a clinical diagnosis. It needs a detailed evaluation of current and past symptoms and impairment, plus a full family, gestational and developmental history [[Posner2020]].
@@ -366,6 +367,7 @@ Access notes:
 - US adult guideline: the APSARD guideline process was described in 2023 [[Goodman2023APSARD]], but no final text was found in indexed sources by this pass date. Status: pending. Recheck before the companion ships.
 
 ## Sources
+- [APA2013DSM] American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5). Arlington, VA: American Psychiatric Association. 2013. doi:10.1176/appi.books.9780890425596. (validated: Crossref)
 - [APA2022DSM] American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR). Washington, DC: American Psychiatric Association Publishing. 2022. ISBN 0890425752. doi:10.1176/appi.books.9780890425787. (validated: Crossref)
 - [Faraone2021] Faraone SV, Banaschewski T, Coghill D, Zheng Y, Biederman J, Bellgrove MA, et al. The World Federation of ADHD International Consensus Statement: 208 Evidence-based conclusions about the disorder. Neurosci Biobehav Rev. 2021;128:789-818. PMID 33549739; PMCID PMC8328933; doi:10.1016/j.neubiorev.2021.01.022. (validated: Europe PMC)
 - [Posner2020] Posner J, Polanczyk GV, Sonuga-Barke E. Attention-deficit hyperactivity disorder. Lancet. 2020;395(10222):450-462. PMID 31982036; PMCID PMC7880081; doi:10.1016/S0140-6736(19)33004-1. (validated: Europe PMC)

@@ -20,7 +20,7 @@
   "description": "How myasthenia gravis is diagnosed: antibody tests, repetitive nerve stimulation, single-fibre EMG, the ice pack test and chest imaging, with a calculator."
  },
  "classes": {
-  "title": "MGFA classification and MG-ADL score calculator",
+  "title": "MGFA classification (class I to V) and MG-ADL score calculator",
   "description": "The MGFA clinical classes I to V and the MG-ADL, QMG and MG Composite scores for myasthenia gravis, with a live MG-ADL calculator."
  },
  "ddx": {

@@ -8,8 +8,8 @@
   "description": "Cortese 2018 effect sizes and dropout odds for amphetamines, methylphenidate and atomoxetine, an effect-size translator, and blinded non-drug results."
  },
  "criteria": {
-  "title": "ADHD DSM-5-TR criteria: symptom checklist calculator and ICD-11",
-  "description": "Tick the 18 DSM-5-TR ADHD symptoms in a teaching calculator, see the 6 or 5 threshold by age, onset before 12, and how the criteria changed since DSM-IV."
+  "title": "DSM-5-TR ADHD criteria, codes (F90.2, F90.0) and checklist",
+  "description": "The DSM-5-TR criteria for ADHD: 18 symptoms, the 6 or 5 threshold by age, codes F90.0, F90.1 and F90.2 (314.01) by presentation, and a teaching checklist."
  },
  "differential": {
   "title": "ADHD look-alikes: anxiety, autism, bipolar and sleep",
