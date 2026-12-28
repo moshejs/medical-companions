@@ -5,8 +5,98 @@
   <id>https://www.medcompanions.org/changes/</id>
   <link rel="self" type="application/atom+xml" href="https://www.medcompanions.org/changes/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://www.medcompanions.org/changes/"/>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <author><name>Medical Companions</name><uri>https://www.medcompanions.org/</uri></author>
+  <entry>
+    <title>ADHD Companion: More recent US figure for adults with ADHD</title>
+    <id>https://www.medcompanions.org/changes/#adhd-2026-12-25-what</id>
+    <link rel="alternate" type="text/html" href="https://www.medcompanions.org/adhd/what/"/>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="adhd" label="ADHD Companion"/>
+    <summary>Added a 2025 national survey in which 7.7% of US adults had a current ADHD diagnosis, beside the 2023 figure of 6.0%. The two come from different surveys, so the gap is not a measured rise. Source: Zablotsky et al., 2026: https://doi.org/10.15620/cdc/252487</summary>
+  </entry>
+  <entry>
+    <title>Colorectal Cancer Companion: FIT stool test in people under 50 with symptoms</title>
+    <id>https://www.medcompanions.org/changes/#colorectal-cancer-2026-12-25-symptoms</id>
+    <link rel="alternate" type="text/html" href="https://www.medcompanions.org/colorectal-cancer/symptoms/"/>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="colorectal-cancer" label="Colorectal Cancer Companion"/>
+    <summary>Added a 2026 systematic review of 12 studies in primary care. About 0.35% of people under 50 who took the test had bowel cancer, and a positive result was less likely to mean cancer than at 50 and over. Only the abstract was read. Source: Sharma et al., 2026: https://doi.org/10.1136/gutjnl-2026-339890</summary>
+  </entry>
+  <entry>
+    <title>GBS Companion: Steroids: the checkpoint-inhibitor exception</title>
+    <id>https://www.medcompanions.org/changes/#guillain-barre-syndrome-2026-12-25-whatnot</id>
+    <link rel="alternate" type="text/html" href="https://www.medcompanions.org/guillain-barre-syndrome/whatnot/"/>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="guillain-barre-syndrome" label="GBS Companion"/>
+    <summary>The guide said steroids do not help GBS, with no exception. It now adds that a 2026 German, Austrian and Swiss guideline puts corticosteroids first when an immune checkpoint inhibitor caused the GBS, on expert consensus rather than controlled trials. Source: Sommer et al., 2026: https://doi.org/10.1186/s42466-026-00550-z</summary>
+  </entry>
+  <entry>
+    <title>GBS Companion: Guidelines differ on a two-day IVIg course</title>
+    <id>https://www.medcompanions.org/changes/#guillain-barre-syndrome-2026-12-25-ivig</id>
+    <link rel="alternate" type="text/html" href="https://www.medcompanions.org/guillain-barre-syndrome/ivig/"/>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="guillain-barre-syndrome" label="GBS Companion"/>
+    <summary>The guide gave only the 2023 European view that the evidence for a two-day course is too thin. It now notes that a 2026 German, Austrian and Swiss guideline lists that course as an alternative to five days. Source: Sommer et al., 2026: https://doi.org/10.1186/s42466-026-00550-z</summary>
+  </entry>
+  <entry>
+    <title>GBS Companion: Tanruprubart is under review in the EU</title>
+    <id>https://www.medcompanions.org/changes/#guillain-barre-syndrome-2026-12-25-frontier</id>
+    <link rel="alternate" type="text/html" href="https://www.medcompanions.org/guillain-barre-syndrome/frontier/"/>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="guillain-barre-syndrome" label="GBS Companion"/>
+    <summary>The guide said an EU application was planned and its status was not confirmed. It now says the application has been under evaluation since January 2026 and was still on the regulator&#x27;s list on 9 December 2026. Source: EMA list of applications under evaluation, December 2026: https://www.ema.europa.eu/en/documents/report/applications-new-human-medicines-under-evaluation-december-2026_en.xlsx</summary>
+  </entry>
+  <entry>
+    <title>Heart Attack Companion: Three or twelve months of two antiplatelet medicines</title>
+    <id>https://www.medcompanions.org/changes/#myocardial-infarction-2026-12-25-antithrombotic</id>
+    <link rel="alternate" type="text/html" href="https://www.medcompanions.org/myocardial-infarction/antithrombotic/"/>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="myocardial-infarction" label="Heart Attack Companion"/>
+    <summary>Added DUAL-ACS, which compared 3 with 12 months of dual antiplatelet therapy in 5,052 people after a heart attack. Deaths did not differ significantly. The trial stopped early, so the question is still open. Source: DUAL-ACS, 2026: https://doi.org/10.1136/heartjnl-2026-328804</summary>
+  </entry>
+  <entry>
+    <title>Obesity Companion: Glemway (CagriSema) approved in the US</title>
+    <id>https://www.medcompanions.org/changes/#obesity-2026-12-25-frontier</id>
+    <link rel="alternate" type="text/html" href="https://www.medcompanions.org/obesity/frontier/"/>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="obesity" label="Obesity Companion"/>
+    <summary>The FDA approved Glemway, a weekly injection of semaglutide and cagrilintide, on 17 December 2026. The guide had listed it as not approved; it now lists the approval and the label warnings. Source: FDA approval letter and label, 2026: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf</summary>
+  </entry>
+  <entry>
+    <title>Obesity Companion: Zepbound label: more maintenance doses</title>
+    <id>https://www.medcompanions.org/changes/#obesity-2026-12-25-glp</id>
+    <link rel="alternate" type="text/html" href="https://www.medcompanions.org/obesity/glp/"/>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="obesity" label="Obesity Companion"/>
+    <summary>On 17 December 2026 the FDA added 2.5, 7.5 and 12.5 mg as maintenance doses of Zepbound for weight, and 12.5 mg for sleep apnoea. The notes and the dose-step chart now match the new label. Source: FDA approval letter, 2026: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf</summary>
+  </entry>
+  <entry>
+    <title>Sepsis Companion: Hydrocortisone and vitamin C in children&#x27;s septic shock</title>
+    <id>https://www.medcompanions.org/changes/#sepsis-and-shock-2026-12-25-children</id>
+    <link rel="alternate" type="text/html" href="https://www.medcompanions.org/sepsis-and-shock/children/"/>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="sepsis-and-shock" label="Sepsis Companion"/>
+    <summary>Added RESPOND, a trial in 386 children with septic shock. Hydrocortisone, with or without vitamin C, did not significantly increase time alive and off blood-pressure medicines. High blood sodium was more common with the combination. Source: RESPOND, 2026: https://doi.org/10.1001/jamapediatrics.2026.5724</summary>
+  </entry>
+  <entry>
+    <title>TB Companion: Aspirin and ibuprofen did not speed up TB recovery</title>
+    <id>https://www.medcompanions.org/changes/#tuberculosis-2026-12-25-frontier</id>
+    <link rel="alternate" type="text/html" href="https://www.medcompanions.org/tuberculosis/frontier/"/>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="tuberculosis" label="TB Companion"/>
+    <summary>Added the SMA-TB trial. Eight weeks of aspirin or ibuprofen on top of TB treatment did not significantly speed up symptom improvement or clearing of the bacteria from sputum. Lung cavities resolved more often by week 8, which needs confirming. Source: Arias et al., 2026: https://doi.org/10.1038/s41467-026-79899-3</summary>
+  </entry>
   <entry>
     <title>EDS Companion: New page: is hEDS still a type of EDS?</title>
     <id>https://www.medcompanions.org/changes/#ehlers-danlos-syndromes-2026-12-21-hedsreview</id>

@@ -1,6 +1,129 @@
 {
  "updates": [
   {
+   "note": "2026-12-25",
+   "pr": 70,
+   "merged": "2026-12-25",
+   "entries": [
+    {
+     "id": "adhd-2026-12-25-what",
+     "pages": [
+      "adhd/what"
+     ],
+     "title": "More recent US figure for adults with ADHD",
+     "text": "Added a 2025 national survey in which 7.7% of US adults had a current ADHD diagnosis, beside the 2023 figure of 6.0%. The two come from different surveys, so the gap is not a measured rise.",
+     "sources": {
+      "Zablotsky2026": "Zablotsky et al., 2026"
+     }
+    },
+    {
+     "id": "colorectal-cancer-2026-12-25-symptoms",
+     "pages": [
+      "colorectal-cancer/symptoms"
+     ],
+     "title": "FIT stool test in people under 50 with symptoms",
+     "text": "Added a 2026 systematic review of 12 studies in primary care. About 0.35% of people under 50 who took the test had bowel cancer, and a positive result was less likely to mean cancer than at 50 and over. Only the abstract was read.",
+     "sources": {
+      "Sharma2026FIT": "Sharma et al., 2026"
+     }
+    },
+    {
+     "id": "guillain-barre-syndrome-2026-12-25-whatnot",
+     "pages": [
+      "guillain-barre-syndrome/whatnot",
+      "guillain-barre-syndrome/ddx"
+     ],
+     "title": "Steroids: the checkpoint-inhibitor exception",
+     "text": "The guide said steroids do not help GBS, with no exception. It now adds that a 2026 German, Austrian and Swiss guideline puts corticosteroids first when an immune checkpoint inhibitor caused the GBS, on expert consensus rather than controlled trials.",
+     "sources": {
+      "Sommer2026": "Sommer et al., 2026"
+     }
+    },
+    {
+     "id": "guillain-barre-syndrome-2026-12-25-ivig",
+     "pages": [
+      "guillain-barre-syndrome/ivig"
+     ],
+     "title": "Guidelines differ on a two-day IVIg course",
+     "text": "The guide gave only the 2023 European view that the evidence for a two-day course is too thin. It now notes that a 2026 German, Austrian and Swiss guideline lists that course as an alternative to five days.",
+     "sources": {
+      "Sommer2026": "Sommer et al., 2026"
+     }
+    },
+    {
+     "id": "guillain-barre-syndrome-2026-12-25-frontier",
+     "pages": [
+      "guillain-barre-syndrome/frontier"
+     ],
+     "title": "Tanruprubart is under review in the EU",
+     "text": "The guide said an EU application was planned and its status was not confirmed. It now says the application has been under evaluation since January 2026 and was still on the regulator's list on 9 December 2026.",
+     "sources": {
+      "EMATanruprubart2026": "EMA list of applications under evaluation, December 2026"
+     }
+    },
+    {
+     "id": "myocardial-infarction-2026-12-25-antithrombotic",
+     "pages": [
+      "myocardial-infarction/antithrombotic"
+     ],
+     "title": "Three or twelve months of two antiplatelet medicines",
+     "text": "Added DUAL-ACS, which compared 3 with 12 months of dual antiplatelet therapy in 5,052 people after a heart attack. Deaths did not differ significantly. The trial stopped early, so the question is still open.",
+     "sources": {
+      "DUALACS2026": "DUAL-ACS, 2026"
+     }
+    },
+    {
+     "id": "obesity-2026-12-25-frontier",
+     "pages": [
+      "obesity/frontier",
+      "obesity/glp",
+      "obesity/sideeffects",
+      "obesity/othermeds",
+      "obesity/history"
+     ],
+     "title": "Glemway (CagriSema) approved in the US",
+     "text": "The FDA approved Glemway, a weekly injection of semaglutide and cagrilintide, on 17 December 2026. The guide had listed it as not approved; it now lists the approval and the label warnings.",
+     "sources": {
+      "FDA2026Glemway": "FDA approval letter and label, 2026"
+     }
+    },
+    {
+     "id": "obesity-2026-12-25-glp",
+     "pages": [
+      "obesity/glp"
+     ],
+     "title": "Zepbound label: more maintenance doses",
+     "text": "On 17 December 2026 the FDA added 2.5, 7.5 and 12.5 mg as maintenance doses of Zepbound for weight, and 12.5 mg for sleep apnoea. The notes and the dose-step chart now match the new label.",
+     "sources": {
+      "FDA2026ZepboundSupp": "FDA approval letter, 2026"
+     }
+    },
+    {
+     "id": "sepsis-and-shock-2026-12-25-children",
+     "pages": [
+      "sepsis-and-shock/children",
+      "sepsis-and-shock/frontier"
+     ],
+     "title": "Hydrocortisone and vitamin C in children's septic shock",
+     "text": "Added RESPOND, a trial in 386 children with septic shock. Hydrocortisone, with or without vitamin C, did not significantly increase time alive and off blood-pressure medicines. High blood sodium was more common with the combination.",
+     "sources": {
+      "Raman2026RESPOND": "RESPOND, 2026"
+     }
+    },
+    {
+     "id": "tuberculosis-2026-12-25-frontier",
+     "pages": [
+      "tuberculosis/frontier"
+     ],
+     "title": "Aspirin and ibuprofen did not speed up TB recovery",
+     "text": "Added the SMA-TB trial. Eight weeks of aspirin or ibuprofen on top of TB treatment did not significantly speed up symptom improvement or clearing of the bacteria from sputum. Lung cavities resolved more often by week 8, which needs confirming.",
+     "sources": {
+      "Arias2026": "Arias et al., 2026"
+     }
+    }
+   ]
+  },
+  {
    "note": "2026-12-21",
    "pr": 64,
    "merged": "2026-12-21",

@@ -4956,6 +4956,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Sharma2026FIT",
+  "text": "Sharma M, Malcolm FL, Ng JCK, Li DC, Crooks CJ, Grainge MJ, et al. Diagnostic performance of faecal immunochemical testing (FIT) for colorectal cancer in symptomatic patients under 50 years tested in primary care: a systematic review. Gut. 2026 (online ahead of print). PMID 43051981; doi:10.1136/gutjnl-2026-339890.",
+  "link": "https://doi.org/10.1136/gutjnl-2026-339890",
+  "areas": [
+   "A"
+  ],
+  "unverified": false,
+  "validated": "PubMed, Crossref"
+ },
+ {
   "key": "Shaukat2013",
   "text": "Shaukat A, Mongin SJ, Geisser MS, Lederle FA, Bond JH, Mandel JS, et al. Long-term mortality after screening for colorectal cancer. N Engl J Med. 2013;369(12):1106-14. PMID 24047060; doi:10.1056/NEJMoa1300720.",
   "link": "https://doi.org/10.1056/nejmoa1300720",

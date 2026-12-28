@@ -1172,6 +1172,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "EMATanruprubart2026",
+  "text": "European Medicines Agency. Applications for new human medicines under evaluation by the CHMP, December 2026. EMA/248998/2026; data extracted 9 December 2026; tanruprubart, EMEA/H/C/006782. https://www.ema.europa.eu/en/documents/report/applications-new-human-medicines-under-evaluation-december-2026_en.xlsx",
+  "link": "https://www.ema.europa.eu/en/documents/report/applications-new-human-medicines-under-evaluation-december-2026_en.xlsx",
+  "areas": [
+   "I"
+  ],
+  "unverified": false,
+  "validated": "EMA"
+ },
+ {
   "key": "Espay2018",
   "text": "Espay AJ, Aybek S, Carson A, Edwards MJ, Goldstein LH, Hallett M, et al. Current Concepts in Diagnosis and Treatment of Functional Neurological Disorders. JAMA Neurol. 2018;75(9):1132-1141. PMID 29868890; PMCID PMC7293766; doi:10.1001/jamaneurol.2018.1264.",
   "link": "https://doi.org/10.1001/jamaneurol.2018.1264",
@@ -4431,6 +4441,16 @@
   "link": "https://doi.org/10.1097/00001432-200310000-00002",
   "areas": [
    "D"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
+  "key": "Sommer2026",
+  "text": "Sommer C, Pitarokoili K, Baum P, Faust-Becker G, Gießmann L, Grimm A, et al. Treatment of immune-mediated neuropathies: S2e guideline of the German neurological society, the Austrian society of neurology, and the Swiss neurological society. Neurol Res Pract. 2026;8(1):101. PMID 43133469; PMCID PMC13835926; doi:10.1186/s42466-026-00550-z.",
+  "link": "https://doi.org/10.1186/s42466-026-00550-z",
+  "areas": [
+   "E"
   ],
   "unverified": false,
   "validated": "PubMed"
