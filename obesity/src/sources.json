@@ -1561,7 +1561,7 @@
  },
  {
   "key": "FDA-Zepbound",
-  "text": "Eli Lilly and Company. ZEPBOUND (tirzepatide) injection. US prescribing information. openFDA drug label set_id 487cd7e7-434c-4925-99fa-aa80b1cc776b, effective 2026-12-09 (version 43); NDA217806. Sections 1, 2, 5, 6, 7, 8, 12 and boxed warning read; section 5.9 (non-arteritic anterior ischaemic optic neuropathy) added 11/2026 and revised 12/2026, the only change in text since the 2026-08-28 version.",
+  "text": "Eli Lilly and Company. ZEPBOUND (tirzepatide) injection. US prescribing information. openFDA drug label set_id 487cd7e7-434c-4925-99fa-aa80b1cc776b, effective 2026-12-17 (version 44); NDA217806. Sections 1, 2, 5, 6, 7, 8, 12 and boxed warning read; section 5.9 (non-arteritic anterior ischaemic optic neuropathy) added 11/2026 and revised 12/2026; sections 2.1 and 2.2 (dosage, missed doses) revised 12/2026.",
   "link": "",
   "areas": [
    "A",
@@ -1595,6 +1595,17 @@
   "validated": "Drugs@FDA"
  },
  {
+  "key": "FDA2026Glemway",
+  "text": "US Food and Drug Administration. Approval letter, NDA 220573, GLEMWAY (semaglutide and cagrilintide) injection, Novo Nordisk Inc., 2026-12-17 (Reference ID 5923872), with the approved prescribing information. openFDA drug label set_id 74b84f50-f8c6-43f9-97a0-5e3f83b4990e, version 1, effective 2026-12-17. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf Boxed warning and sections 1, 2, 4, 5, 6.1, 7, 8, 12.1 and 14.1 read.",
+  "link": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220573Orig1s000lbl.pdf",
+  "areas": [
+   "F",
+   "I"
+  ],
+  "unverified": false,
+  "validated": "Drugs@FDA, openFDA"
+ },
+ {
   "key": "FDA2026NAION",
   "text": "US Food and Drug Administration. FDA Requires Safety Labeling Changes for Glucagon-Like Peptide-1 Receptor Agonists (GLP-1 RAs) Due to Potential Increased Risk of Rare But Serious Eye Condition. FDA Drug Safety Communication, 2026-11-09. https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential Data summary and recommendations read on the FDA page 2026-11-20.",
   "link": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential",
@@ -1603,6 +1614,16 @@
   ],
   "unverified": false,
   "validated": "FDA"
+ },
+ {
+  "key": "FDA2026ZepboundSupp",
+  "text": "US Food and Drug Administration. Supplement approval letter, NDA 217806/S-048 and S-066, ZEPBOUND (tirzepatide) injection, Eli Lilly and Company, 2026-12-17 (Reference ID 5923414). S-048 adds 2.5, 7.5 and 12.5 mg as maintenance doses for weight management and 12.5 mg for obstructive sleep apnoea. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf",
+  "link": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806s048s066lbl.pdf",
+  "areas": [
+   "F"
+  ],
+  "unverified": false,
+  "validated": "Drugs@FDA"
  },
  {
   "key": "Felson1992",

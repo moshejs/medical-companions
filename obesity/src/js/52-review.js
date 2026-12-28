@@ -418,7 +418,7 @@ const GS_T=[
  ["Bimagrumab",`An antibody blocking activin type II receptors, tested to preserve muscle during weight loss (Early evidence) [[Heymsfield2021Bimagrumab]].`,"frontier"],
  ["Body mass index (BMI)",`Weight in kg divided by height in metres squared [[Keys1972,Eknoyan2008]]; a population-level surrogate, not an individual diagnosis [[Rubino2025Commission]].`,"measuring"],
  ["Brown fat",`Thermogenic fat that burns energy through UCP1; seen on PET-CT in 7.5% of women and 3.1% of men [[Cypess2009]].`,"adipose"],
- ["CagriSema",`Cagrilintide plus semaglutide weekly: -20.4% against -3.0% at 68 weeks in REDEFINE 1 [[Garvey2025REDEFINE1]].`,"frontier"],
+ ["CagriSema",`Cagrilintide plus semaglutide weekly: -20.4% against -3.0% at 68 weeks in REDEFINE 1 [[Garvey2025REDEFINE1]]. US-approved as GLEMWAY on 17 December 2026 [[FDA2026Glemway]].`,"frontier"],
  ["Carbohydrate-insulin model",`The hypothesis that high-glycaemic-load diets drive fat storage, which drives eating [[Ludwig2021CIM]].`,"adaptation"],
  ["Cholecystokinin (CCK)",`A gut satiety hormone; infusion made lean men stop eating sooner [[Kissileff1981]].`,"appetite"],
  ["Class I, II, III obesity",`WHO adult BMI bands: 30-34.9, 35-39.9 and 40 or more [[WHO2000TRS894,Flegal1998]].`,"measuring"],

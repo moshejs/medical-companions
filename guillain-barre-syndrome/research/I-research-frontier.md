@@ -49,6 +49,7 @@ Access notes:
 - Key limitation: the control arm received no standard care, so the trial cannot show how tanruprubart compares with IVIg or plasma exchange; external validity is limited (Established, as a design limitation) [[Freiha2026]]
 - After feedback from the FDA, the company began a real-world evidence protocol comparing trial participants with matched IGOS patients treated with IVIg or plasma exchange [[Crescioli2025,Wiegers2025]]
 - Regulatory status as reported in early 2026: FDA Fast Track and Orphan Drug designations and an EMA orphan designation for GBS, with an EU marketing application planned for January 2026. Current approval status was not confirmed by this pass [[Crescioli2026]]
+- Update (U-2026-12-25): the EMA's list of applications under evaluation, extracted 9 December 2026, includes tanruprubart for GBS in adults and children (EMEA/H/C/006782): evaluation started 22 January 2026, restarted after the list of questions 17 August 2026 [[EMATanruprubart2026]]
 - FORWARD (NCT07020819): an open-label phase 3 study giving a single 30 mg/kg dose to about 30 people aged 8–85 in the US, UK, Denmark, France and Spain, excluding anyone given IVIg or plasma exchange in the prior 90 days; recruiting, primary outcomes are pharmacokinetic [[NCT07020819]]
 
 ### frontier · Other complement agents
@@ -221,6 +222,7 @@ Access notes:
 - Can observational data replace control arms? Position A: IGOS external controls make trials feasible in a rare disease [[Wiegers2025]]. Position B: unobserved confounding likely influenced the ISID results despite propensity matching [[Wiegers2025,Verboon2020]]. Status: being tested with the imlifidase and tanruprubart programmes.
 
 ## Sources
+- [EMATanruprubart2026] European Medicines Agency. Applications for new human medicines under evaluation by the CHMP, December 2026. EMA/248998/2026; data extracted 9 December 2026; tanruprubart, EMEA/H/C/006782. https://www.ema.europa.eu/en/documents/report/applications-new-human-medicines-under-evaluation-december-2026_en.xlsx (validated: EMA)
 - [Halstead2008] Halstead SK, Zitman FM, Humphreys PD, Greenshields K, Verschuuren JJ, Jacobs BC, et al. Eculizumab prevents anti-ganglioside antibody-mediated neuropathy in a murine model. Brain. 2008;131(Pt 5):1197-208. PMID 18184663; doi:10.1093/brain/awm316. (validated: PubMed)
 - [Campbell2022] Campbell CI, McGonigal R, Barrie JA, Delaere J, Bracke L, Cunningham ME, et al. Complement inhibition prevents glial nodal membrane injury in a GM1 antibody-mediated mouse model. Brain Commun. 2022;4(6):fcac306. PMID 36523267; PMCID PMC9746686; doi:10.1093/braincomms/fcac306. (validated: PubMed)
 - [Davidson2017] Davidson AI, Halstead SK, Goodfellow JA, Chavada G, Mallik A, Overell J, et al. Inhibition of complement in Guillain-Barré syndrome: the ICA-GBS study. J Peripher Nerv Syst. 2017;22(1):4-12. PMID 27801990; doi:10.1111/jns.12194. (validated: PubMed)

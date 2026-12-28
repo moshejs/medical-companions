@@ -394,7 +394,7 @@ Corrections to the brief:
 - [Downes2015AKI] Downes KJ, Patil NR, Rao MB, Koralkar R, Harris WT, Clancy JP, et al. Risk factors for acute kidney injury during aminoglycoside therapy in patients with cystic fibrosis. Pediatr Nephrol. 2015;30(10):1879-88. PMID 25912993; PMCID PMC4576343; doi:10.1007/s00467-015-3097-3. (validated: PubMed)
 - [FDA-Pulmozyme] Genentech, Inc. PULMOZYME (dornase alfa) inhalation solution. US prescribing information. openFDA label set_id d8c78a7e-ff99-48f3-8952-643ec2ea0f86, effective 2025-12-17. (validated: openFDA)
 - [FDA-TOBI] Viatris Specialty LLC. TOBI (tobramycin inhalation solution). US prescribing information. openFDA label set_id 6a3c3871-1d3a-44d6-8be3-526b30123ef7, effective 2025-11-15. (validated: openFDA)
-- [FDA-Cayston] Gilead Sciences, Inc. CAYSTON (aztreonam for inhalation solution). US prescribing information. openFDA label set_id 67300ca3-8c53-4ce4-8e86-2c03be1f9b8a, effective 2025-12-01. (validated: openFDA)
+- [FDA-Cayston] Gilead Sciences, Inc. CAYSTON (aztreonam for inhalation solution). US prescribing information. openFDA label set_id 67300ca3-8c53-4ce4-8e86-2c03be1f9b8a, effective 2026-12-08 (version 15). (validated: openFDA)
 
 ## Provenance
 - Every PubMed-indexed source (62) was checked with a batched NCBI E-utilities esummary call on 2026-11-04. Authors, title, journal, year, volume, pages, PMID, PMCID and DOI in each line were generated from that record. Abstracts were read through Europe PMC (core records) for every paper a number was taken from.

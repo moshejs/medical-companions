@@ -97,7 +97,9 @@ const OM_HIST=[
  {y:2025.97,d:'Dec 2025',k:'appr',l:'Semaglutide tablets (Wegovy) approved',
   txt:'Wegovy tablets received their original US approval on 22 December 2025. [[FDA-DrugsAtFDA-AOM]] They are indicated for adults, not children. [[FDA-Wegovy]]'},
  {y:2026.57,d:'Jul 2026',k:'appr',l:'Orforglipron (Foundayo) label',
-  txt:'Orforglipron, a small-molecule, non-peptide oral GLP-1 receptor agonist, is FDA-approved as Foundayo; it carries the same class boxed warning as the injectable incretin medicines. [[FDA-Foundayo]]'}
+  txt:'Orforglipron, a small-molecule, non-peptide oral GLP-1 receptor agonist, is FDA-approved as Foundayo; it carries the same class boxed warning as the injectable incretin medicines. [[FDA-Foundayo]]'},
+ {y:2026.96,d:'Dec 2026',k:'appr',l:'Cagrilintide–semaglutide (Glemway) approved',
+  txt:'Glemway, a weekly injection that pairs semaglutide with the amylin analogue cagrilintide, was approved on 17 December 2026 for adults with obesity, or overweight with at least one weight-related condition. [[FDA2026Glemway]]'}
 ];
 const OM_HKIND={appr:'approved',harm:'harm found',trial:'safety trial'};
 
@@ -284,7 +286,7 @@ inits.othermeds=()=>{
   const Y0=1945,Y1=2027,yOf=t=>t<=.2?lerp(Y0,1995,t/.2):lerp(1995,Y1,(t-.2)/.8);
   function drawHist(t){
     const N=vb(hsvg,'720 470','400 500'),yr=yOf(t),n=OM_HIST.length;
-    const L=N?{dx:58,lx:76,tx:94,top:58,rh:27.5,dt:'t-xs'}:{dx:96,lx:116,tx:138,top:52,rh:25.5,dt:'t-sm'},fs=N?'10.5px':'13.5px';
+    const L=N?{dx:58,lx:76,tx:94,top:58,rh:26.5,dt:'t-xs'}:{dx:96,lx:116,tx:138,top:52,rh:25.5,dt:'t-sm'},fs=N?'10.5px':'13.5px';
     let s='',last=-1;OM_HIST.forEach((e,i)=>{if(yr>=e.y)last=i});
     s+=T(N?388:704,30,Math.min(2026,Math.floor(yr)),'t-big t-end','font-size:26px');
     const rowY=i=>L.top+i*L.rh;
