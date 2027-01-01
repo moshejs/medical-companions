@@ -1,9 +1,98 @@
 {
  "updates": [
   {
+   "note": "2027-01-01",
+   "pr": 78,
+   "merged": "2027-01-01",
+   "entries": [
+    {
+     "id": "alcohol-use-disorder-2027-01-01-frontier",
+     "pages": [
+      "alcohol-use-disorder/frontier"
+     ],
+     "title": "GLP-1 medicines: pooled trial results added",
+     "text": "Added a 2026 meta-analysis of five placebo-controlled trials of GLP-1 medicines in people with alcohol use disorder or heavy drinking. It did not establish an effect for the whole drug class; three small semaglutide trials pointed to fewer heavy drinking days, with low certainty. Only the abstract was read.",
+     "sources": {
+      "Alevizopoulos2026": "Alevizopoulos et al., 2026"
+     }
+    },
+    {
+     "id": "gout-2027-01-01-cure",
+     "pages": [
+      "gout/cure",
+      "gout/ult"
+     ],
+     "title": "Tigulixostat: first phase 3 results posted",
+     "text": "Added the placebo-controlled phase 3 trial of tigulixostat, a urate-lowering tablet in development. Urate stayed below 6 mg/dL at months 4, 5 and 6 in 39.6% to 55.4% of people on the drug, against 2.0% on placebo. The results come from the trial registry, and the larger trial against allopurinol has not reported.",
+     "sources": {
+      "NCT05586958": "EURELIA 1 trial record, ClinicalTrials.gov"
+     }
+    },
+    {
+     "id": "guillain-barre-syndrome-2027-01-01-vaccines",
+     "pages": [
+      "guillain-barre-syndrome/vaccines"
+     ],
+     "title": "COVID-19 and RSV vaccines: newer GBS figures",
+     "text": "The guide said US surveillance had found no rise in GBS after mRNA COVID-19 vaccines. It now adds that the same system found one in 2023–2024 after the Pfizer vaccine in people aged 65 and over, an estimated 4.2 extra cases per million doses. It also adds a 2026 review that pooled studies of RSV vaccines. Only the abstracts were read.",
+     "sources": {
+      "Wang2026VSD": "Wang et al., 2026",
+      "Duzguncinar2026": "Düzgünçınar, 2026"
+     }
+    },
+    {
+     "id": "multiple-sclerosis-2027-01-01-symptoms",
+     "pages": [
+      "multiple-sclerosis/symptoms"
+     ],
+     "title": "Cognitive behavioural therapy for fatigue: a larger review",
+     "text": "Added a 2026 review of 22 trials of cognitive behavioural therapy for MS fatigue. It rated the short-term benefit very uncertain and the longer-term one probably too small to matter clinically. Only the abstract was read.",
+     "sources": {
+      "Alizadeh2026": "Alizadeh et al., 2026"
+     }
+    },
+    {
+     "id": "myocardial-infarction-2027-01-01-lipids",
+     "pages": [
+      "myocardial-infarction/lipids"
+     ],
+     "title": "A PCSK9 inhibitor taken as a tablet",
+     "text": "Added enlicitide (Lipfendra), a daily tablet that blocks PCSK9, which the US FDA approved in July 2026 for lowering LDL cholesterol. LDL fell by 57.1% at week 24 in its main trial. Whether it prevents heart attacks is still being tested. The glossary had described PCSK9 inhibitors as injections only.",
+     "sources": {
+      "FDA-Lipfendra": "US label for Lipfendra",
+      "Navar2026CORALREEF": "Navar et al., 2026",
+      "NCT06008756": "CORALreef Outcomes trial record, ClinicalTrials.gov"
+     }
+    },
+    {
+     "id": "obesity-2027-01-01-sideeffects",
+     "pages": [
+      "obesity/sideeffects"
+     ],
+     "title": "Eye warning now on the Wegovy and Saxenda labels",
+     "text": "The US labels of Wegovy and Saxenda now warn of NAION, a rare cause of sudden sight loss in one eye, as the Zepbound and Foundayo labels already did. The labels say a causal link has not been established. The side-effects page and its label table now say so.",
+     "sources": {
+      "FDA-Wegovy": "US label for Wegovy",
+      "FDA-Saxenda": "US label for Saxenda"
+     }
+    },
+    {
+     "id": "sepsis-and-shock-2027-01-01-othershock",
+     "pages": [
+      "sepsis-and-shock/othershock"
+     ],
+     "title": "Cardiogenic shock stages: 2026 update",
+     "text": "The guide described only the 2019 version of the A to E stages. It now adds the 2026 expert update, which counts poor organ blood supply with a normal blood pressure as stage C and no longer ties stage D to a fixed 30 minutes.",
+     "sources": {
+      "Baran2026SCAI": "Baran et al., 2026"
+     }
+    }
+   ]
+  },
+  {
    "note": "2026-12-25",
    "pr": 70,
-   "merged": "2026-12-25",
+   "merged": "2026-12-28",
    "entries": [
     {
      "id": "adhd-2026-12-25-what",

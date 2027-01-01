@@ -13,7 +13,7 @@ const OS_TYPES={
    pt:`The weakened heart pumps less blood with each beat, so the blood pressure falls [[Standl2018]].`,
    hook:`Cardiogenic shock: cardiac index &lt;1.8 L/min/m² without support plus SBP &lt;90 mmHg [[Standl2018]].`},
   {k:'Cardiogenic · 3',t:'Organs go short: stage C',
-   txt:`Hypoperfusion separates SCAI stage B ("beginning") from C ("classic"). Stage D ("deteriorating") means the first treatments have not restored stability after at least 30 minutes, and E is "extremis" [[Baran2019SCAI]]. In 10,004 cardiac ICU patients, unadjusted hospital mortality was 3.0%, 7.1%, 12.4%, 40.4% and 67.0% from stage A to E, population figures [[Jentzer2019SCAI]].`,
+   txt:`Hypoperfusion separates SCAI stage B ("beginning") from C ("classic"). In the 2019 scheme, stage D ("deteriorating") means the first treatments have not restored stability after at least 30 minutes, and E is "extremis" [[Baran2019SCAI]]. The 2026 update defines D as hypoperfusion that worsens or does not improve despite initial support, without a fixed time [[Baran2026SCAI]]. In 10,004 cardiac ICU patients, unadjusted hospital mortality was 3.0%, 7.1%, 12.4%, 40.4% and 67.0% from stage A to E, population figures [[Jentzer2019SCAI]].`,
    pt:`When the organs start to run short of blood, doctors call it classic shock. Grading how severe it is helps the whole team act quickly [[Baran2019SCAI]].`,
    hook:`SCAI A at risk, B beginning, C classic, D deteriorating, E extremis; B to C = hypoperfusion [[Baran2019SCAI]].`},
   {k:'Cardiogenic · 4',t:'Opening the artery',

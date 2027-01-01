@@ -83,6 +83,11 @@ Access notes:
 - The Leqvio label gives 284 mg as one injection under the skin at the start, again at 3 months and then every 6 months, given by a healthcare professional [[FDA-Leqvio]].
 - The Leqvio label's indication is LDL-C reduction (adults with hypercholesterolemia, and HeFH/HoFH from age 12). It does not list a cardiovascular-event-reduction indication of its own [[FDA-Leqvio]].
 
+### lipids · Enlicitide (oral PCSK9 inhibitor)
+- Enlicitide is a macrocyclic peptide, taken as one 20 mg tablet a day, that binds PCSK9 and stops it breaking down LDL receptors. The FDA approved it in July 2026 as an adjunct to diet and exercise to reduce LDL-C in adults with hypercholesterolemia, including HeFH. The label says what LDL lowering by statins and PCSK9 antibodies has done for events; it reports no event reduction for enlicitide itself [[FDA-Lipfendra]].
+- CORALreef Lipids (2909 adults with a past major ASCVD event and LDL-C ≥55 mg/dL, or at risk of a first event with LDL-C ≥70 mg/dL; 2:1; 52 weeks): mean LDL-C change at week 24 was −57.1% (95% CI −61.8 to −52.5) with enlicitide and +3.0% (95% CI 0.9 to 5.1) with placebo; adjusted difference −55.8 percentage points (95% CI −60.9 to −50.7). Adverse event rates did not appear to differ [[Navar2026CORALREEF]].
+- CORALreef Outcomes (14,550 people) tests whether enlicitide prevents cardiovascular events. It is active, not recruiting, with primary completion listed for 2029-11-29 and no results (Early evidence: LDL only so far) [[NCT06008756]].
+
 ### lipids · Bempedoic acid
 - CLEAR Outcomes randomised 13,970 statin-intolerant patients with or at high risk of cardiovascular disease to bempedoic acid 180 mg daily or placebo. Median follow-up was 40.6 months [[Nissen2023CLEAR]].
 - Baseline LDL-C was 139.0 mg/dL. At 6 months bempedoic acid lowered it by 29.2 mg/dL more than placebo (a 21.1-percentage-point greater percent reduction) [[Nissen2023CLEAR]].
@@ -362,6 +367,9 @@ Access notes:
 - [FDA-Inspra] Viatris Specialty LLC. INSPRA (eplerenone) tablets, US prescribing information. openFDA drug label, set_id 1a52bedc-8e2c-4116-a296-a87770676b4a, effective 2025-06-23. (validated: openFDA)
 - [FDA-Coreg] Waylis Therapeutics LLC. COREG (carvedilol) tablets, US prescribing information. openFDA drug label, set_id 07c619c6-4a0c-445e-94fa-664a54f68a39, effective 2026-07-31. (validated: openFDA)
 - [Cho2026HORIZON] Cho L, Nicholls SJ, Frndak S, Wolski K, Nordestgaard BG, Manning B, et al. Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a). N Engl J Med. 2026 (online ahead of print 2026-11-07). PMID 43001734; doi:10.1056/NEJMoa2610159. Abstract read; full text not accessed. (validated: PubMed)
+- [Navar2026CORALREEF] Navar AM, Mikhailova E, Catapano AL, Banka P, Blom DJ, Cadena A, et al. A Placebo-Controlled Trial of the Oral PCSK9 Inhibitor Enlicitide. N Engl J Med. 2026;394(6):529-539. PMID 41879224; doi:10.1056/NEJMoa2511002. Trial registration NCT05952856. Abstract read; full text not accessed. (validated: PubMed, Crossref)
+- [FDA-Lipfendra] Merck Sharp & Dohme LLC. LIPFENDRA (enlicitide) tablets, US prescribing information. Application NDA220848, approved July 2026; openFDA drug label and DailyMed set_id 100ec543-fbd0-44fc-b740-db9cdff39145, effective 2026-07-15. (validated: openFDA, DailyMed)
+- [NCT06008756] CORALreef Outcomes: Enlicitide decanoate (MK-0616) cardiovascular outcomes study. ClinicalTrials.gov NCT06008756; status Active, not recruiting (primary completion 2029-11-29), enrolment 14550; no results posted. (validated: ClinicalTrials.gov)
 
 ## Provenance
 - Every journal source was confirmed with a PubMed E-utilities esummary batch (authors, title, journal, year, volume, pages, DOI, PMCID) on 2026-11-04. Abstracts were read through the Europe PMC REST API (resultType=core). Label statements come from the openFDA drug label endpoint on 2026-11-04.

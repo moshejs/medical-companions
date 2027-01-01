@@ -1306,6 +1306,16 @@
   "validated": "openFDA"
  },
  {
+  "key": "FDA-Lipfendra",
+  "text": "Merck Sharp & Dohme LLC. LIPFENDRA (enlicitide) tablets, US prescribing information. Application NDA220848, approved July 2026; openFDA drug label and DailyMed set_id 100ec543-fbd0-44fc-b740-db9cdff39145, effective 2026-07-15.",
+  "link": "",
+  "areas": [
+   "G"
+  ],
+  "unverified": false,
+  "validated": "openFDA, DailyMed"
+ },
+ {
   "key": "FDA-Lipitor",
   "text": "Viatris Specialty LLC. LIPITOR (atorvastatin calcium) tablets, US prescribing information. openFDA drug label, set_id a60cc18b-0631-4cf0-b021-9f52224ece65, effective 2024-04-15.",
   "link": "",
@@ -3287,6 +3297,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Navar2026CORALREEF",
+  "text": "Navar AM, Mikhailova E, Catapano AL, Banka P, Blom DJ, Cadena A, et al. A Placebo-Controlled Trial of the Oral PCSK9 Inhibitor Enlicitide. N Engl J Med. 2026;394(6):529-539. PMID 41879224; doi:10.1056/NEJMoa2511002. Trial registration NCT05952856. Abstract read; full text not accessed.",
+  "link": "https://doi.org/10.1056/nejmoa2511002",
+  "areas": [
+   "G"
+  ],
+  "unverified": false,
+  "validated": "PubMed, Crossref"
+ },
+ {
   "key": "Navarese2018",
   "text": "Navarese EP, Robinson JG, Kowalewski M, Kolodziejczak M, Andreotti F, Bliden K, et al. Association Between Baseline LDL-C Level and Total and Cardiovascular Mortality After LDL-C Lowering: A Systematic Review and Meta-analysis. JAMA. 2018;319(15):1566-1579. PMID 29677301; PMCID PMC5933331; doi:10.1001/jama.2018.2525.",
   "link": "https://doi.org/10.1001/jama.2018.2525",
@@ -3362,6 +3382,16 @@
   "link": "",
   "areas": [
    "F"
+  ],
+  "unverified": false,
+  "validated": "ClinicalTrials.gov"
+ },
+ {
+  "key": "NCT06008756",
+  "text": "CORALreef Outcomes: Enlicitide decanoate (MK-0616) cardiovascular outcomes study. ClinicalTrials.gov NCT06008756; status Active, not recruiting (primary completion 2029-11-29), enrolment 14550; no results posted.",
+  "link": "",
+  "areas": [
+   "G"
   ],
   "unverified": false,
   "validated": "ClinicalTrials.gov"

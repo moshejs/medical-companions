@@ -451,7 +451,7 @@ const GL_T=[
  ["Patent haemostasis",`Compression after radial access that keeps the artery open, confirmed by Barbeau's test; cut radial occlusion 75% at 30 days [[Pancholy2008]].`,"nursing"],
  ["Patient delay",`Time from symptom onset to seeking care; an AHA statement calls it "the major factor limiting delivery of definitive treatment" [[Moser2006]].`,"call"],
  ["PCI (percutaneous coronary intervention)",`Opening a coronary artery with a wire, balloon and stent through the wrist or groin [[Keeley2003,Valgimigli2015MATRIX]].`,"reperfusion"],
- ["PCSK9 inhibitor",`An injected antibody (evolocumab, alirocumab) that sharply lowers LDL-C [[Sabatine2017FOURIER,Schwartz2018ODYSSEY]].`,"lipids"],
+ ["PCSK9 inhibitor",`A drug that blocks PCSK9 and sharply lowers LDL-C: an injected antibody (evolocumab, alirocumab) [[Sabatine2017FOURIER,Schwartz2018ODYSSEY]] or a daily tablet (enlicitide) [[FDA-Lipfendra]].`,"lipids"],
  ["Pericarditis",`Inflammation of the sac around the heart: chest pain, a rub, ECG changes and effusion [[Imazio2015]]. Early post-MI pericarditis fell to 1.2% in the reperfusion era [[Lador2018]].`,"differential"],
  ["Pharmaco-invasive strategy",`Fibrinolysis followed by angiography; in STREAM, similar outcomes to primary PCI when PCI could not be done within 1 hour [[Armstrong2013STREAM]].`,"reperfusion"],
  ["Plaque rupture",`A crack in a plaque's fibrous cap that exposes the core to blood; the most common cause of coronary thrombosis [[Virmani2006,Falk2013]].`,"plaque"],
