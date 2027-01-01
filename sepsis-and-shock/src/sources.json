@@ -413,6 +413,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Baran2026SCAI",
+  "text": "Baran DA, Naidu SS, Jentzer JC, Basir MB, Bermudez CA, Billia F, et al. 2026 SCAI SHOCK Classification Expert Consensus Update: Refined Staging and Incorporation of Clinical Phenotypes and Patient Populations. J Soc Cardiovasc Angiogr Interv. 2026;5(12):105736. PMID 43245992; PMCID PMC13905000; doi:10.1016/j.jscai.2026.105736. Full text read; supplement not accessed.",
+  "link": "https://doi.org/10.1016/j.jscai.2026.105736",
+  "areas": [
+   "C"
+  ],
+  "unverified": false,
+  "validated": "PubMed"
+ },
+ {
   "key": "Barbar2018IDEAL",
   "text": "Barbar SD, Clere-Jehl R, Bourredjem A, Hernu R, Montini F, Bruyère R, et al. Timing of Renal-Replacement Therapy in Patients with Acute Kidney Injury and Sepsis. N Engl J Med. 2018;379(15):1431-1442. PMID 30304656; doi:10.1056/NEJMoa1803213.",
   "link": "https://doi.org/10.1056/nejmoa1803213",
