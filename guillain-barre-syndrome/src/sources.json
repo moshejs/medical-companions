@@ -1132,6 +1132,16 @@
   "validated": "PubMed"
  },
  {
+  "key": "Duzguncinar2026",
+  "text": "Düzgünçınar S. Guillain-Barré Syndrome After Respiratory Syncytial Virus Vaccination in Adults: A Systematic Review and Meta-Analysis of Randomised Trials and Post-Licensure Studies. Vaccines (Basel). 2026;14(12):1091. PMID 43239576; PMCID PMC13910423; doi:10.3390/vaccines14121091.",
+  "link": "https://doi.org/10.3390/vaccines14121091",
+  "areas": [
+   "B"
+  ],
+  "unverified": false,
+  "validated": "PubMed|Crossref, 2027-01-01; added by research update U-2027-01-01"
+ },
+ {
   "key": "Edlow2010",
   "text": "Edlow JA. Tick paralysis. Curr Treat Options Neurol. 2010;12(3):167-77. PMID 20842579; doi:10.1007/s11940-010-0068-7.",
   "link": "https://doi.org/10.1007/s11940-010-0068-7",
@@ -5248,6 +5258,16 @@
   ],
   "unverified": false,
   "validated": "PubMed"
+ },
+ {
+  "key": "Wang2026VSD",
+  "text": "Wang L, Cocoros NM, Weintraub ES, Kieke BA, Kenigsberg T, Walton K, et al. Active safety surveillance of the 2023-2024 COVID-19 vaccine formulations in the Vaccine Safety Datalink. Vaccine. 2026;99:129504 (online ahead of print 27 Dec 2026). PMID 43243668; doi:10.1016/j.vaccine.2026.129504.",
+  "link": "https://doi.org/10.1016/j.vaccine.2026.129504",
+  "areas": [
+   "B"
+  ],
+  "unverified": false,
+  "validated": "PubMed|Crossref, 2027-01-01; added by research update U-2027-01-01"
  },
  {
   "key": "Watrin2016",
