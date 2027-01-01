@@ -1,0 +1,3 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q Calls out and pushes away at bath time, late in the afternoo
+Q Ana lives with dementia. Her son describes what supporting h

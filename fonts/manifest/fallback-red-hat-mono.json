@@ -1,0 +1,14 @@
+{
+ "family": "Red Hat Mono",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "99.98%",
+  "ascent": "101.82%",
+  "descent": "30.50%",
+  "gap": "0.00%"
+ }
+}

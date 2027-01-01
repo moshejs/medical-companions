@@ -1,0 +1,12 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q Vomiting blood, black or tarry stools, new confusion or drow
+P src/js/53-nursing.js 2
+P src/js/62-review.js 1
+P src/sections/22-masld.html 1
+P src/sections/23-hepatitis.html 1
+P src/sections/42-ascites.html 4
+P src/sections/51-transplant.html 1
+P src/sections/52-nutrition.html 2
+P src/sections/54-living.html 1
+P src/sections/55-frontier.html 1
+P src/sections/62-review.html 1

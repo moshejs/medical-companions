@@ -1,0 +1,14 @@
+{
+ "family": "Sometype Mono",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "96.65%",
+  "ascent": "95.71%",
+  "descent": "28.45%",
+  "gap": "0.00%"
+ }
+}

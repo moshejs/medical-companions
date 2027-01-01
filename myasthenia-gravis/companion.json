@@ -1,0 +1,26 @@
+{
+  "order": 3,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "Myasthenia Gravis Companion",
+    "he": "מלווה מיאסטניה גרביס"
+  },
+  "published": "2026-10-20",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "mg",
+    "condition": "Myasthenia gravis",
+    "order": 2001,
+    "light": "--mg:#1d5f8a; --mg-soft:#dbe8f2; --mg-ab:#b02a55;",
+    "dark": "--mg:#6db3e3; --mg-soft:#192c3b; --mg-ab:#ff7aa0;"
+  }
+}

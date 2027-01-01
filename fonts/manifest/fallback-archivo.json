@@ -1,0 +1,14 @@
+{
+ "family": "Archivo",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "102.51%",
+  "ascent": "85.65%",
+  "descent": "20.48%",
+  "gap": "0.00%"
+ }
+}

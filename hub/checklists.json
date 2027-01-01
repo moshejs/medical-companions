@@ -1,0 +1,621 @@
+{
+ "checked": "2026-12-21",
+ "groups": [
+  {
+   "id": "mind",
+   "title": "Mental health and development",
+   "tools": [
+    {
+     "page": "adhd/criteria",
+     "name": "ADHD criteria checklist",
+     "does": "Tick the 18 symptoms and the other requirements to see how the count, age of onset and settings fit together.",
+     "year": "DSM-5-TR, 2022",
+     "sources": {
+      "APA2022DSM": "American Psychiatric Association, 2022"
+     }
+    },
+    {
+     "page": "autism/criteria",
+     "name": "Autism criteria walk-through",
+     "does": "Switch criteria on and off, set support levels, then see how ICD-11 describes the same diagnosis.",
+     "year": "DSM-5-TR, 2022, with ICD-11",
+     "sources": {
+      "APA2022": "American Psychiatric Association, 2022"
+     }
+    },
+    {
+     "page": "bipolar-disorder/criteria",
+     "name": "Mania, hypomania and depression criteria counter",
+     "does": "Tick symptoms, duration and severity to see which episode definition they fit.",
+     "year": "DSM-5-TR, 2022",
+     "sources": {
+      "APA2022": "American Psychiatric Association, 2022"
+     }
+    },
+    {
+     "page": "borderline-personality-disorder/criteria",
+     "name": "Borderline personality disorder: 5-of-9 counter",
+     "does": "Count the nine criteria against the threshold of five, with the general requirements alongside.",
+     "year": "DSM-5-TR, 2022",
+     "sources": {
+      "APA2022": "American Psychiatric Association, 2022"
+     }
+    },
+    {
+     "page": "alcohol-use-disorder/criteria",
+     "name": "Alcohol use disorder criteria and severity",
+     "does": "Count the 11 criteria to see how mild, moderate, severe and remission are defined.",
+     "year": "DSM-5-TR, 2022",
+     "sources": {
+      "APA2022": "American Psychiatric Association, 2022"
+     }
+    },
+    {
+     "page": "alcohol-use-disorder/screening",
+     "name": "AUDIT and AUDIT-C",
+     "does": "Score a teaching copy of the 10-item screen, from 0 to 40, and see the published zones.",
+     "year": "1993; AUDIT-C, 1998",
+     "sources": {
+      "Saunders1993AUDIT": "Saunders and colleagues, 1993",
+      "Bush1998AUDITC": "Bush and colleagues, 1998"
+     }
+    },
+    {
+     "page": "alcohol-use-disorder/ciwa",
+     "name": "CIWA-Ar alcohol withdrawal scale",
+     "does": "Add up the ten items, from 0 to 67, against published severity bands.",
+     "year": "1989; bands, 2020",
+     "sources": {
+      "Sullivan1989CIWA": "Sullivan and colleagues, 1989",
+      "ASAM2020Withdrawal": "American Society of Addiction Medicine, 2020"
+     }
+    },
+    {
+     "page": "alcohol-use-disorder/wernicke",
+     "name": "Caine criteria for Wernicke encephalopathy",
+     "does": "Tick four signs to compare the 2-of-4 rule with the classic triad.",
+     "year": "1997",
+     "sources": {
+      "Caine1997": "Caine and colleagues, 1997"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nerves",
+   "title": "Brain, nerves and muscle",
+   "tools": [
+    {
+     "page": "multiple-sclerosis/dx",
+     "name": "McDonald criteria for multiple sclerosis",
+     "does": "Place lesions, add spinal fluid and eye test results, and compare the 2017 and 2024 verdicts.",
+     "year": "2017 and 2024",
+     "sources": {
+      "Thompson2018": "Thompson and colleagues, 2018",
+      "Montalban2025": "Montalban and colleagues, 2025"
+     }
+    },
+    {
+     "page": "multiple-sclerosis/edss",
+     "name": "EDSS disability scale",
+     "does": "See which step of the 0 to 10 scale walking distance and other findings point to. Simplified.",
+     "year": "1983",
+     "sources": {
+      "Kurtzke1983": "Kurtzke, 1983"
+     }
+    },
+    {
+     "page": "parkinsons-disease/dx",
+     "name": "MDS criteria for Parkinson's disease",
+     "does": "Tick supportive features, red flags and exclusions to see how the steps combine.",
+     "year": "2015",
+     "sources": {
+      "Postuma2015": "Postuma and colleagues, 2015"
+     }
+    },
+    {
+     "page": "parkinsons-disease/prodrome",
+     "name": "MDS prodromal Parkinson's calculator",
+     "does": "Combine a starting probability set by age with the likelihood ratio of each marker.",
+     "year": "2015, updated 2019",
+     "sources": {
+      "Berg2015": "Berg and colleagues, 2015",
+      "Heinzel2019": "Heinzel and colleagues, 2019"
+     },
+     "note": "Written for research studies only."
+    },
+    {
+     "page": "als/dx",
+     "name": "ALS criteria: Gold Coast, El Escorial and Awaji",
+     "does": "Enter findings by body region to see how three rule sets classify the same case.",
+     "year": "2000, 2008 and 2020",
+     "sources": {
+      "Brooks2000": "Brooks and colleagues, 2000",
+      "deCarvalho2008": "de Carvalho and colleagues, 2008",
+      "Shefner2020": "Shefner and colleagues, 2020"
+     }
+    },
+    {
+     "page": "als/course",
+     "name": "ALSFRS-R score and progression rate",
+     "does": "Score 12 everyday abilities, from 48 down to 0, and work out the points lost per month.",
+     "year": "1999",
+     "sources": {
+      "Cedarbaum1999": "Cedarbaum and colleagues, 1999"
+     }
+    },
+    {
+     "page": "als/breathing",
+     "name": "Breathing support triggers in ALS",
+     "does": "Enter breathing tests and symptoms to see which guidelines' published triggers for discussing a ventilator they meet.",
+     "year": "2009, 2016 and 2020",
+     "sources": {
+      "Miller2009AAN": "Miller and colleagues, 2009",
+      "NICE2016": "National Institute for Health and Care Excellence, 2016",
+      "Shoesmith2020": "Shoesmith and colleagues, 2020"
+     },
+     "note": "The tool compares six documents. The three linked here are the main national guidelines; the page cites the rest."
+    },
+    {
+     "page": "myasthenia-gravis/classes",
+     "name": "MG-ADL score",
+     "does": "Score eight daily activities, from 0 to 24, beside the MGFA classes I to V.",
+     "year": "1999; MGFA classes, 2000",
+     "sources": {
+      "Wolfe1999": "Wolfe and colleagues, 1999",
+      "Jaretzki2000": "Jaretzki and colleagues, 2000"
+     }
+    },
+    {
+     "page": "guillain-barre-syndrome/criteria",
+     "name": "Brighton levels of certainty for Guillain-Barré syndrome",
+     "does": "Choose the findings to see which level of diagnostic certainty they reach.",
+     "year": "2011",
+     "sources": {
+      "Sejvar2011Brighton": "Sejvar and colleagues, 2011"
+     }
+    },
+    {
+     "page": "guillain-barre-syndrome/breathing",
+     "name": "EGRIS and mEGRIS",
+     "does": "Add up the items in two published scores for the risk of needing a ventilator.",
+     "year": "2010 and 2022",
+     "sources": {
+      "Walgaard2010": "Walgaard and colleagues, 2010",
+      "Doets2022": "Doets and colleagues, 2022"
+     }
+    },
+    {
+     "page": "guillain-barre-syndrome/prognosis",
+     "name": "EGOS and mEGOS",
+     "does": "Add up the items in two published scores for walking again after Guillain-Barré syndrome.",
+     "year": "2007 and 2011",
+     "sources": {
+      "vanKoningsveld2007": "van Koningsveld and colleagues, 2007",
+      "Walgaard2011": "Walgaard and colleagues, 2011"
+     }
+    },
+    {
+     "page": "stroke/nihss",
+     "name": "NIH Stroke Scale",
+     "does": "Score every item, from 0 to 42, with teaching notes and what the scale misses.",
+     "year": "1989",
+     "sources": {
+      "Brott1989": "Brott and colleagues, 1989"
+     }
+    },
+    {
+     "page": "stroke/imaging",
+     "name": "ASPECTS",
+     "does": "Mark the brain regions with early changes and take points off a starting score of 10.",
+     "year": "2000",
+     "sources": {
+      "Barber2000": "Barber and colleagues, 2000"
+     }
+    },
+    {
+     "page": "stroke/tia",
+     "name": "ABCD2 score after a TIA",
+     "does": "Add up five items, from 0 to 7, and see where the score fails.",
+     "year": "2007",
+     "sources": {
+      "Johnston2007": "Johnston and colleagues, 2007"
+     },
+     "note": "NICE guideline NG128 says not to use it to judge risk or urgency.",
+     "note_source": "NICE-NG128",
+     "note_link": "NICE guideline NG128"
+    },
+    {
+     "page": "stroke/ich",
+     "name": "ICH score",
+     "does": "Add up five items for a bleed in the brain and see outcomes in the 2001 study group.",
+     "year": "2001",
+     "sources": {
+      "Hemphill2001": "Hemphill and colleagues, 2001"
+     }
+    },
+    {
+     "page": "stroke/af",
+     "name": "CHA2DS2-VASc and CHA2DS2-VA",
+     "does": "Add up the stroke-risk points in atrial fibrillation, with and without the point for sex.",
+     "year": "2010; CHA2DS2-VA, 2024",
+     "sources": {
+      "Lip2010": "Lip and colleagues, 2010",
+      "VanGelder2024": "Van Gelder and colleagues, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "title": "Heart, lungs and critical illness",
+   "tools": [
+    {
+     "page": "myocardial-infarction/scores",
+     "name": "HEART and TIMI scores",
+     "does": "Score chest pain item by item and see event rates by band.",
+     "year": "2008 and 2000",
+     "sources": {
+      "Six2008HEART": "Six and colleagues, 2008",
+      "Antman2000": "Antman and colleagues, 2000"
+     }
+    },
+    {
+     "page": "myocardial-infarction/ecg",
+     "name": "ST-elevation thresholds",
+     "does": "Set the lead, age and sex to see which published threshold applies.",
+     "year": "2018",
+     "sources": {
+      "Thygesen2018UDMI4": "Thygesen and colleagues, 2018"
+     },
+     "note": "The tool uses the Fourth Universal Definition. A Fifth was published in 2026.",
+     "note_source": "Mills2026UDMI5",
+     "note_link": "Mills and colleagues, 2026"
+    },
+    {
+     "page": "copd/spirometry",
+     "name": "FEV1/FVC ratio and GOLD grade",
+     "does": "Work out the ratio and see grades 1 to 4 from the percent predicted.",
+     "year": "GOLD 2023",
+     "sources": {
+      "Agusti2023": "Agustí and colleagues, 2023"
+     }
+    },
+    {
+     "page": "copd/assessment",
+     "name": "GOLD ABE group and BODE index",
+     "does": "Combine breathlessness, CAT total and flare-ups into a group, then try the 10-point BODE index.",
+     "year": "GOLD 2023; BODE, 2004",
+     "sources": {
+      "Agusti2023": "Agustí and colleagues, 2023",
+      "Celli2004": "Celli and colleagues, 2004"
+     },
+     "note": "The tool uses the 2023 rules. In the GOLD 2027 report, one moderate flare-up in the past year is enough for group E.",
+     "note_source": "GOLD2027",
+     "note_link": "GOLD 2027 report"
+    },
+    {
+     "page": "copd/flareups",
+     "name": "Rome severity grades for a COPD flare-up",
+     "does": "Enter breathing rate, oxygen level and blood results to see mild, moderate or severe.",
+     "year": "2021",
+     "sources": {
+      "Celli2022": "Celli and colleagues, 2021"
+     }
+    },
+    {
+     "page": "copd/hospital",
+     "name": "DECAF score",
+     "does": "Add up five findings on admission and see hospital deaths by score in the validation group.",
+     "year": "2012",
+     "sources": {
+      "Steer2012": "Steer and colleagues, 2012"
+     }
+    },
+    {
+     "page": "copd/oxygen",
+     "name": "Home oxygen thresholds in COPD",
+     "does": "Move an oxygen level to see which published eligibility band it falls in.",
+     "year": "2020",
+     "sources": {
+      "Jacobs2020": "Jacobs and colleagues, 2020"
+     }
+    },
+    {
+     "page": "cystic-fibrosis/transplant",
+     "name": "Lung transplant referral thresholds in cystic fibrosis",
+     "does": "Set lung function and other findings to see which published referral statements they match.",
+     "year": "2019",
+     "sources": {
+      "Ramos2019Referral": "Ramos and colleagues, 2019"
+     }
+    },
+    {
+     "page": "cystic-fibrosis/sweattest",
+     "name": "Sweat chloride bands",
+     "does": "Slide a value to see its band under the current and the older cut-offs.",
+     "year": "2017",
+     "sources": {
+      "Farrell2017Dx": "Farrell and colleagues, 2017"
+     }
+    },
+    {
+     "page": "sepsis-and-shock/recognise",
+     "name": "NEWS2 early warning score",
+     "does": "Enter bedside observations to see the points for each.",
+     "year": "2017",
+     "sources": {
+      "RCP2017NEWS2": "Royal College of Physicians, 2017"
+     }
+    },
+    {
+     "page": "sepsis-and-shock/definitions",
+     "name": "qSOFA and SOFA",
+     "does": "Score three bedside signs, then six organ systems, as Sepsis-3 uses them.",
+     "year": "SOFA, 1996; Sepsis-3, 2016",
+     "sources": {
+      "Vincent1996SOFA": "Vincent and colleagues, 1996",
+      "Singer2016Sepsis3": "Singer and colleagues, 2016"
+     },
+     "note": "For patients in hospital, the 2026 Surviving Sepsis Campaign guideline recommends NEWS, NEWS2, MEWS or SIRS over qSOFA as a single screening tool.",
+     "note_source": "Prescott2026SSC",
+     "note_link": "Prescott and colleagues, 2026"
+    },
+    {
+     "page": "sepsis-and-shock/children",
+     "name": "Phoenix Sepsis Score for children",
+     "does": "Score four organ systems against the threshold of 2 points.",
+     "year": "2024",
+     "sources": {
+      "Schlapbach2024Phoenix": "Schlapbach and colleagues, 2024"
+     }
+    },
+    {
+     "page": "sepsis-and-shock/endothelium",
+     "name": "Overt DIC and SIC scores",
+     "does": "Enter clotting results to see how the two scores are built.",
+     "year": "2001 and 2019",
+     "sources": {
+      "Taylor2001DIC": "Taylor and colleagues, 2001",
+      "Iba2019SIC": "Iba and colleagues, 2019"
+     }
+    },
+    {
+     "page": "sepsis-and-shock/shock",
+     "name": "Shock index",
+     "does": "Work it out from heart rate and blood pressure, with the mean arterial pressure.",
+     "year": "1967",
+     "sources": {
+      "Allgower1967": "Allgöwer and Burri, 1967"
+     }
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "title": "Joints and inherited conditions",
+   "tools": [
+    {
+     "page": "ehlers-danlos-syndromes/beighton",
+     "name": "Beighton score",
+     "does": "Score nine points of joint flexibility against the age-adjusted cut-offs, with the five-part questionnaire.",
+     "year": "1973; cut-offs, 2017",
+     "sources": {
+      "Beighton1973": "Beighton and colleagues, 1973",
+      "Malfait2017": "Malfait and colleagues, 2017"
+     }
+    },
+    {
+     "page": "ehlers-danlos-syndromes/criteria",
+     "name": "Hypermobile EDS (hEDS) checklist",
+     "does": "Work through the three criteria on fictional cases or in free mode.",
+     "year": "2017",
+     "sources": {
+      "Malfait2017": "Malfait and colleagues, 2017"
+     },
+     "note": "These are still the criteria in print, and how hEDS is classified is under review.",
+     "note_page": "ehlers-danlos-syndromes/hedsreview",
+     "note_link": "Where the review stands"
+    },
+    {
+     "page": "ehlers-danlos-syndromes/autonomic",
+     "name": "POTS stand test",
+     "does": "Enter lying and standing readings to compare them with the published definitions.",
+     "year": "2015 and 2021",
+     "sources": {
+      "Sheldon2015": "Sheldon and colleagues, 2015",
+      "Vernino2021": "Vernino and colleagues, 2021"
+     }
+    },
+    {
+     "page": "gout/dx",
+     "name": "Gout classification score",
+     "does": "Add up joints, features, urate and imaging against the threshold of 8 points.",
+     "year": "ACR/EULAR 2015",
+     "sources": {
+      "Neogi2015": "Neogi and colleagues, 2015"
+     }
+    },
+    {
+     "page": "fmf/dx",
+     "name": "Familial Mediterranean fever criteria",
+     "does": "Tick features for the Eurofever/PRINTO set, then compare the older sets.",
+     "year": "2019, 1997 and 2009",
+     "sources": {
+      "Gattorno2019": "Gattorno and colleagues, 2019",
+      "Livneh1997": "Livneh and colleagues, 1997",
+      "Yalcinkaya2009": "Yalçınkaya and colleagues, 2009"
+     }
+    }
+   ]
+  },
+  {
+   "id": "liver",
+   "title": "Liver, bowel and weight",
+   "tools": [
+    {
+     "page": "cirrhosis/noninvasive",
+     "name": "FIB-4 score",
+     "does": "Work it out from age, two liver enzymes and platelets, with published cut-offs.",
+     "year": "2006",
+     "sources": {
+      "Sterling2006FIB4": "Sterling and colleagues, 2006"
+     }
+    },
+    {
+     "page": "cirrhosis/scores",
+     "name": "MELD, MELD-Na and MELD 3.0",
+     "does": "Enter blood results to compare three versions of the formula.",
+     "year": "2001, 2008 and 2021",
+     "sources": {
+      "Kamath2001MELD": "Kamath and colleagues, 2001",
+      "Kim2008MELDNa": "Kim and colleagues, 2008",
+      "Kim2021MELD3": "Kim and colleagues, 2021"
+     }
+    },
+    {
+     "page": "cirrhosis/ascites",
+     "name": "Kidney injury stages in cirrhosis",
+     "does": "Enter two creatinine values to see how the published stages are built.",
+     "year": "2018",
+     "sources": {
+      "EASL2018Decomp": "European Association for the Study of the Liver, 2018"
+     }
+    },
+    {
+     "page": "cirrhosis/encephalopathy",
+     "name": "Animal naming test",
+     "does": "Count the animals named in one minute. The tool uses the raw count, without the published adjustment for age and education.",
+     "year": "2017",
+     "sources": {
+      "Campagna2017ANT": "Campagna and colleagues, 2017"
+     }
+    },
+    {
+     "page": "cirrhosis/nutrition",
+     "name": "Liver Frailty Index bands",
+     "does": "Move a slider to see where a value falls: robust, prefrail or frail.",
+     "year": "2017; bands, 2021",
+     "sources": {
+      "Lai2017LFI": "Lai and colleagues, 2017",
+      "Lai2021AASLD": "Lai and colleagues, 2021"
+     }
+    },
+    {
+     "page": "cirrhosis/portal",
+     "name": "Baveno VII endoscopy rule",
+     "does": "Set liver stiffness and platelets to see which side of the rule they fall on.",
+     "year": "2022",
+     "sources": {
+      "deFranchis2022BavenoVII": "de Franchis and colleagues, 2022"
+     }
+    },
+    {
+     "page": "cirrhosis/hcc",
+     "name": "Milan criteria for transplant in liver cancer",
+     "does": "Set the number and size of tumours to see how the limits work.",
+     "year": "1996",
+     "sources": {
+      "Mazzaferro1996Milan": "Mazzaferro and colleagues, 1996"
+     }
+    },
+    {
+     "page": "alcohol-use-disorder/liver",
+     "name": "Maddrey and Lille scores",
+     "does": "Work through the published formulas for severe alcohol-associated hepatitis.",
+     "year": "1989 and 2007",
+     "sources": {
+      "Carithers1989": "Carithers and colleagues, 1989",
+      "Louvet2007Lille": "Louvet and colleagues, 2007"
+     }
+    },
+    {
+     "page": "colorectal-cancer/risk",
+     "name": "Family history and colorectal cancer risk",
+     "does": "Pick a family pattern to see average risks from pooled studies.",
+     "year": "2006 and 2019",
+     "sources": {
+      "Butterworth2006": "Butterworth and colleagues, 2006",
+      "Roos2019": "Roos and colleagues, 2019"
+     }
+    },
+    {
+     "page": "colorectal-cancer/staging",
+     "name": "TNM stage for colorectal cancer",
+     "does": "Combine T, N and M to look up the stage group.",
+     "year": "AJCC 8th edition, 2017",
+     "sources": {
+      "Amin2017AJCC": "Amin and colleagues, 2017"
+     },
+     "note": "AJCC has since revised its colon cancer staging. The tool uses the 8th edition.",
+     "note_source": "Song2026",
+     "note_link": "Song and colleagues, 2026"
+    },
+    {
+     "page": "colorectal-cancer/schedule",
+     "name": "Colorectal screening ages and intervals",
+     "does": "Pick a risk group, a test and the last colonoscopy result to line up what guidelines say.",
+     "year": "2020 and 2021",
+     "sources": {
+      "Gupta2020": "Gupta and colleagues, 2020",
+      "USPSTF2021": "Davidson and colleagues, 2021"
+     }
+    },
+    {
+     "page": "colorectal-cancer/living",
+     "name": "LARS bowel function score",
+     "does": "Score five items after rectal surgery, from 0 to 42.",
+     "year": "2012",
+     "sources": {
+      "Emmertsen2012": "Emmertsen and Laurberg, 2012"
+     }
+    },
+    {
+     "page": "obesity/measuring",
+     "name": "BMI and waist-to-height ratio",
+     "does": "Work out both and see the WHO classes and the lower action points for Asian populations.",
+     "year": "2000 and 2004",
+     "sources": {
+      "WHO2000TRS894": "World Health Organization, 2000",
+      "WHO2004Asian": "WHO Expert Consultation, 2004"
+     }
+    },
+    {
+     "page": "obesity/assessment",
+     "name": "Obesity staging and clinical obesity criteria",
+     "does": "Try the Edmonton staging system, the Lancet Commission criteria and STOP-Bang.",
+     "year": "2009, 2025 and 2008",
+     "sources": {
+      "Sharma2009EOSS": "Sharma and Kushner, 2009",
+      "Rubino2025Commission": "Rubino and colleagues, 2025",
+      "Chung2008STOP": "Chung and colleagues, 2008"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tb",
+   "title": "Tuberculosis",
+   "tools": [
+    {
+     "page": "tuberculosis/tests",
+     "name": "Skin test: the 5, 10 and 15 mm rule",
+     "does": "Set the size of the reaction and the risk group to see which cut-off applies.",
+     "year": "2017",
+     "sources": {
+      "Lewinsohn2017": "Lewinsohn and colleagues, 2017"
+     }
+    },
+    {
+     "page": "tuberculosis/resistance",
+     "name": "Drug-resistance categories",
+     "does": "Tick what a strain resists to see the name WHO gives it.",
+     "year": "2021",
+     "sources": {
+      "Viney2021": "Viney and colleagues, 2021"
+     }
+    }
+   ]
+  }
+ ]
+}

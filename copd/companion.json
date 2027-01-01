@@ -1,0 +1,38 @@
+{
+  "order": 23,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "COPD Companion"
+  },
+  "published": "2026-12-04",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "copd",
+    "condition": "Chronic obstructive pulmonary disease",
+    "light": "--copd:#2f4a5e; --copd-soft:#e1e9ef; --copd-lobe:#f3f5f6; --copd-dot:#a3541b;",
+    "dark": "--copd:#9cc0db; --copd-soft:#1d2f3d; --copd-lobe:#11161b; --copd-dot:#f0a669;"
+  },
+  "footer_links": {
+    "tuberculosis": {
+      "en": "on chronic obstructive pulmonary disease, which past tuberculosis can raise the risk of"
+    },
+    "myocardial-infarction": {
+      "en": "on a lung disease that often comes with heart disease and shares its main cause, smoking"
+    },
+    "cirrhosis": {
+      "en": "whose alpha-1 antitrypsin deficiency module covers the inherited condition that can damage both the lungs and the liver"
+    },
+    "cystic-fibrosis": {
+      "en": "on another lifelong airway disease, with its own spirometry and inhaler modules"
+    }
+  }
+}

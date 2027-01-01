@@ -1,0 +1,14 @@
+{
+ "family": "Rubik",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "102.94%",
+  "ascent": "90.83%",
+  "descent": "24.29%",
+  "gap": "0.00%"
+ }
+}

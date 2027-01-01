@@ -1,0 +1,14 @@
+{
+ "family": "Bricolage Grotesque",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "101.48%",
+  "ascent": "91.64%",
+  "descent": "26.61%",
+  "gap": "0.00%"
+ }
+}

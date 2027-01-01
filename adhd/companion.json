@@ -1,0 +1,24 @@
+{
+  "order": 12,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "ADHD Companion"
+  },
+  "published": "2026-11-01",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "adhd",
+    "condition": "Attention deficit hyperactivity disorder",
+    "light": "--adhd:#c2185b; --adhd-soft:#fbdce8; --adhd-line:#ffe4ee; --adhd-dot:#56cbc9;",
+    "dark": "--adhd:#ff80ab; --adhd-soft:#4a1428; --adhd-line:#1a0f14; --adhd-dot:#0f6e6c;"
+  }
+}

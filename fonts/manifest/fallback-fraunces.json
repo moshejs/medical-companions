@@ -1,0 +1,14 @@
+{
+ "family": "Fraunces",
+ "fallback": {
+  "local": [
+   "Times New Roman",
+   "Liberation Serif",
+   "Tinos"
+  ],
+  "size": "128.60%",
+  "ascent": "76.05%",
+  "descent": "19.83%",
+  "gap": "0.00%"
+ }
+}

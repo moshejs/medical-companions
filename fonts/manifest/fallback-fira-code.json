@@ -1,0 +1,14 @@
+{
+ "family": "Fira Code",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "99.98%",
+  "ascent": "99.02%",
+  "descent": "32.21%",
+  "gap": "0.00%"
+ }
+}

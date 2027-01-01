@@ -1,0 +1,14 @@
+{
+ "family": "Karla",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "103.91%",
+  "ascent": "88.25%",
+  "descent": "24.25%",
+  "gap": "0.00%"
+ }
+}

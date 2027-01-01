@@ -1,0 +1,14 @@
+{
+ "family": "IBM Plex Mono",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "99.98%",
+  "ascent": "102.52%",
+  "descent": "27.50%",
+  "gap": "0.00%"
+ }
+}

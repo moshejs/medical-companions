@@ -1,0 +1,14 @@
+{
+ "family": "Figtree",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "100.30%",
+  "ascent": "94.71%",
+  "descent": "24.92%",
+  "gap": "0.00%"
+ }
+}

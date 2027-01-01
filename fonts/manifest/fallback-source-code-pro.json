@@ -1,0 +1,14 @@
+{
+ "family": "Source Code Pro",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "99.98%",
+  "ascent": "98.42%",
+  "descent": "27.30%",
+  "gap": "0.00%"
+ }
+}

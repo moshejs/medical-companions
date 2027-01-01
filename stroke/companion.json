@@ -1,0 +1,24 @@
+{
+  "order": 20,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "Stroke Companion"
+  },
+  "published": "2026-11-08",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "str",
+    "condition": "Stroke",
+    "light": "--str:#1d3f5e; --str-soft:#dde8f1; --str-lobe:#f5f3ef; --str-dot:#d9622b;",
+    "dark": "--str:#9fc3e6; --str-soft:#172a3b; --str-lobe:#10161c; --str-dot:#ee8a55;"
+  }
+}

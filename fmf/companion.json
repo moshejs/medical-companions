@@ -1,0 +1,35 @@
+{
+  "order": 2,
+  "langs": [
+    "en",
+    "he"
+  ],
+  "name": {
+    "en": "FMF Companion",
+    "he": "מלווה FMF"
+  },
+  "old": "https://moshejs.github.io/fmf-companion",
+  "published": "2026-10-16",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    },
+    "he": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "indexed_without_review": [
+    "he"
+  ],
+  "hub": {
+    "shelf": "joints",
+    "class": "fmf",
+    "condition": "Familial Mediterranean Fever",
+    "light": "--fmf:#0d6e78; --fmf-soft:#d5edef; --terra:#c4562f;",
+    "dark": "--fmf:#5cc4cf; --fmf-soft:#163135; --terra:#ffb08a;"
+  }
+}

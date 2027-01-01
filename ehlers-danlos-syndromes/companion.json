@@ -1,0 +1,25 @@
+{
+  "order": 9,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "EDS Companion",
+    "he": "מלווה תסמונות אהלרס-דנלוס"
+  },
+  "published": "2026-10-29",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "eds",
+    "condition": "Ehlers-Danlos syndromes",
+    "light": "--eds:#1d1d1d; --eds-soft:#e4e4e1; --zebra:#ffffff; --jade:#00b386;",
+    "dark": "--eds:#e6e6e2; --eds-soft:#2c2d2d; --zebra:#171818; --jade:#3ce0aa;"
+  }
+}

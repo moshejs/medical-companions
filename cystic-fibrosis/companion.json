@@ -1,0 +1,24 @@
+{
+  "order": 19,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "CF Companion"
+  },
+  "published": "2026-11-04",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "cf",
+    "condition": "Cystic fibrosis",
+    "light": "--cf:#5b2760; --cf-soft:#f2e4f1; --cf-lobe:#f6f4f2; --cf-pot:#2fb3a8;",
+    "dark": "--cf:#e3a8e6; --cf-soft:#3a1e3e; --cf-lobe:#161218; --cf-pot:#8fe6dc;"
+  }
+}

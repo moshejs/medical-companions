@@ -1,0 +1,8 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q Social devaluation and denigration of individuals because of
+Q If eating or weight causes you distress, or you restrict, bi
+P src/js/42-pregnancy.js 1
+P src/js/52-review.js 3
+P src/sections/37-aftersurgery.html 1
+P src/sections/42-pregnancy.html 1
+P src/sections/52-review.html 2

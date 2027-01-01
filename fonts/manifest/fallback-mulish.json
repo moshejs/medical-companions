@@ -1,0 +1,14 @@
+{
+ "family": "Mulish",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "101.48%",
+  "ascent": "99.04%",
+  "descent": "24.64%",
+  "gap": "0.00%"
+ }
+}

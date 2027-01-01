@@ -1,0 +1,14 @@
+{
+ "family": "Gelasio",
+ "fallback": {
+  "local": [
+   "Times New Roman",
+   "Liberation Serif",
+   "Tinos"
+  ],
+  "size": "128.40%",
+  "ascent": "72.25%",
+  "descent": "26.62%",
+  "gap": "0.00%"
+ }
+}

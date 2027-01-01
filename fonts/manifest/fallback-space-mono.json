@@ -1,0 +1,14 @@
+{
+ "family": "Space Mono",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "101.98%",
+  "ascent": "109.82%",
+  "descent": "35.40%",
+  "gap": "0.00%"
+ }
+}

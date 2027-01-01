@@ -1,0 +1,7 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q If one tablet doesn\'t work I\'ll wait an hour before the ne
+Q If you think you or someone else is having a heart attack, c
+P src/js/14-risk.js 1
+P src/js/62-review.js 1
+P src/sections/53-nursing.html 1
+P src/sections/62-review.html 1

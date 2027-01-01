@@ -1,0 +1,25 @@
+{
+  "order": 6,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "Parkinson's Companion",
+    "he": "מלווה פרקינסון"
+  },
+  "published": "2026-10-20",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "pd",
+    "condition": "Parkinson's disease",
+    "light": "--pd:#2f4f8a; --pd-soft:#dfe6f4; --tulip:#c0392b;",
+    "dark": "--pd:#8fb0f0; --pd-soft:#212a42; --tulip:#ff8a7a;"
+  }
+}

@@ -1,0 +1,5 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q Which tablet is for the pain, and which one is for the cryst
+Q What do you think it means if you get a flare in the first f
+Q When was your urate last checked: during a flare, or between
+P src/sections/32-t2t.html 1

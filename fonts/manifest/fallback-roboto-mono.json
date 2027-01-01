@@ -1,0 +1,14 @@
+{
+ "family": "Roboto Mono",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "100.00%",
+  "ascent": "104.79%",
+  "descent": "27.10%",
+  "gap": "0.00%"
+ }
+}

@@ -1,0 +1,24 @@
+{
+  "order": 11,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "BPD Companion"
+  },
+  "published": "2026-10-31",
+  "reviewers": {
+    "en": {
+      "name": "",
+      "credentials": "",
+      "date": ""
+    }
+  },
+  "hub": {
+    "shelf": "brain",
+    "class": "bpd",
+    "condition": "Borderline personality disorder",
+    "light": "--bpd:#6e4f93; --bpd-soft:#ece3f6; --bpd-line:#f2e9ff; --bpd-dot:#16806e;",
+    "dark": "--bpd:#c4a6ef; --bpd-soft:#34264a; --bpd-line:#1d1724; --bpd-dot:#5fd3b8;"
+  }
+}

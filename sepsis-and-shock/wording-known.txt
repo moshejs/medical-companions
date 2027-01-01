@@ -1,0 +1,14 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q What problems are common after sepsis, and who do I contact
+Q Sepsis is a medical emergency. If someone with an infection
+P src/js/13-endothelium.js 1
+P src/js/14-shock.js 2
+P src/js/51-othershock.js 2
+P src/sections/14-shock.html 1
+P src/sections/21-risk.html 1
+P src/sections/32-tests.html 2
+P src/sections/44-source.html 1
+P src/sections/51-othershock.html 2
+P src/sections/56-prevention.html 1
+P src/sections/57-frontier.html 1
+P src/sections/62-review.html 1

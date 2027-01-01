@@ -1,0 +1,12 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q Only in rare cases will it be necessary to exceed a total of
+Q because there is no need to take medication at school or in
+Q for example, impact on career choices and rights to reasonab
+Q Suicidal thoughts and behaviors in pediatric patients 6 year
+Q higher rates of suicidal thoughts and behavior were reported
+Q take the dose as soon as possible, but do not take more than
+Q a diagnosis of ADHD should not be made solely on the basis o
+Q do not improve symptoms and executive functions compared to
+P src/js/54-frontiers.js 1
+P src/sections/52-living.html 1
+P src/sections/62-review.html 1

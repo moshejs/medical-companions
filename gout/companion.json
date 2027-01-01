@@ -1,0 +1,18 @@
+{
+  "order": 4,
+  "langs": [
+    "en"
+  ],
+  "name": {
+    "en": "Gout Companion",
+    "he": "מלווה שיגדון"
+  },
+  "published": "2026-10-20",
+  "hub": {
+    "shelf": "joints",
+    "class": "gout",
+    "condition": "Gout",
+    "light": "--gout:#2d4a8a; --gout-soft:#dfe6f5; --garnet:#c23a4e;",
+    "dark": "--gout:#8fb0f0; --gout-soft:#202a45; --garnet:#ff8d9b;"
+  }
+}

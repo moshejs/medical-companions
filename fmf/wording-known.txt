@@ -1,0 +1,7 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q If an attack starts tonight, what will you do about your tab
+Q What do you think would happen if you stopped for a few mont
+Q In the last month, how many days did you miss a tablet?
+Q Has anyone suggested you should come off it if you became pr
+Q often include transfusion-dependent anemia, arthritis, organ
+Q usually require an IL-1 inhibitor and sometimes combination

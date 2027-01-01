@@ -1,0 +1,4 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q Levodopa stops working after about five years, so it is bett
+Q If the next dose is due, it is fine to push it back a little
+P src/sections/43-nursing.html 1

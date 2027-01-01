@@ -1,0 +1,14 @@
+{
+ "family": "Source Sans 3",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "90.23%",
+  "ascent": "113.49%",
+  "descent": "44.33%",
+  "gap": "0.00%"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "family": "Overpass Mono",
+ "fallback": {
+  "local": [
+   "Courier New",
+   "Liberation Mono",
+   "Cousine"
+  ],
+  "size": "102.65%",
+  "ascent": "86.02%",
+  "descent": "37.31%",
+  "gap": "0.00%"
+ }
+}

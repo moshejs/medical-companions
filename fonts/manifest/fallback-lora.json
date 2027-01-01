@@ -1,0 +1,14 @@
+{
+ "family": "Lora",
+ "fallback": {
+  "local": [
+   "Arial",
+   "Liberation Sans",
+   "Arimo"
+  ],
+  "size": "105.83%",
+  "ascent": "95.06%",
+  "descent": "25.89%",
+  "gap": "0.00%"
+ }
+}

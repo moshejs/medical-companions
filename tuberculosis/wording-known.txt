@@ -1,0 +1,5 @@
+# tools/check_wording.py: what the check already knows about in this companion (see its docstring).
+Q were used to select regimens for further evaluation, rather
+P src/js/42-control.js 1
+P src/sections/35-safety.html 1
+P src/sections/52-nursing.html 1
