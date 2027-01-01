@@ -406,7 +406,7 @@ Access notes:
 - [FDA-Pyrazinamide] Pyrazinamide tablets. US prescribing information (ANI Pharmaceuticals). openFDA drug label set_id 262d8829-728c-48db-b89b-88d13b87e684; effective 2026-03-02. (validated: openFDA)
 - [FDA-Ethambutol] Ethambutol hydrochloride tablets. US prescribing information (Epic Pharma). openFDA drug label set_id 08decdf3-a397-42e7-8ac3-e489c0cc7085; effective 2023-11-08. (validated: openFDA)
 - [FDA-Moxifloxacin] Moxifloxacin hydrochloride tablets. US prescribing information (A-S Medication Solutions). openFDA drug label set_id 02c29e8e-8346-4e28-b7fc-2f4cb61ad37d; effective 2024-09-18. (validated: openFDA)
-- [FDA-Sirturo] SIRTURO (bedaquiline) tablets. US prescribing information (Janssen Products, LP). openFDA drug label set_id 1534c9ae-4948-4cf4-9f66-222a99db6d0e; effective 2025-10-17. (validated: openFDA)
+- [FDA-Sirturo] SIRTURO (bedaquiline) tablets. US prescribing information (Janssen Products, LP). openFDA drug label set_id 1534c9ae-4948-4cf4-9f66-222a99db6d0e; effective 2026-12-21. (validated: openFDA)
 - [FDA-Pretomanid] Pretomanid tablets. US prescribing information (Viatris Specialty LLC). openFDA drug label set_id f1906fc9-cb3c-4e13-8a4a-da76100c1bf3; effective 2024-11-15. (validated: openFDA)
 - [FDA-Zyvox] ZYVOX (linezolid). US prescribing information (Pharmacia & Upjohn Company LLC). openFDA drug label set_id 3e5e9975-6f36-42e4-ab46-0e75dda83592; effective 2026-11-25. (validated: openFDA)
 
