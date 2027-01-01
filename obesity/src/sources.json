@@ -1463,7 +1463,7 @@
  },
  {
   "key": "FDA-Foundayo",
-  "text": "Eli Lilly and Company. FOUNDAYO (orforglipron) tablets. US prescribing information. openFDA drug label set_id 8ac446c5-feba-474f-a103-23facb9b5c62, effective 2026-07-29; NDA220934.",
+  "text": "Eli Lilly and Company. FOUNDAYO (orforglipron) tablets. US prescribing information. openFDA drug label set_id 8ac446c5-feba-474f-a103-23facb9b5c62, effective 2026-12-11 (version 12); NDA220934. Sections 1, 2.1 and 5.9 (non-arteritic anterior ischaemic optic neuropathy) revised 12/2026.",
   "link": "",
   "areas": [
    "F",
@@ -1515,7 +1515,7 @@
  },
  {
   "key": "FDA-Saxenda",
-  "text": "Novo Nordisk. SAXENDA (liraglutide) injection. US prescribing information. openFDA drug label set_id 3946d389-0926-4f77-a708-0acb8153b143, effective 2026-02-25; NDA206321.",
+  "text": "Novo Nordisk. SAXENDA (liraglutide) injection. US prescribing information. openFDA drug label set_id 3946d389-0926-4f77-a708-0acb8153b143, effective 2026-12-23 (version 23); NDA206321. Section 5.9 (non-arteritic anterior ischaemic optic neuropathy) added 12/2026.",
   "link": "",
   "areas": [
    "F",
@@ -1536,7 +1536,7 @@
  },
  {
   "key": "FDA-Wegovy",
-  "text": "Novo Nordisk. WEGOVY (semaglutide) injection and tablets. US prescribing information. openFDA drug label set_id ee06186f-2aa3-4990-a760-757579d8f77b, effective 2026-06-18. Sections 1, 2, 4, 5, 6, 8, 12 and boxed warning read; Recent Major Changes record removal of Suicidal Behavior and Ideation warning 02/2026.",
+  "text": "Novo Nordisk. WEGOVY (semaglutide) injection and tablets. US prescribing information. openFDA drug label set_id ee06186f-2aa3-4990-a760-757579d8f77b, effective 2026-12-24 (version 21). Sections 1, 2, 4, 5, 6, 8, 12 and boxed warning read; Recent Major Changes record removal of Suicidal Behavior and Ideation warning 02/2026 and addition of section 5.10 (non-arteritic anterior ischaemic optic neuropathy) 12/2026.",
   "link": "",
   "areas": [
    "A",

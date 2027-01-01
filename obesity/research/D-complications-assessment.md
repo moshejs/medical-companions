@@ -411,7 +411,7 @@ Access notes:
 - [Sharma2009EOSS] Sharma AM, Kushner RF. A proposed clinical staging system for obesity. Int J Obes (Lond). 2009;33(3):289-95. PMID 19188927; doi:10.1038/ijo.2009.2. (validated: PubMed)
 - [Padwal2011EOSS] Padwal RS, Pajewski NM, Allison DB, Sharma AM. Using the Edmonton obesity staging system to predict mortality in a population-representative cohort of people with overweight and obesity. CMAJ. 2011;183(14):E1059-66. PMID 21844111; PMCID PMC3185097; doi:10.1503/cmaj.110387. (validated: PubMed)
 - [Aasheim2011] Aasheim ET, Aylwin SJ, Radhakrishnan ST, Sood AS, Jovanovic A, Olbers T, et al. Assessment of obesity beyond body mass index to determine benefit of treatment. Clin Obes. 2011;1(2-3):77-84. PMID 25585572; doi:10.1111/j.1758-8111.2011.00017.x. (validated: PubMed)
-- [FDA-Wegovy] Novo Nordisk. WEGOVY (semaglutide) injection and tablets. US prescribing information. openFDA drug label set_id ee06186f-2aa3-4990-a760-757579d8f77b, effective 2026-06-18. Sections 1, 2, 4, 5, 6, 8, 12 and boxed warning read; Recent Major Changes record removal of Suicidal Behavior and Ideation warning 02/2026. (validated: openFDA)
+- [FDA-Wegovy] Novo Nordisk. WEGOVY (semaglutide) injection and tablets. US prescribing information. openFDA drug label set_id ee06186f-2aa3-4990-a760-757579d8f77b, effective 2026-12-24 (version 21). Sections 1, 2, 4, 5, 6, 8, 12 and boxed warning read; Recent Major Changes record removal of Suicidal Behavior and Ideation warning 02/2026 and addition of section 5.10 (non-arteritic anterior ischaemic optic neuropathy) 12/2026. (validated: openFDA)
 
 
 ## Provenance
